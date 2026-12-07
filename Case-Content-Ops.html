@@ -25,6 +25,8 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <!-- Analytics sem cookies (Umami). data-domains: só conta visitas no domínio oficial, nunca no preview. -->
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="2cceb785-7c5a-4430-b3f3-7381e4cdf70a" data-domains="amandacaldas-p.com.br"></script>
 </head>
 <body>
 <div class="page">
@@ -36,8 +38,8 @@
       <a href="About.html"><span class="en">About</span><span class="pt">Sobre</span></a>
       <a href="index.html#contact"><span class="en">Contact</span><span class="pt">Contato</span></a>
       <span class="lang-toggle" role="group" aria-label="Language">
-        <button type="button" data-set-lang="en">EN</button>
-        <button type="button" data-set-lang="pt">PT</button>
+        <button type="button" data-set-lang="en" data-umami-event="language_change" data-umami-event-to="en">EN</button>
+        <button type="button" data-set-lang="pt" data-umami-event="language_change" data-umami-event-to="pt">PT</button>
       </span>
     </nav>
   </header>
@@ -234,7 +236,7 @@
   </article>
 
   <footer class="case-footer">
-    <a class="contact-email" href="mailto:amandacaldas.p@gmail.com">amandacaldas.p@gmail.com</a>
+    <a class="contact-email" data-umami-event="contact_email_click" data-umami-event-location="case_footer" href="mailto:amandacaldas.p@gmail.com">amandacaldas.p@gmail.com</a>
     <span class="footer-accent"><span class="en">thanks for reading this far</span><span class="pt">obrigada por ler até aqui</span></span>
   </footer>
 
