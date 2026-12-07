@@ -7,7 +7,7 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 ## Diário de bordo — 07/12/2026 (segunda) · Kick-off
 
 **Fase:** S1 · Fundação e direção
-**Status:** entrada parcial, atualizada ao longo do dia
+**Status:** sessão encerrada
 
 ### O que fizemos
 
@@ -42,6 +42,11 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 - **Ferramentas:** sem Paper Pro por enquanto. O Paper vira o lugar das referências, colocadas à mão pela Amanda, e do arquivo da v1. As explorações visuais acontecem nos artefatos Design do Claude.
 - **Tarefa 5, preview (feita):** projeto `portfolio-v2` criado na Cloudflare e conectado ao repositório, com preview builds ativos e Cloudflare Access em todo o tráfego (login por e-mail, só a Amanda). O site oficial continua no GitHub Pages.
 
+- **Tarefa 6, setup do GitHub (feita):** GitHub ligado ao Claude e app instalado só no repositório do portfólio. Criados a branch `v2`, 7 labels, 5 milestones (S1–S5) e 10 issues com as tarefas restantes da S1.
+- **Tarefa 7 (feita):** `CLAUDE.md` com regras de branch, constraints e princípios; `DEVLOG.md`; `docs/` com auditoria e baseline. Tudo na `v2`.
+- **Tarefa 8, analytics na v1 (feita):** comparamos Umami e Plausible e escolhemos o Umami Hobby (gratuito, 100 mil eventos/mês, histórico de 6 meses). PR #11 com o script restrito ao domínio oficial e 6 eventos de clique, aprovado e publicado na `main` pela Amanda. A linha de base de tráfego começa hoje.
+- **Prazos atualizados:** posicionamento (Amanda, sozinha) e fixes da §13 para ter 08/12; arquivo da v1 no Paper para sáb 12/12, por causa do limite semanal.
+
 ### Decisões e porquês
 
 - **Nada muda na v1 agora**, nem as divergências de número. A v1 fica intocada até o go-live.
@@ -65,10 +70,16 @@ Foi esse veto que levou ao diferencial real: texto como hipótese.
 - Antes: prints da v1 em `02-baseline/prints/` e as notas do Lighthouse.
 - A auditoria como ponto de partida da narrativa: "o conteúdo era sênior, a embalagem era júnior".
 
+### Alternativas descartadas (tarde)
+
+- Netlify no lugar da Cloudflare: o sistema de créditos pode pausar o site.
+- Plausible no lugar do Umami: custa $9/mês e o teste de 30 dias acaba no lançamento.
+
 ### Próximo
 
-- Tarefa 4 (Amanda): conectar o Paper e testar com um frame.
-- Pendente: print do PageSpeed Insights do site no ar, para completar o baseline de desempenho.
+- Amanda: posicionamento (tarefa 9), trabalhando sozinha.
+- Claude: fixes de alta prioridade da §13 na branch `v2` (tarefa 11).
+- Pendentes: exportar os dados do Umami antes de junho de 2027; print do PageSpeed Insights do site no ar, para completar o baseline.
 
 ---
 
