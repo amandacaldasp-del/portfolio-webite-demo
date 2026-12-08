@@ -4,6 +4,75 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 
 ---
 
+## Diário de bordo — 08/12/2026 (terça) · Posicionamento, identidade e wireframes
+
+**Fase:** semana 1, tarefas 9 (posicionamento) e 15 (direção visual), adiantadas
+
+### O que fizemos
+
+- **Posicionamento fechado.** A aba Posicionamento do plano foi exportada para `posicionamento.md` e salva na nova pasta local do projeto ("Processo de trabalho - portfolio").
+  - Frase do hero: "Senior Content Designer. I'm the person fintech and software teams call when their content needs a system…".
+  - Método: Find the knot · Pull one thread · Weave it in.
+  - Citação da Patti Smith no fechamento da Home.
+- **Critique da primeira proposta visual** (one-pager em giz, Familjen Grotesk, rosa e azul), feito contra o plano e o posicionamento. Principais achados:
+  - o giz não conversava com "trama";
+  - as capas eram bolas de rabisco paradas, justamente o que a própria proposta proibia;
+  - o hero escondia a frase de posicionamento;
+  - as minúsculas apagavam nomes próprios;
+  - a escala de espaço não fechava.
+- **Referências:** 11 imagens de fios, nós e tramas. Ficaram as que mostram o método inteiro (o nó com duas pontas soltas, os fios rosa e azul trançados). Saíram as de nó solto, as de cabeça ou cérebro e as de mãos.
+- **Documento de aprovação** "Portfólio v2 — identidade visual e posicionamento", reunindo tese, método, paleta com contrastes, tipografia, motion, a lista do "nunca", estrutura do hero e pendências.
+- **Wireframes da home** num canvas do Claude Design:
+  - desktop, mobile e storyboard do motion;
+  - opções de header (A, trama rosa; B, nome em rosa; C, foto com moldura de fios);
+  - selected work em 2 e em 3 colunas;
+  - "what i bring" em 3 scrolls e com os 3 tópicos juntos (carrossel);
+  - citação com fios em volta;
+  - contato com o botão "copy email".
+
+### Decisões e porquês
+
+- **Fio, não giz.** O posicionamento fala em trama. A imagem-mãe virou "um fio que entra, embaraça e sai", porque mostra o método e não só o problema.
+- **Monolinha vetorial por enquanto.** O traço à mão pode entrar depois sem mudar o sistema.
+- **Paleta:** ink e branco de base.
+  - **Trama:** rosa, com muitos fios, como nas referências.
+  - **Azul:** cor do sublinhado de link, com ~7,8:1 sobre branco.
+  - **Rosa:** nunca carrega informação sozinho sobre branco (~1,8:1). Na opção B, o nome usa um rosa escurecido (#c2185b, ~5,9:1).
+- **Motion do hero:** começa no hover do header, com nome e frase sempre visíveis. O estado final já vem no HTML, e com reduced motion nada se mexe.
+- **Fonte de corpo:** Hanken Grotesk, mais leve que a Familjen 400.
+- **Sem linhas entre seções.**
+- **Menu no padrão da Sharpi:** peso regular e item ativo em preto. O cinza dos inativos (#6b6b6b, ~5,3:1) bate com o "nunca: cinza" da identidade e ainda precisa ser decidido.
+- **Cada seção que mudar ganha um quadro próprio** no canvas, para comparar opções. O wireframe da home continua mostrando a página inteira.
+
+### Alternativas descartadas
+
+- Giz e textura de filtro: lê como visual genérico de IA.
+- Lã fotografada: as referências escolhidas eram monolinha.
+- Mint no sublinhado do menu: ~1,4:1 sobre branco.
+- Personagem e mãos.
+- Emaranhado dentro da cabeça: lê como ansiedade, e o nó está no produto, não na pessoa.
+- Três fotos em "what i bring": virou um carrossel com botão de pausa.
+
+### Momento-chave
+
+O critique em rodadas de perguntas (grill) rendeu decisões, mas cansou: "estou sentindo que nos perdemos no propósito da tarefa". A virada foi parar as perguntas, consolidar tudo num documento de aprovação e passar a trabalhar bloco por bloco, direto no canvas, comentário a comentário.
+
+### Pendências
+
+- Escolher o header (A, B ou C), o selected work (2 ou 3 colunas) e o "what i bring" (3 scrolls ou junto).
+- Decidir o cinza do menu e repensar o nó do motion agora que o azul é cor de link.
+- Atualizar o mobile depois que o desktop for aprovado.
+- Confirmar o número do Festival: o plano diz ~40%, e a descrição nova dizia ~50%.
+- Validar o hero com 2–3 pessoas do público antes de 13/12.
+
+### Material para o vídeo e o artigo
+
+- Antes e depois do one-pager em giz para a imagem-mãe de fio. É uma boa sequência visual de "o que é genérico e o que é seu".
+- A virada de processo, das perguntas para o documento e do documento para os comentários no canvas, como exemplo de trabalhar com IA sem perder o propósito.
+- As três opções de header lado a lado, com a foto em preto e branco.
+
+---
+
 ## Diário de bordo — 07/12/2026 (segunda) · Kick-off
 
 **Fase:** S1 · Fundação e direção
