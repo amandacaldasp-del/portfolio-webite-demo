@@ -63,7 +63,7 @@ Usa só tokens; tem os estados default, hover, `focus-visible`, active e disable
   9. Próximos passos.
 - **Visuais:** uma ideia por visual. Números fora do texto corrido. Sem prints de workshop.
 - **Números confirmados:** tickets do Festival ~40% (não ~50%); Méliuz = Founding Content Designer; Black Friday Hurb 2022 = 31% de receita contra meta de 22%; revisão de conteúdo na Caju de 5 para 2 dias = templates padronizados (não o Borô).
-- **Posicionamento:** "I untangle products." Método: Find the knot · Pull one thread · Weave it in. Detalhes na aba Posicionamento do plano.
+- **Posicionamento:** "I untangle messy product content." (precisa ser entendido em 5 segundos) Método: Find the knot · Pull one thread · Weave it in. Detalhes na aba Posicionamento do plano.
 
 ## Rotina de cada sessão
 
