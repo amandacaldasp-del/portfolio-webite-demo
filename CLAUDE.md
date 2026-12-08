@@ -50,7 +50,7 @@ Usa só tokens; tem os estados default, hover, `focus-visible`, active e disable
 
 ## Conteúdo
 
-- **Hero:** frase de valor primeiro, antes do nome e de qualquer foto. Trabalho visível na primeira rolagem. Sem localização no hero. O CTA principal leva aos cases.
+- **Hero:** o nome é o título (decidido em 08/12, referência sharpisingh.com) e a primeira frase logo abaixo carrega o posicionamento, sem precisar de rolagem; nada de foto antes disso. Trabalho visível na primeira rolagem. Sem localização no hero. O CTA principal leva aos cases.
 - **Template único de case:**
   1. Resumo de 90 s (resultado, papel, prazo, status, 3 números, teaser visual).
   2. Contexto e problema.
@@ -63,7 +63,7 @@ Usa só tokens; tem os estados default, hover, `focus-visible`, active e disable
   9. Próximos passos.
 - **Visuais:** uma ideia por visual. Números fora do texto corrido. Sem prints de workshop.
 - **Números confirmados:** tickets do Festival ~40% (não ~50%); Méliuz = Founding Content Designer; Black Friday Hurb 2022 = 31% de receita contra meta de 22%; revisão de conteúdo na Caju de 5 para 2 dias = templates padronizados (não o Borô).
-- **Posicionamento:** "I untangle messy product content." (precisa ser entendido em 5 segundos) Método: Find the knot · Pull one thread · Weave it in. Detalhes na aba Posicionamento do plano.
+- **Posicionamento:** "I'm a Senior Content Designer who untangles messy product content…" (frase logo abaixo do nome; precisa ser entendida em 5 segundos) Método: Find the knot · Pull one thread · Weave it in. Detalhes na aba Posicionamento do plano.
 
 ## Rotina de cada sessão
 
