@@ -4,6 +4,78 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 
 ---
 
+## Diário de bordo — 11/12/2026 (sexta) · Wireframes no Figma, página de case e fechamento da S1
+
+**Fase:** fim da semana 1. Próxima sessão: segunda, 14/12.
+
+### O que fizemos hoje
+
+- **Seções da home no Figma.** O limite semanal do Paper MCP estourou de novo, então os sete quadros de seção do canvas viraram wireframes editáveis num arquivo novo do Figma ("Portfólio v2 — wireframes da home"):
+  - header B;
+  - selected work em 3 e em 2 colunas;
+  - what i bring em 3 scrolls e com os tópicos juntos;
+  - quote;
+  - contato.
+
+  As peças que se repetem viraram componentes: botões, etiqueta, menu e case card com variantes de 2 e 3 colunas.
+- **Página de case, primeiro rascunho.** Wireframe do case Festival de Curitiba, no canvas e no Figma, feito com o material da Amanda e a versão em inglês do texto:
+  - tl;dr com três números;
+  - menu lateral de âncoras;
+  - apostas com medidor de certeza;
+  - tabela de métricas;
+  - cinco placeholders de visual.
+- **Revisão pelas referências.** As referências só foram abertas depois que a Amanda perguntou por que não tinham sido (Abstract, Sharpi, Richard Du, Bhavya, Karthik, Matsiutsia). Medindo as páginas, o case foi recalibrado:
+  - corpo de 18 para 17 px;
+  - coluna de 680 para 600 px;
+  - título de 44 para 28 px;
+  - meta numa linha corrida de ícone + texto;
+  - "last updated" abaixo do título;
+  - tracinhos no menu lateral;
+  - visuais com proporções fixas.
+- **Board atualizado.** As tarefas da S1 tiveram os status revistos e o board ganhou três entregas que não estavam previstas. A aba Tarefas S2 foi criada.
+
+### Decisões da semana (07–11/12)
+
+| Tema | Decisão |
+| --- | --- |
+| Posicionamento | Nome como título do hero; logo abaixo, "senior content designer" numa linha só e a frase de posicionamento. Método: find the knot · pull one thread · weave it in |
+| Imagem-mãe | Um fio que entra, embaraça e sai. O emaranhado nunca fica sozinho, nunca dentro de uma pessoa, e não entram mãos nem personagem |
+| Linha | Monolinha vetorial por enquanto; o traço à mão fica para depois |
+| Cor | Ink e branco de base. A trama tem muitos fios, todos rosa. O azul é a cor do sublinhado de link (~7,8:1). Rosa escuro #c2185b quando o rosa precisa ser texto (~5,9:1) |
+| Tipografia | Familjen Grotesk em títulos, menu e botões; Hanken Grotesk no corpo, por ser mais leve que a Familjen 400 |
+| Menu | Padrão da Sharpi: peso regular, item ativo em preto, sem sublinhado. O cinza dos itens inativos ainda está em aberto |
+| Seções | Sem linhas separando as seções. Cada seção alterada ganha um quadro de opções próprio no canvas |
+| Case | Abre com tl;dr, sem visual na primeira dobra. Menu lateral de âncoras, que mudam por case. Corpo numa coluna estreita; seções diferenciadas por peso, não por tamanho |
+| Ferramentas | O Paper fica para referências manuais; os wireframes editáveis da v2 vão para o Figma |
+
+### Alternativas descartadas
+
+- Giz e textura de filtro.
+- Lã fotografada.
+- Mint no sublinhado do menu (~1,4:1).
+- Rosa claro como cor de texto.
+- Três fotos em "what i bring" (virou um carrossel com botão de pausa).
+- Etiquetas em fonte mono e caixa alta.
+- Título grande no case.
+
+### Momento-chave
+
+"Por que não abriu o docs e as refs?" O primeiro rascunho do case foi montado só a partir das descrições, e abrir as páginas mudou a escala inteira da leitura. A lição para o processo: referência visual se mede, não se resume.
+
+### Pendências para a S2
+
+- Escolher as opções da home e fechar as decisões abertas (cinza do menu, cor do nó do motion, paleta e escala).
+- Validar o hero com 2–3 pessoas (atrasado).
+- Revisar o texto do case Festival: ~40% ou 40–50%, concorrentes, chamados por mil ingressos e legendas.
+- Começar o código: tokens, componentes globais e home v2 no preview até sex 18/12.
+
+### Material para o vídeo e o artigo
+
+- Antes e depois do case: a versão "de memória" contra a versão medida nas referências (44 → 28 px no título, 680 → 600 px na coluna).
+- A troca de ferramenta no meio do caminho (Paper → Figma) por causa de limite de uso: um bom exemplo de processo real, não idealizado.
+
+---
+
 ## Diário de bordo — 08/12/2026 (terça) · Posicionamento, identidade e wireframes
 
 **Fase:** semana 1, tarefas 9 (posicionamento) e 15 (direção visual), adiantadas
