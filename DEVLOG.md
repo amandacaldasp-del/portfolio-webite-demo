@@ -40,6 +40,39 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 - O quadro "header · opção B" ainda tem o seletor antigo; o switch novo está só no wireframe da home.
 - O motion do gato precisa de uma versão parada para reduced motion e de uma regra de quando toca (hover, carga da página ou loop), para seguir a constraint de motion.
 
+### Fim do dia: identidade visual fechada para o site todo
+
+A animação do header e a identidade visual que vale para o site inteiro ficaram fechadas no frame "header opção C" do Figma:
+
+- **Menu.**
+  - "amanda caldas" em texto à esquerda. Por um tempo foi testado um gatinho como logo, que saiu.
+  - O switch en/pt (trilho preto, bolinha branca com o idioma dentro) fica no fim do menu, depois de "resume".
+- **Hero.**
+  1. "Open to full-time roles and freelance projects", acima do nome.
+  2. "AMANDA CALDAS" em Bowlby One SC azul.
+  3. "senior content designer".
+  4. O parágrafo novo: "A systems thinker drawn to design operations, building content that scales for people and AI. I've built the content design practice from scratch twice, and 7 years in Brazilian fintech made me fluent in finance."
+  5. Os CTAs saíram do hero.
+- **Gato como ponto final.** O gato dormindo do motion fica colado ao "S" de CALDAS, apoiado na linha de base, como um ponto final.
+- **Tipografia.** Archivo substitui a Hanken Grotesk no corpo. Ficam assim:
+  - Bowlby One SC no nome;
+  - Familjen Grotesk no menu e nos títulos;
+  - Archivo nos textos.
+
+| Tema | Decisão final |
+| --- | --- |
+| Fontes | Bowlby One SC (nome) · Familjen Grotesk (menu e títulos) · Archivo (corpo) |
+| Cor do nome | Azul #3536d9 |
+| Motion | O gato que dorme ao fim do nome, como ponto final |
+| Hero | Sem CTAs; disponibilidade acima do nome |
+| Idioma | Switch no fim do menu |
+
+### Para revisar (atualizado)
+
+- Atualizar o documento de identidade e o `CLAUDE.md` com a identidade final: fontes, gato no lugar do fio como motion e azul no nome.
+- Levar as decisões do header C para o wireframe da home no canvas, que ainda está com o hero anterior.
+- Definir quando o gato anima e como fica a versão parada (reduced motion).
+
 ### Próximo passo
 
 Terça, 15/12: seções da home em alta fidelidade, partindo do header e do motion fechados.
