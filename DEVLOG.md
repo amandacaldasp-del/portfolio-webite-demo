@@ -4,6 +4,48 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 
 ---
 
+## Diário de bordo — 14/12/2026 (segunda) · Header e motion fechados
+
+**Fase:** semana 2, dia 1. Amanhã começam as seções da home em alta fidelidade.
+
+### O que fizemos
+
+- **Header (opção B) fechado.**
+  - O nome "amanda caldas" ganhou a fonte Bowlby One SC. O tamanho caiu de 128 para 112 px para caber numa linha, porque a fonte é larga.
+  - Abaixo do nome seguem "senior content designer" e a frase de posicionamento.
+- **Seletor de idioma.**
+  - Entrou um seletor en/pt no topo, ao lado do nome. No fim do dia, ele virou um switch no estilo da referência do Cosmos (que é um switch de modo claro e escuro, adaptado para idioma):
+    - trilho em pílula com borda preta;
+    - bolinha preta com o idioma atual;
+    - o outro idioma aparece no trilho.
+  - Ao clicar, a bolinha desliza em 240 ms. Com reduced motion, ela troca sem animar.
+  - Para leitor de tela, é um switch com o rótulo "português".
+- **Motion do hero fechado.** O nome virou um componente próprio ("HeroName"), com um gato animado que interage com as letras. A cor do gato pode ser ink, azul ou rosa, e o loop é opcional; os dois são ajustáveis no Tweaks.
+- **Board:**
+  - "direção visual" foi marcada como feita na S1;
+  - a tarefa 1 da S2 passou para "fazendo", porque faltam selected work e what i bring;
+  - entrou a tarefa 17: seções da home em alta fidelidade.
+
+### Decisões
+
+| Tema | Decisão |
+| --- | --- |
+| Nome no hero | Bowlby One SC, 112 px, numa linha só |
+| Idioma | Switch en/pt no topo, ao lado do nome, no estilo da referência do Cosmos, em preto e branco |
+| Motion do hero | Gato animado interagindo com o nome; cor e loop ajustáveis |
+
+### Para revisar
+
+- O documento de identidade ainda descreve o motion como "o fio que entra, embaraça e sai", e a tipografia como só Familjen e Hanken. Precisa refletir o gato e a Bowlby One SC. O `CLAUDE.md` também.
+- O quadro "header · opção B" ainda tem o seletor antigo; o switch novo está só no wireframe da home.
+- O motion do gato precisa de uma versão parada para reduced motion e de uma regra de quando toca (hover, carga da página ou loop), para seguir a constraint de motion.
+
+### Próximo passo
+
+Terça, 15/12: seções da home em alta fidelidade, partindo do header e do motion fechados.
+
+---
+
 ## Diário de bordo — 11/12/2026 (sexta) · Wireframes no Figma, página de case e fechamento da S1
 
 **Fase:** fim da semana 1. Próxima sessão: segunda, 14/12.
