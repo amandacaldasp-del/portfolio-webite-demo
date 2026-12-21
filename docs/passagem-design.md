@@ -1,6 +1,8 @@
 # Passagem para a sessão de design — Portfólio v2
 
-Escrito em 21/12/2026 pela sessão de gerenciamento. Leia antes de mexer no canvas, no Figma ou no código. As regras gerais (branches, constraints do design system, proibidos, conteúdo, identidade) estão no `CLAUDE.md` e valem aqui.
+Escrito em 21/12/2026 pela sessão de gerenciamento. **Atualização do fim do dia 21/12:** a home foi fechada no canvas (paleta "clean, só azul", azul `#036BB3`). A identidade final está no `CLAUDE.md` e no [documento de identidade](https://claude.ai/artifact/J3eJNcW9Pe8jGNtd4QJKB4); onde este arquivo falar em `#3536d9`, rosa, what i bring ou quote, vale o documento. Próximo passo: tokens, template de case e home em 390 px.
+
+ Leia antes de mexer no canvas, no Figma ou no código. As regras gerais (branches, constraints do design system, proibidos, conteúdo, identidade) estão no `CLAUDE.md` e valem aqui.
 
 ## O papel desta sessão
 
