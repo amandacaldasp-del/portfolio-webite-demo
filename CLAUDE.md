@@ -39,14 +39,18 @@ Portfólio de Amanda Caldas, Senior Content Designer. A v1 está no ar em amanda
 10. Alvos de toque com no mínimo 24 × 24 px (44 px no mobile).
 11. Breakpoints: só 480 / 768 / 1024.
 
-## Identidade visual (fechada em 14/12)
+## Identidade visual (home fechada em 21/12)
 
-- **Fontes:** Bowlby One SC só no nome · Familjen Grotesk no menu e nos títulos · Archivo no corpo. A Hanken Grotesk saiu.
-- **Nome:** "amanda caldas" em Bowlby One SC, azul `#3536d9`. No HTML o texto fica em minúsculas; a fonte é de versaletes e desenha em caixa alta.
-- **Gato como ponto final:** o gato dormindo fica colado ao "S" de CALDAS, apoiado na linha de base. Ele substitui o motion antigo do fio. O componente é `HeroName` no canvas.
-- **Header:** "amanda caldas" em texto à esquerda do menu; switch en/pt no fim do menu, depois de "resume".
-- **Switch en/pt:** trilho preto 80 × 44 px, bolinha branca de 36 px com o idioma dentro. Desliza com `transform` em 280 ms, com um leve quique (`cubic-bezier(0.34, 1.3, 0.64, 1)`); com reduced motion, troca sem animar. Para leitor de tela é `role="switch"` com rótulo "português".
-- **Em aberto:** quando o gato anima (hover, carga ou loop) e a versão parada para reduced motion; itens do menu em cinza `#6b6b6b` ainda não foram aprovados formalmente.
+Referência completa (tabelas de cor, tipo, layout e motion): [documento de identidade](https://claude.ai/artifact/J3eJNcW9Pe8jGNtd4QJKB4). Home de referência: quadro "home · desktop 1440" no canvas.
+
+- **Cor (paleta "clean, só azul"):** ink `#111111` · paper `#ffffff` · muted `#666666` (itens inativos do menu) · azul `#036BB3` (nome, botão principal com texto branco, moldura da foto, ilustrações dos cards) · cinza claro `#E6E6E6` (só decorativo, janela dos cards). O azul `#3536d9` e o rosa `#f7a8cf` saíram da home.
+- **Fontes:** Bowlby One SC só no nome · Familjen Grotesk no menu, nos títulos e nos botões · Archivo no corpo. Hanken Grotesk e Inter não entram no código.
+- **Nome:** "amanda caldas" em Bowlby One SC 112 px, azul. No HTML o texto fica em minúsculas; a fonte desenha em caixa alta.
+- **Gatos:** no hero, o gato corre, pousa no nome e dorme ao fim dele como ponto final (toca uma vez, cerca de 10 s; com reduced motion, último quadro direto). Também há um gato ao lado de "selected work" e um no footer.
+- **Header:** "amanda caldas" em texto à esquerda; menu com o item atual em ink e os outros em muted; switch en/pt no fim, depois de "resume".
+- **Switch en/pt:** trilho em ink 80 × 44 px, bolinha branca de 36 px com o idioma dentro. Desliza com `transform` em 280 ms, com leve quique (`cubic-bezier(0.34, 1.3, 0.64, 1)`); com reduced motion, troca sem animar. `role="switch"` com rótulo "português".
+- **Home:** header e hero → selected work (carrossel de 3 cards) → sobre mim (foto com moldura de rabisco azul) → footer branco com "hire me for a project" e o botão "copy email". What i bring e a quote ficaram fora.
+- **Em aberto:** as animações acima de 500 ms (gato do hero, deslize do carrossel de 1,4 s, ilustrações de 1 s) viram exceção documentada ou são encurtadas; versão 390 px.
 
 ### Componente pronto
 
