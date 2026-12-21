@@ -4,6 +4,13 @@ Portfólio de Amanda Caldas, Senior Content Designer. A v1 está no ar em amanda
 
 - Plano e tarefas: [Plano de lançamento — Portfólio v2](https://claude.ai/artifact/TWHuMQJYQusjJkXNJ4arCe)
 - Diário de bordo: `DEVLOG.md` e `docs/`
+- Wireframes: [canvas no Claude Design](https://claude.ai/artifact/VKUJ8aYBtUEGu2bHP2quxn) e o arquivo do Figma "Portfólio v2 — wireframes da home" (fileKey `3HKKwOdiU2L8i3Rc1BXhrv`)
+- Passagem para a sessão de design: `docs/passagem-design.md`
+
+## Duas sessões, dois papéis (desde 21/12)
+
+- **Sessão de gerenciamento:** board, prazos, status, `DEVLOG.md`. Não mexe no canvas nem no Figma.
+- **Sessão de design:** canvas, Figma e, depois, o código da home e dos cases. Começa lendo `docs/passagem-design.md`. No fim de cada sessão, escreve a entrada do dia no `DEVLOG.md`; a sessão de gerenciamento lê o DEVLOG e atualiza o board.
 
 ## Regras de branch (não negociáveis)
 
@@ -32,6 +39,15 @@ Portfólio de Amanda Caldas, Senior Content Designer. A v1 está no ar em amanda
 10. Alvos de toque com no mínimo 24 × 24 px (44 px no mobile).
 11. Breakpoints: só 480 / 768 / 1024.
 
+## Identidade visual (fechada em 14/12)
+
+- **Fontes:** Bowlby One SC só no nome · Familjen Grotesk no menu e nos títulos · Archivo no corpo. A Hanken Grotesk saiu.
+- **Nome:** "amanda caldas" em Bowlby One SC, azul `#3536d9`. No HTML o texto fica em minúsculas; a fonte é de versaletes e desenha em caixa alta.
+- **Gato como ponto final:** o gato dormindo fica colado ao "S" de CALDAS, apoiado na linha de base. Ele substitui o motion antigo do fio. O componente é `HeroName` no canvas.
+- **Header:** "amanda caldas" em texto à esquerda do menu; switch en/pt no fim do menu, depois de "resume".
+- **Switch en/pt:** trilho preto 80 × 44 px, bolinha branca de 36 px com o idioma dentro. Desliza com `transform` em 280 ms, com um leve quique (`cubic-bezier(0.34, 1.3, 0.64, 1)`); com reduced motion, troca sem animar. Para leitor de tela é `role="switch"` com rótulo "português".
+- **Em aberto:** quando o gato anima (hover, carga ou loop) e a versão parada para reduced motion; itens do menu em cinza `#6b6b6b` ainda não foram aprovados formalmente.
+
 ### Componente pronto
 
 Usa só tokens; tem os estados default, hover, `focus-visible`, active e disabled (quando houver); funciona de 320 a 1440 px; passa nas regras de acessibilidade; foi testado com a string mais longa entre EN e PT; tem os limites de conteúdo documentados e um exemplo no styleguide (`design-system.html`).
@@ -50,7 +66,7 @@ Usa só tokens; tem os estados default, hover, `focus-visible`, active e disable
 
 ## Conteúdo
 
-- **Hero:** o nome é o título (decidido em 08/12, referência sharpisingh.com) e a primeira frase logo abaixo carrega o posicionamento, sem precisar de rolagem; nada de foto antes disso. Trabalho visível na primeira rolagem. Sem localização no hero. O CTA principal leva aos cases.
+- **Hero:** o nome é o título (decidido em 08/12, referência sharpisingh.com) e a primeira frase logo abaixo carrega o posicionamento, sem precisar de rolagem; nada de foto antes disso. Trabalho visível na primeira rolagem. Sem localização no hero. Desde 14/12 o hero não tem CTAs; a ordem é: "Open to full-time roles and freelance projects" → nome → "senior content designer" → parágrafo de posicionamento.
 - **Template único de case:**
   1. Resumo de 90 s (resultado, papel, prazo, status, 3 números, teaser visual).
   2. Contexto e problema.
@@ -63,8 +79,9 @@ Usa só tokens; tem os estados default, hover, `focus-visible`, active e disable
   9. Próximos passos.
 - **Minúsculas:** nome, títulos, menu, botões e rótulos em minúsculas (voz da marca). Corpo de texto com maiúsculas normais e nomes próprios intactos. Menu: work · my shelf · writing · resume.
 - **Visuais:** uma ideia por visual. Números fora do texto corrido. Sem prints de workshop.
+- **Cases:** em 21/12 só o Festival está pronto; a Amanda vai reescrever os outros.
 - **Números confirmados:** tickets do Festival ~40% (não ~50%); Méliuz = Founding Content Designer; Black Friday Hurb 2022 = 31% de receita contra meta de 22%; revisão de conteúdo na Caju de 5 para 2 dias = templates padronizados (não o Borô).
-- **Posicionamento:** "Senior Content Designer. I'm the person fintech and software teams call when their content needs a system…" (frase logo abaixo do nome; precisa ser entendida em 5 segundos). Nunca usar a estrutura "transformo A em B". "Untangle" fica como metáfora do método e do visual Método: Find the knot · Pull one thread · Weave it in. Detalhes na aba Posicionamento do plano.
+- **Posicionamento:** o parágrafo do hero em uso desde 14/12 é "A systems thinker drawn to design operations, building content that scales for people and AI. I've built the content design practice from scratch twice, and 7 years in Brazilian fintech made me fluent in finance." Ele precisa ser entendido em 5 segundos. A versão anterior ("I'm the person fintech and software teams call when their content needs a system…") fica como referência na aba Posicionamento. Nunca usar a estrutura "transformo A em B". "Untangle" fica como metáfora do método e do visual Método: Find the knot · Pull one thread · Weave it in. Detalhes na aba Posicionamento do plano.
 
 ## Rotina de cada sessão
 
