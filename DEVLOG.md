@@ -4,6 +4,78 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 
 ---
 
+## Diário de bordo — 22/12/2026 (terça) · Página my shelf
+
+**Fase:** semana 3, dia 2. Amanhã, quarta 23/12, é o design freeze.
+
+Registrado pela sessão de gerenciamento a partir do canvas, porque a sessão de design encerrou o dia sem escrever a entrada.
+
+### O que fizemos
+
+- **Página my shelf, desktop 1440 e mobile 390.** Usa o mesmo header da home (agora com "my shelf" como item atual) e o footer branco.
+- **Componente "estante".** Os livros aparecem como lombadas de alturas e larguras diferentes, cada uma com as cores e a tipografia da capa real. Ao escolher uma lombada, aparecem a capa, o título, o autor, o gênero e uma nota.
+  - No desktop, a seleção abre ao lado da estante; no mobile, abre embaixo do livro, como um acordeão.
+  - Cada lombada é um botão (`aria-pressed`), com foco no azul `#036BB3`.
+  - As transições ficam em 220 ms e desligam com reduced motion.
+- **Os cinco livros:** The Politics of Design (Ruben Pater), If Beale Street Could Talk (James Baldwin), The Shining (Stephen King), I Who Have Never Known Men (Jacqueline Harpman) e The Power of Naming (Igor Pinterich).
+- Ajustes pequenos nos quadros Mobile, CaseFestival e Contact.
+
+### Decisões
+
+| Tema | Decisão |
+| --- | --- |
+| Estante | Lombadas com as cores e a tipografia de cada livro, fora da paleta do site, porque representam objetos reais |
+| Tipografia das lombadas | Só Archivo (com largura variável) e Familjen Grotesk, imitando cada capa sem fonte nova |
+
+### Para revisar
+
+- As notas dos cinco livros ainda são placeholders: "[why it's on my shelf…]". Precisam ser escritas pela Amanda.
+- A página my shelf não tem `h1` dentro de `<main>` no quadro; o `h1` está dentro da estante. Conferir no código.
+
+### Próximo passo
+
+Quarta, 23/12: design freeze da home, do template de case e da my shelf.
+
+---
+
+## Diário de bordo — 21/12/2026 (segunda) · Home fechada e duas sessões
+
+**Fase:** semana 3, dia 1. Estávamos cerca de uma semana atrasados: o marco "home v2 no preview" (18/12) não aconteceu, e não houve trabalho entre 15 e 20/12.
+
+### O que fizemos
+
+- **Duas sessões.** O trabalho foi dividido em uma sessão de gerenciamento (board, prazos, DEVLOG) e uma sessão de design (canvas, Figma, código). O `CLAUDE.md` ganhou a identidade de 14/12 e a regra das duas sessões, e `docs/passagem-design.md` dá o contexto para a sessão de design.
+- **Home fechada em alta fidelidade**, na sessão de design:
+  - **Paleta.** Foram testadas cinco: tomate e azul-céu; azul, areia e cinza; fundo areia; fundo areia com topo branco; e "clean, só azul", a escolhida. O azul passou a ser `#036BB3`, e o rosa saiu.
+  - **Selected work.** Virou um carrossel de três cards brancos com ilustrações animadas e um gatinho que espia ao lado do título. Ficaram para trás as opções em 2 e 3 colunas, o Festival com um card azul e o Festival em largura total.
+  - **Sobre mim.** Foto com moldura de rabisco azul que "ferve".
+  - **Footer.** Fundo branco (o rosa e o azul foram testados), com "hire me for a project", o botão "copy email" e um gato que segue o mouse.
+  - What i bring e a quote ficaram fora da home.
+- **Board:** a validação do hero foi marcada como feita, e a tarefa de cases registra que só o Festival está pronto.
+- **Documento de identidade reescrito** a partir da home: tabelas de cor e tipografia, layout, formas, motion e a especificação do header. O `CLAUDE.md` e a passagem seguiram.
+- **Limpeza dos componentes:** o azul antigo, o rosa e a Hanken Grotesk saíram dos valores padrão.
+
+### Decisões
+
+| Tema | Decisão |
+| --- | --- |
+| Paleta | Clean, só azul: ink `#111111`, branco, muted `#666666`, azul `#036BB3`, cinza claro `#E6E6E6` |
+| Selected work | Carrossel de três cards, com pausa, anterior e próximo |
+| Home | Header e hero → selected work → sobre mim → footer |
+| Fora da home | What i bring, a quote da Patti Smith e a crença |
+| Processo | Uma sessão para gerenciar e outra para desenhar e codar |
+
+### Para revisar
+
+- As animações acima de 500 ms (gato do hero, carrossel, ilustrações) viram exceção documentada ou são encurtadas.
+- Os cases content ops e content discovery estão no carrossel, mas ainda serão reescritos.
+
+### Momento-chave
+
+A pergunta "estamos atrasados?" levou à divisão das sessões. A conversa única tinha ficado tão longa que precisava ser resumida, e cada resumo perdia detalhes de design.
+
+---
+
 ## Diário de bordo — 14/12/2026 (segunda) · Header e motion fechados
 
 **Fase:** semana 2, dia 1. Amanhã começam as seções da home em alta fidelidade.
