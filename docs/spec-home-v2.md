@@ -1,5 +1,7 @@
 # Especificação — home v2 no ambiente de teste
 
+> **Documento histórico (30/12/2026).** As decisões em vigor estão no `CLAUDE.md`; onde este texto discordar dele, vale o `CLAUDE.md`.
+
 Escrita em 30/12/2026 pela sessão de gerenciamento. Leia junto com o `CLAUDE.md`, que tem as regras de branch, as constraints do design system e a identidade visual.
 
 ## O que entra nesta subida
