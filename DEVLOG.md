@@ -4,6 +4,14 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 
 ---
 
+## Diário de bordo — 30/12/2026 (quarta) · Espaços do mobile
+
+- **O que mudou:** no mobile, o espaço entre o letreiro e "selected work" foi de 128 para 64 px, e o espaço entre os links do footer e "built with Claude Code" foi de 128 para 48 px. A partir de 768 px, nada muda.
+- **Por quê:** a Amanda achou os dois vazios grandes demais no celular. Eles usavam a mesma medida do desktop.
+- **Alternativa descartada:** reduzir todas as seções do mobile. O pedido era só para esses dois pontos.
+
+---
+
 ## Diário de bordo — 30/12/2026 (quarta) · Primeiro lançamento no ambiente de teste
 
 **Fase:** semana 4. A home v2 está no ar no ambiente de teste (`portfolio-v2.amandacaldas-p.workers.dev`, protegido por Access). O site atual segue intacto em `amandacaldas-p.com.br`.
