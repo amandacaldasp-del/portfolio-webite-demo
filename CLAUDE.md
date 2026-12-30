@@ -85,7 +85,7 @@ Os valores exatos estão em `css/tokens.css`.
   - ink `#111111`;
   - paper `#ffffff`;
   - muted `#666666`, no texto secundário e nos itens inativos;
-  - azul `#036BB3`, no nome, no botão principal (com texto branco) e no ponto da disponibilidade;
+  - azul `#036BB3`, no nome, no botão principal (com texto branco) e no ponto da linha de localização;
   - cinza claro `#E6E6E6`, nas janelas dos cards, só decorativo;
   - ink a 20%, na borda dos cards.
 - **Fontes:** Bowlby One SC só no nome (400). Familjen Grotesk no menu, nos títulos (600) e nos botões (500). Archivo no texto (400).
@@ -110,11 +110,11 @@ Os valores exatos estão em `css/tokens.css`.
 
 1. **Header.** "amanda caldas" à esquerda (só no desktop), o menu e o switch. No mobile, os links e o switch dividem uma linha, sem menu ☰.
 2. **Hero, centralizado.**
-   - A disponibilidade, com um ponto azul parado: "Open to full-time roles and freelance projects".
+   - A localização, com um ponto azul parado: "Remote • Based in Brazil 🇧🇷" (decisão da Amanda, 30/12). A disponibilidade fica só no footer.
    - O nome (`h1`), com o gato.
    - "senior content designer".
    - Uma frase: "A systems thinker drawn to design operations, building content that scales for people and AI."
-   - Sem CTA, sem foto e sem localização.
+   - Sem CTA e sem foto.
 3. **Letreiro:** "Part of an iF Design Award winning team · Founding content designer twice". Corre em loop no mobile e fica parado a partir de 768 px.
 4. **Selected work.** Três cards estáticos, cada um com uma ilustração animada em HTML e CSS, um título e uma frase com o resultado. Os cards levam a `/case-1/` (content ops, Caju), `/case-2/` (chatbot, Caju) e `/case-3/` (Festival de Curitiba).
 5. **About.**
@@ -131,8 +131,8 @@ Os valores exatos estão em `css/tokens.css`.
 - Eyebrow de caixa alta espaçada (com ou sem traço) acima do título.
 - Numeração decorativa "01 / 02" sem função.
 - Borda colorida em um lado só de um card.
-- Ponto pulsante antes de um rótulo. O ponto azul da disponibilidade é parado.
-- Emoji no papel de ícone.
+- Ponto pulsante antes de um rótulo. O ponto azul do hero é parado.
+- Emoji no papel de ícone. Exceção: a bandeira do Brasil no hero, escondida do leitor de tela.
 - Bebas Neue ou Instrument Serif.
 - Paleta bege e laranja.
 - Frases-fórmula ("3 insights, 3 solutions") e métricas sem porquê.
