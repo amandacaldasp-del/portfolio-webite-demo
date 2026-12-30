@@ -61,7 +61,7 @@
   --dur-switch: 280ms;
   --dur-cat: 420ms;
   /* exceções ao limite de 500 ms, registradas em design-system.html */
-  --dur-photos: 2250ms;      /* volta das cinco fotos, 450 ms cada */
+  --dur-photo: 450ms;        /* cada foto do about: cinco no desktop, três no mobile */
   --dur-breath: 3400ms;      /* gato do mobile respirando */
   --dur-peek: 8000ms;        /* gato do mobile abre um olho */
   --dur-marquee: 18000ms;    /* letreiro no mobile */
@@ -70,6 +70,7 @@
   --ease-pop: cubic-bezier(0.2, 0.9, 0.3, 1.25);
   --press-grow: 1.04;
   --press-shrink: 0.97;
+  --shadow-photo: 0 8px 18px -10px rgba(17, 17, 17, 0.45);
   --shadow-card: 0 28px 56px -20px rgba(17, 17, 17, 0.28);
 
   /* ---- tamanhos (mobile primeiro) ---- */
@@ -78,13 +79,16 @@
   --text-max: 680px;
   --lead-max: 880px;
   --touch: 44px;
-  --button-h: 64px;
-  --button-w: 252px;
+  --button-h: 48px;
+  --button-w: 0;
+  --button-pad: 12px 28px;
+  --available-gap: 4px;
+  --nav-gap: clamp(8px, calc((100vw - 300px) / 5), 18px); /* quatro links + switch cabem a partir de 320 px */
   --switch-w: 60px;
   --switch-h: 32px;
   --switch-knob: 24px;
   --icon: 24px;
-  --photo-w: min(128px, calc((100vw - 40px) / 3.4));
+  --photo-w: min(150px, calc((100vw - 40px) / 2.3));
   --card-w: 480;             /* medidas do card no canvas, sem unidade */
   --card-h: 680;
   --card-gap: var(--space-3);
@@ -96,15 +100,16 @@
   --t-name: 400 var(--name-size)/0.95 var(--font-name);
   --t-title: 600 2rem/2.5rem var(--font-ui);
   --t-role: 600 1.125rem/1.5rem var(--font-ui);
-  --t-status: 400 0.875rem/1.25rem var(--font-text);
+  --t-status: 400 1rem/1.5rem var(--font-text);
   --t-lead: 400 1.0625rem/1.625rem var(--font-text);
-  --t-lead-tight: 400 1.5rem/2rem var(--font-text);
+  --t-available: 400 1.0625rem/1.625rem var(--font-text);
+  --t-available-sm: 400 0.875rem/1.25rem var(--font-text);
   --t-body: 400 1.25rem/2rem var(--font-text);
   --t-body-sm: 400 1.125rem/1.75rem var(--font-text);
   --t-card: 400 1rem/1.5rem var(--font-text);
-  --t-button: 500 1.25rem/1.75rem var(--font-ui);
+  --t-button: 500 1.0625rem/1.5rem var(--font-ui);
   --t-nav: 400 1.125rem/1.5rem var(--font-ui);
-  --t-nav-panel: 400 1.25rem/1.75rem var(--font-ui);
+  --t-nav-sm: 400 1rem/1.5rem var(--font-ui);
   --t-link: 500 1.125rem/1.75rem var(--font-ui);
   --t-marquee: 500 0.8125rem/1.25rem var(--font-ui);
   --t-fine: 400 1rem/1.5rem var(--font-ui);
@@ -121,7 +126,13 @@
     --name-size: min(112px, calc((100vw - 2 * var(--page-gutter)) / 10));
     --t-title: 600 3rem/3.5rem var(--font-ui);
     --t-role: 600 2rem/2.5rem var(--font-ui);
-    --t-status: 400 1rem/1.5rem var(--font-text);
+    --button-h: 64px;
+    --button-w: 252px;
+    --button-pad: 16px 32px;
+    --available-gap: 8px;
+    --t-available: 400 1.5rem/2rem var(--font-text);
+    --t-available-sm: 400 1.125rem/1.75rem var(--font-text);
+    --t-button: 500 1.25rem/1.75rem var(--font-ui);
     --t-lead: 400 1.5rem/2.5rem var(--font-text);
     --t-marquee: 500 1rem/1.5rem var(--font-ui);
     --t-switch: 500 1rem/1 var(--font-text);
@@ -156,8 +167,6 @@
   --art-gray-44: #444444;
   --art-gray-55: #555555;
   --art-gray-66: #666666;
-  --art-gray-77: #777777;
-  --art-gray-8a: #8A8A8A;
   --art-gray-99: #999999;
   --art-gray-9a: #9A9A9A;
   --art-gray-bb: #BBBBBB;

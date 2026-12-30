@@ -44,19 +44,14 @@
 <header class="site-header wrap" id="top">
   <a class="site-header__name" href="#top">amanda caldas</a>
   <div class="site-header__right">
-    <!-- Links com hidden: basta tirar o atributo para ligar -->
-    <button type="button" class="menu-button" aria-expanded="false" aria-controls="site-nav" aria-label="menu">
-      <svg class="menu-button__open" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      <svg class="menu-button__close" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
-    </button>
+    <!-- my shelf fica com hidden até a página existir: basta tirar o atributo -->
     <nav class="site-nav" id="site-nav" aria-label="main">
       <a href="#work" aria-current="page">work</a>
-      <a href="#about" hidden>about</a>
+      <a href="#about">about</a>
       <a href="/my-shelf/" hidden>my shelf</a>
-      <a href="/writing/" hidden>writing</a>
       <a href="https://drive.google.com/file/d/1QOArd3FvOOF7_476XPd9VYaHMqSNtpHu/view?usp=sharing" target="_blank" rel="noopener" data-umami-event="resume_click" data-umami-event-location="header">resume</a>
     </nav>
-    <a class="lang-switch" href="/pt/" hreflang="pt-BR" lang="pt-BR" aria-label="português" hidden><span class="lang-switch__knob" aria-hidden="true">en</span></a>
+    <a class="lang-switch" href="/pt/" hreflang="pt-BR" lang="pt-BR" aria-label="português" data-umami-event="lang_pt_click"><span class="lang-switch__knob" aria-hidden="true">en</span></a>
   </div>
 </header>
 
@@ -99,8 +94,8 @@
 </div>
 <div class="bx-scr bx-chat"><div class="bx-hd"># conteúdo<span>Borô responde aqui</span></div>
 <div class="bx-m1"><span class="bx-av bx-av--u" style="top:42px">PD</span><p class="bx-n" style="top:43px">Product designer<i>10:42</i></p><p class="bx-t" style="top:55px">@Borô como escrevo valores? R$1000 ou R$ 1.000,00?</p></div>
-<div class="bx-dots"><img class="bx-av" src="/assets/img/boro.png" alt="" width="22" height="22" loading="lazy"><span style="left:46px"></span><span style="left:54px;animation-delay:.15s"></span><span style="left:62px;animation-delay:.3s"></span></div>
-<div class="bx-rep"><img class="bx-av" src="/assets/img/boro.png" alt="" width="22" height="22" loading="lazy" style="top:86px"><p class="bx-n" style="top:87px">Borô<b>APP</b><i>10:42</i></p><p class="bx-t" style="top:99px">Use <b>R$ 1.000,00</b>: espaço depois do R$, ponto no milhar e vírgula nos centavos.</p></div>
+<div class="bx-dots"><img class="bx-av" src="/assets/img/boro-64.webp" alt="" width="22" height="22" loading="lazy"><span style="left:46px"></span><span style="left:54px;animation-delay:.15s"></span><span style="left:62px;animation-delay:.3s"></span></div>
+<div class="bx-rep"><img class="bx-av" src="/assets/img/boro-64.webp" alt="" width="22" height="22" loading="lazy" style="top:86px"><p class="bx-n" style="top:87px">Borô<b>APP</b><i>10:42</i></p><p class="bx-t" style="top:99px">Use <b>R$ 1.000,00</b>: espaço depois do R$, ponto no milhar e vírgula nos centavos.</p></div>
 <span class="bx-src"><svg viewBox="0 0 24 24" width="9" height="9"><path d="M6 3h8l4 4v14H6Z M14 3v4h4" fill="none" stroke-width="2" stroke-linejoin="round" style="stroke:var(--art-gray-33)"></path></svg>Guia de conteúdo › Valores monetários e moedas</span>
 <div class="bx-tb"><div class="bx-row bx-row--h bx-c0"><span>Faça</span><span>Não faça</span></div><div class="bx-row bx-ok bx-c1"><span>R$ 1.000,00</span><span>R$1000 ou R$1.000</span></div><div class="bx-row bx-ok bx-c2"><span>R$ 1.500,00</span><span>R$ 1500 ou R$ 1,5k</span></div></div>
 <div class="bx-cmp"><span class="bx-ph">Mensagem para #conteúdo</span><span class="bx-typed">@Borô como escrevo valores? R$1000 ou R$ 1.000,00?</span><span class="bx-send"><svg viewBox="0 0 24 24" width="11" height="11"><path d="M4 12l16-8-6 16-2.5-6.5Z" style="fill:var(--art-white)"></path></svg></span></div>
@@ -172,9 +167,10 @@
     <h2 class="title" id="about-title">about</h2>
     <div class="about__cols">
       <div class="about__text">
-        <p>I’m usually the person teams come to when content needs structure, and I’ve built that from scratch twice, as the first content designer at Méliuz and Caju.</p>
-        <p>What I always ask about early on is constraints, a habit from 7 years in Brazilian fintech (payments, cashback, benefits and payroll loans), where the terms are complicated, the rules are strict and there’s very little room for losing someone’s trust.</p>
-        <p>I spent two and a half years in customer support at EBANX before becoming a UX writer, so whenever I join a new team, support tickets are one of the first things I look at, because that’s where unclear copy shows up.</p>
+        <p>I’ve spent seven years helping teams make content work better for people. Twice, I joined organizations as their first content designer, building the foundations for a more structured and consistent practice.</p>
+        <p>My background is in Brazilian fintech, across payments, benefits and payroll loans. In these environments, words carry real weight. Good content means understanding product logic, business constraints and what people need to make informed decisions.</p>
+        <p>I enjoy working beyond individual screens, creating systems and tools that help teams do better work. My work has helped cut content review cycles by 60% and document an internal AI content agent now used for around 170 interactions a month.</p>
+        <p>My path here wasn’t exactly linear, and I think that’s part of what makes my perspective different. I have a degree in Biotechnology and spent two and a half years in customer support before finding my way into UX writing. A few unexpected turns, but they’ve given me a broader toolkit for solving problems.</p>
       </div>
       <section aria-label="experience">
         <ol class="jobs">
@@ -189,24 +185,24 @@
     </div>
     <div class="photos">
       <picture class="photos__item">
-        <source type="image/avif" srcset="/assets/img/about-1-256.avif 256w, /assets/img/about-1-384.avif 384w, /assets/img/about-1-552.avif 552w" sizes="(min-width: 1024px) 184px, 128px">
-        <img src="/assets/img/about-1-384.jpg" srcset="/assets/img/about-1-256.jpg 256w, /assets/img/about-1-384.jpg 384w, /assets/img/about-1-552.jpg 552w" sizes="(min-width: 1024px) 184px, 128px" alt="Amanda sitting cross-legged on the floor in front of a sofa, untangling earphone cables beside a laptop" width="552" height="828" loading="lazy" decoding="async">
+        <source type="image/avif" srcset="/assets/img/about-1-256.avif 256w, /assets/img/about-1-384.avif 384w, /assets/img/about-1-552.avif 552w" sizes="(min-width: 1024px) 184px, 150px">
+        <img src="/assets/img/about-1-384.jpg" srcset="/assets/img/about-1-256.jpg 256w, /assets/img/about-1-384.jpg 384w, /assets/img/about-1-552.jpg 552w" sizes="(min-width: 1024px) 184px, 150px" alt="Amanda sitting cross-legged on the floor in front of a sofa, untangling earphone cables beside a laptop" width="552" height="828" loading="lazy" decoding="async">
       </picture>
       <picture class="photos__item">
-        <source type="image/avif" srcset="/assets/img/about-2-256.avif 256w, /assets/img/about-2-384.avif 384w, /assets/img/about-2-552.avif 552w" sizes="(min-width: 1024px) 184px, 128px">
-        <img src="/assets/img/about-2-384.jpg" srcset="/assets/img/about-2-256.jpg 256w, /assets/img/about-2-384.jpg 384w, /assets/img/about-2-552.jpg 552w" sizes="(min-width: 1024px) 184px, 128px" alt="Amanda resting her face on her hand and smiling, in a striped shirt" width="552" height="828" loading="lazy" decoding="async">
+        <source type="image/avif" srcset="/assets/img/about-2-256.avif 256w, /assets/img/about-2-384.avif 384w, /assets/img/about-2-552.avif 552w" sizes="(min-width: 1024px) 184px, 150px">
+        <img src="/assets/img/about-2-384.jpg" srcset="/assets/img/about-2-256.jpg 256w, /assets/img/about-2-384.jpg 384w, /assets/img/about-2-552.jpg 552w" sizes="(min-width: 1024px) 184px, 150px" alt="Amanda resting her face on her hand and smiling, in a striped shirt" width="552" height="828" loading="lazy" decoding="async">
       </picture>
       <picture class="photos__item">
-        <source type="image/avif" srcset="/assets/img/about-3-256.avif 256w, /assets/img/about-3-384.avif 384w, /assets/img/about-3-552.avif 552w" sizes="(min-width: 1024px) 184px, 128px">
-        <img src="/assets/img/about-3-384.jpg" srcset="/assets/img/about-3-256.jpg 256w, /assets/img/about-3-384.jpg 384w, /assets/img/about-3-552.jpg 552w" sizes="(min-width: 1024px) 184px, 128px" alt="Amanda seen from above, smiling and holding her glasses" width="552" height="828" loading="lazy" decoding="async">
+        <source type="image/avif" srcset="/assets/img/about-3-256.avif 256w, /assets/img/about-3-384.avif 384w, /assets/img/about-3-552.avif 552w" sizes="(min-width: 1024px) 184px, 150px">
+        <img src="/assets/img/about-3-384.jpg" srcset="/assets/img/about-3-256.jpg 256w, /assets/img/about-3-384.jpg 384w, /assets/img/about-3-552.jpg 552w" sizes="(min-width: 1024px) 184px, 150px" alt="Amanda seen from above, smiling and holding her glasses" width="552" height="828" loading="lazy" decoding="async">
       </picture>
       <picture class="photos__item">
-        <source type="image/avif" srcset="/assets/img/about-4-256.avif 256w, /assets/img/about-4-384.avif 384w, /assets/img/about-4-552.avif 552w" sizes="(min-width: 1024px) 184px, 128px">
-        <img src="/assets/img/about-4-384.jpg" srcset="/assets/img/about-4-256.jpg 256w, /assets/img/about-4-384.jpg 384w, /assets/img/about-4-552.jpg 552w" sizes="(min-width: 1024px) 184px, 128px" alt="Amanda in glasses and an open striped shirt over a gray top, smiling" width="552" height="828" loading="lazy" decoding="async">
+        <source type="image/avif" srcset="/assets/img/about-4-256.avif 256w, /assets/img/about-4-384.avif 384w, /assets/img/about-4-552.avif 552w" sizes="(min-width: 1024px) 184px, 150px">
+        <img src="/assets/img/about-4-384.jpg" srcset="/assets/img/about-4-256.jpg 256w, /assets/img/about-4-384.jpg 384w, /assets/img/about-4-552.jpg 552w" sizes="(min-width: 1024px) 184px, 150px" alt="Amanda in glasses and an open striped shirt over a gray top, smiling" width="552" height="828" loading="lazy" decoding="async">
       </picture>
       <picture class="photos__item">
-        <source type="image/avif" srcset="/assets/img/about-5-256.avif 256w, /assets/img/about-5-384.avif 384w, /assets/img/about-5-552.avif 552w" sizes="(min-width: 1024px) 184px, 128px">
-        <img src="/assets/img/about-5-384.jpg" srcset="/assets/img/about-5-256.jpg 256w, /assets/img/about-5-384.jpg 384w, /assets/img/about-5-552.jpg 552w" sizes="(min-width: 1024px) 184px, 128px" alt="Amanda sitting on the floor against a brown backdrop, one hand in her hair, looking to the side" width="552" height="828" loading="lazy" decoding="async">
+        <source type="image/avif" srcset="/assets/img/about-5-256.avif 256w, /assets/img/about-5-384.avif 384w, /assets/img/about-5-552.avif 552w" sizes="(min-width: 1024px) 184px, 150px">
+        <img src="/assets/img/about-5-384.jpg" srcset="/assets/img/about-5-256.jpg 256w, /assets/img/about-5-384.jpg 384w, /assets/img/about-5-552.jpg 552w" sizes="(min-width: 1024px) 184px, 150px" alt="Amanda sitting on the floor against a brown backdrop, one hand in her hair, looking to the side" width="552" height="828" loading="lazy" decoding="async">
       </picture>
     </div>
   </section>
