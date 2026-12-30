@@ -54,6 +54,7 @@ Cerca de 30% do tráfego do portfólio vem do celular. Por isso, o mobile deixou
 
 - **Lighthouse da home, depois do PR #15:** 100 em desempenho, acessibilidade, boas práticas e SEO, no mobile e no desktop. Na auditoria da v1 (`docs/baseline-v1.md`, 07/12), a home tinha 90 em desempenho no mobile e 94 em acessibilidade. A marca de 100 virou regra no `CLAUDE.md`.
 - **Sem botão de pausa nos movimentos contínuos** (letreiro, fotos, gato e ilustrações), por decisão da Amanda. O que existe: o letreiro para no hover, no celular só o card do centro anima, e quem pede menos movimento no sistema não vê animação. Fica registrado que isso não atende ao critério 2.2.2 da WCAG (pausar, parar ou esconder).
+- **Português como teste, não como tradução.** O site foi escrito em inglês; uma versão em português exige localizar, não só traduzir, e não cabe no prazo. Por isso, `/pt/` fica como página "em breve", e os cliques no switch e as visitas a essa página dizem se o trabalho vale a pena. O risco é perder um recrutador brasileiro que não lê inglês e desiste ao ver tudo em inglês; por isso, o teste dura pouco tempo.
 - **`CLAUDE.md` reescrito** para descrever o que está no ar e ser a única fonte da verdade: três sessões, branches `v2-<bloco>`, ambiente de teste, endereços, Umami, escala mobile, gatos, sombras e a home atual. A passagem de design, a especificação e o documento de identidade viraram histórico.
 
 ### Momento-chave
