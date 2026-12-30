@@ -6,6 +6,7 @@ Portfólio de Amanda Caldas, Senior Content Designer. A v1 está no ar em amanda
 - Diário de bordo: `DEVLOG.md` e `docs/`
 - Wireframes: [canvas no Claude Design](https://claude.ai/artifact/VKUJ8aYBtUEGu2bHP2quxn) e o arquivo do Figma "Portfólio v2 — wireframes da home" (fileKey `3HKKwOdiU2L8i3Rc1BXhrv`)
 - Passagem para a sessão de design: `docs/passagem-design.md`
+- Especificação do código da home: `docs/spec-home-v2.md`
 
 ## Duas sessões, dois papéis (desde 21/12)
 
@@ -21,8 +22,10 @@ Portfólio de Amanda Caldas, Senior Content Designer. A v1 está no ar em amanda
 
 ## Stack
 
-- HTML + CSS estático, sem framework e sem etapa de build. `lang.js` troca o idioma.
-- EN é o idioma principal; PT é opção. Os dois ficam no HTML com as classes `.en` e `.pt`.
+- HTML + CSS estático, sem framework e sem etapa de build. Servido pelo Cloudflare (Worker `portfolio-v2`, production branch `v2`) até o go-live.
+- EN é o idioma principal, na raiz (`/`). PT vem depois, em `/pt/`, com os mesmos caminhos. Cada idioma é uma página própria; o switch é um link entre as duas.
+- Cases em endereços genéricos: `/case-1/`, `/case-2/`, `/case-3/`.
+- Umami com `data-tag="v2"` na v2.
 - Público: recrutadores e gerentes de design de agências que contratam na LATAM para empresas dos EUA (fintech e software).
 
 ## Constraints do design system
@@ -30,7 +33,7 @@ Portfólio de Amanda Caldas, Senior Content Designer. A v1 está no ar em amanda
 1. Nenhuma cor, espaço, duração ou breakpoint fora de `css/tokens.css`. Componentes usam tokens semânticos (`--color-action`), não primitivos.
 2. Contraste mínimo WCAG 2.2 AA: 4.5:1 para texto, 3:1 para texto grande e UI.
 3. Foco sempre visível, com um único estilo de `:focus-visible`.
-4. Toda string `.en` tem par `.pt`; `title`, `aria-label` e `alt` também mudam com o idioma.
+4. Toda página EN terá um par em `/pt/` quando o português entrar; `title`, `aria-label` e `alt` também são traduzidos.
 5. Motion anima só `transform` e `opacity`, fica abaixo de 500 ms em UI e respeita `prefers-reduced-motion`.
 6. Toda imagem tem `width`/`height`, `loading="lazy"` (exceto acima da dobra) e `srcset`. Meta de peso: nenhum case acima de 1 MB.
 7. Site estático: o conteúdo é legível sem JavaScript.
