@@ -49,7 +49,8 @@
 }
 
 /* ---- selected work ---- */
-.work { padding-top: var(--space-8); }
+.work { padding-top: var(--space-6); }
+@media (min-width: 768px) { .work { padding-top: var(--space-8); } }
 .work__inner { container-type: inline-size; }
 /* --u é 1 px do desenho do card (480 × 680), já na escala da tela */
 .work__grid { --u: calc(min(100cqw, 480px) / 480); display: grid; grid-template-columns: calc(var(--card-w) * var(--u)); justify-content: center; gap: var(--card-gap); margin-top: var(--space-5); }

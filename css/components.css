@@ -37,7 +37,7 @@ html[lang^="pt"] .lang-switch__knob { transform: translateX(calc(var(--switch-w)
 
 /* ---- footer ---- */
 .site-footer { position: relative; overflow: hidden; }
-.site-footer__inner { display: flex; flex-direction: column; gap: var(--space-8); padding-block: var(--space-8) var(--space-4); }
+.site-footer__inner { display: flex; flex-direction: column; gap: var(--space-5); padding-block: var(--space-8) var(--space-4); }
 .contact { display: flex; flex-direction: column; align-items: center; gap: var(--space-4); text-align: center; }
 .contact__open { font: var(--t-available); text-wrap: balance; }
 .contact__where { margin-top: var(--available-gap); font: var(--t-available-sm); }
@@ -45,6 +45,7 @@ html[lang^="pt"] .lang-switch__knob { transform: translateX(calc(var(--switch-w)
 .contact__links a, .site-footer__end a { display: inline-block; padding-block: 10px; }
 .site-footer__end { display: flex; flex-direction: column; align-items: center; gap: var(--space-1); padding-bottom: 120px; font: var(--t-fine); }
 @media (min-width: 768px) {
+  .site-footer__inner { gap: var(--space-8); }
   .site-footer__end { flex-direction: row; justify-content: space-between; padding-bottom: 0; }
 }
 
