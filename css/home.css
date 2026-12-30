@@ -59,6 +59,7 @@
 .case-card { position: relative; display: flex; flex-direction: column; height: 100%; min-height: calc(var(--card-h) * var(--u)); padding: calc(28 * var(--u)) calc(28 * var(--u)) calc(68 * var(--u)); border: var(--stroke-card) solid var(--color-border-card); border-radius: var(--radius-card); background: var(--color-bg); text-align: center; text-decoration: none; transition: transform var(--dur-switch) var(--ease-pop); }
 /* a sombra é uma camada própria, para animar só opacity */
 .case-card::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: var(--shadow-card); opacity: 0; pointer-events: none; transition: opacity var(--dur-switch) ease-out; }
+.case-card { scroll-margin-block: var(--space-4); } /* folga para o anel de foco não cortar na borda da tela */
 .case-card:hover, .case-card:focus-visible { transform: translateY(-10px) scale(1.04); z-index: 1; }
 .case-card:hover::after, .case-card:focus-visible::after { opacity: 1; }
 .case-card__window { container-type: inline-size; flex: none; width: 100%; aspect-ratio: 424 / 352; border-radius: var(--radius-window); overflow: hidden; background: var(--color-window); }

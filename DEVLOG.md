@@ -33,7 +33,11 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 ### Conferido
 
 - 320, 390, 768, 1024 e 1440 px, sem rolagem lateral; reduced motion; sem JavaScript; animação do gato; menu mobile; copiar e-mail.
-- **Falta:** Lighthouse, navegação completa por teclado e o build no Cloudflare.
+- **Teclado:** home, case 1 e styleguide percorridos só com Tab, Enter, espaço e Esc. Dois ajustes:
+  - No menu mobile, o Tab pulava os links e ia para os cards, com o menu aberto. O botão agora vem antes do menu no HTML, e o menu fecha quando o foco sai dele.
+  - O anel de foco dos cards ficava cortado no fim da tela. Os cards ganharam uma folga de rolagem.
+- **Cloudflare:** build aprovado e home publicada no ambiente de teste.
+- **Falta:** Lighthouse.
 
 ### Para revisar
 

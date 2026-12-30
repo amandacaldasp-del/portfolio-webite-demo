@@ -7,6 +7,11 @@ if (button && nav) {
   const set = (open) => { button.setAttribute('aria-expanded', String(open)); nav.classList.toggle('is-open', open); };
   button.addEventListener('click', () => set(button.getAttribute('aria-expanded') !== 'true'));
   nav.addEventListener('click', (e) => { if (e.target.closest('a')) set(false); });
+  // o foco saiu do menu pelo teclado: fecha, para não cobrir a página
+  nav.addEventListener('focusout', (e) => {
+    const to = e.relatedTarget;
+    if (to && !nav.contains(to) && to !== button) set(false);
+  });
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') { set(false); button.focus(); }
   });
