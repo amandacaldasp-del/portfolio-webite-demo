@@ -4,6 +4,7 @@
 .hero { display: flex; flex-direction: column; align-items: center; padding-block: var(--space-3) var(--space-5); text-align: center; }
 .hero__status { display: inline-flex; align-items: center; gap: var(--space-1); margin-bottom: 20px; color: var(--color-text-muted); font: var(--t-status); }
 .hero__status::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: var(--radius-pill); background: var(--color-accent); }
+.hero__flag { flex: none; width: 20px; height: 14px; }
 .hero__role { margin-block: 12px var(--space-2); font: var(--t-role); letter-spacing: var(--tracking-title); }
 .hero__lead { max-width: var(--lead-max); font: var(--t-lead); text-wrap: balance; }
 
@@ -49,7 +50,8 @@
 }
 
 /* ---- selected work ---- */
-.work { padding-top: var(--space-8); }
+.work { padding-top: var(--space-6); }
+@media (min-width: 768px) { .work { padding-top: var(--space-8); } }
 .work__inner { container-type: inline-size; }
 /* --u é 1 px do desenho do card (480 × 680), já na escala da tela */
 .work__grid { --u: calc(min(100cqw, 480px) / 480); display: grid; grid-template-columns: calc(var(--card-w) * var(--u)); justify-content: center; gap: var(--card-gap); margin-top: var(--space-5); }
@@ -79,7 +81,8 @@
 }
 
 /* ---- about ---- */
-.about { padding-top: var(--space-8); }
+.about { padding-top: var(--space-6); }
+@media (min-width: 768px) { .about { padding-top: var(--space-8); } }
 .about__cols { display: grid; gap: var(--space-3); margin-top: 40px; }
 .about__text { display: flex; flex-direction: column; gap: var(--space-3); max-width: var(--text-max); }
 .jobs { display: flex; flex-direction: column; gap: var(--space-2); }

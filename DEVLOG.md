@@ -4,6 +4,16 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 
 ---
 
+## Diário de bordo — 30/12/2026 (quarta) · Espaços do mobile e texto do footer
+
+- **Linha do topo do hero:** "Open to full-time roles and freelance projects" virou "Remote • Based in Brazil", com a bandeira do Brasil, no desktop e no mobile. A bandeira é um SVG: o emoji foi descartado porque o Windows mostra as letras "BR" no lugar. A disponibilidade continua no footer.
+- **Texto do footer:** "remote" virou "Based in Brazil (remote)", em todas as páginas com footer. O "overlapping US hours" continua depois do ponto.
+- **O que mudou:** no mobile, o espaço entre o letreiro e "selected work" foi de 128 para 64 px, e o espaço entre os links do footer e "built with Claude Code" foi de 128 para 48 px. Os espaços antes de "about" e de "let's work together" também foram para 64 px. A partir de 768 px, nada muda.
+- **Por quê:** a Amanda achou esses vazios grandes demais no celular. Eles usavam a mesma medida do desktop.
+- **Alternativa descartada:** mexer só em "selected work" e no fim do footer, como na primeira versão. As outras seções ficariam com o dobro do espaço.
+
+---
+
 ## Diário de bordo — 30/12/2026 (quarta) · Primeiro lançamento no ambiente de teste
 
 **Fase:** semana 4. A home v2 está no ar no ambiente de teste (`portfolio-v2.amandacaldas-p.workers.dev`, protegido por Access). O site atual segue intacto em `amandacaldas-p.com.br`.
