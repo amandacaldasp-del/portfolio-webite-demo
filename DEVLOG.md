@@ -4,6 +4,63 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 
 ---
 
+## Diário de bordo — 30/12/2026 (quarta) · Primeiro lançamento no ambiente de teste
+
+**Fase:** semana 4. A home v2 está no ar no ambiente de teste (`portfolio-v2.amandacaldas-p.workers.dev`, protegido por Access). O site atual segue intacto em `amandacaldas-p.com.br`.
+
+Entrada da sessão de gerenciamento. O código do dia está nas duas entradas abaixo, escritas pela sessão de código.
+
+### O que fizemos
+
+- **Escopo da primeira subida:** só a home, em desktop e mobile. My shelf, os três cases e o português ficam para as próximas versões, já com endereço reservado.
+- **Estrutura de endereços:** inglês na raiz e português em `/pt/`, com os mesmos caminhos, para o Umami separar os acessos por idioma. Os cases ganharam nomes genéricos (`/case-1/`, `/case-2/`, `/case-3/`), para o conteúdo poder mudar sem mudar o endereço. Por enquanto, os três levam a páginas "em breve".
+- **Menu:** só aparecem links que levam a uma página que existe. Os outros ficam no código, escondidos, prontos para ligar.
+- **Cloudflare conferido:** o Worker `portfolio-v2` publica a branch `v2` no endereço de teste, gera previews para as outras branches e não usa o domínio oficial.
+- **Umami:** o site atual passou a marcar as visitas como `v1` (PR #12, às 10h09). A v2 entra com a tag `v2`. Depois do go-live, as versões se comparam pelo filtro de tag, sem depender da data.
+- **Uma terceira sessão, só para o código**, a partir de `docs/spec-home-v2.md`. Ela começa com o contexto limpo e gasta menos tokens do que continuar numa conversa longa. No mesmo dia, ela fez os PRs #13 (home em código), #14 (teclado) e #15 (handoff de design).
+
+### Mobile: uma experiência própria
+
+Cerca de 30% do tráfego do portfólio vem do celular. Por isso, o mobile deixou de ser a versão desktop encolhida:
+
+- **Motion do header:** no celular, o gato não faz a corrida de cerca de 10 s sobre o nome. Ele já aparece dormindo, e um toque nele abre um olho por um instante. A página fica leve e o nome é lido na hora.
+- **Hierarquia das fontes:** uma escala própria para o mobile. O nome vai até 60 px (112 px no desktop), os títulos ficam em 32/40 px (48/56 no desktop), e o texto do hero e a disponibilidade em 17/26 px (24/40 e 24/32 no desktop).
+- **Fotos menores:** no about, três fotos em leque em vez de cinco.
+- **Header e footer enxutos:** o header mostra só os links e o switch numa linha, sem nome e sem menu ☰; o footer tem texto e botão menores.
+
+### Feito entre 23 e 29/12 e não registrado na época
+
+- My shelf aprovada em 24/12.
+- Home oficial em 26/12: about em colunas, selected work estático (o carrossel saiu) e a seção de experiência na versão minimalista. Também foram testadas as versões "caminho", "faixa azul" e "design journey".
+- Cases em alta fidelidade no canvas: Festival (26/12), Content Ops (28/12) e Content Discovery (29/12).
+
+### Decisões
+
+| Tema | Decisão |
+| --- | --- |
+| Primeira subida | Só a home, desktop e mobile |
+| Endereços | EN na raiz, PT em `/pt/`, cases em `/case-1/` a `/case-3/` |
+| Menu | Só links para páginas que existem; os outros escondidos no código |
+| Umami | Mesmo site, com tag `v1` no atual e `v2` na nova versão |
+| Mobile | Experiência própria: gato parado, escala de fontes própria, menos fotos |
+| Sessões | Gerenciamento, design e código, cada uma numa conversa |
+
+### Para revisar
+
+- O `CLAUDE.md` ainda descreve o carrossel, o footer e o menu antigos. A convenção de branches `v2/<bloco>` não funciona no GitHub enquanto existir a branch `v2`; na prática, está em uso `v2-<bloco>`.
+- Há imagens da v1 soltas na raiz do repositório (`event-*.png`, `portrait-*.jpg`, `if-design-award.png`). Confirmar se são usadas antes de apagar.
+- Movimento contínuo sem botão de pausa no mobile (WCAG 2.2.2) e o Lighthouse, que ainda não rodou.
+
+### Momento-chave
+
+A Amanda redesenhou o mobile a partir de um dado: 30% das visitas vêm do celular. A versão pequena virou uma experiência pensada para quem chega pelo telefone.
+
+### Material para vídeo e artigo
+
+A primeira subida em ambiente de teste com o site atual no ar; a tag do Umami para comparar versões; e o mobile redesenhado a partir dos dados de tráfego.
+
+---
+
 ## Diário de bordo — 30/12/2026 (quarta) · Handoff da home aplicado
 
 Alterações do handoff de design de 30/12, na branch `v2-handoff-home`.
