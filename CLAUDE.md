@@ -42,7 +42,7 @@ Se outro documento discordar (passagem de design, especificação, documento de 
 | --- | --- |
 | `/` | Home em inglês |
 | `/case-1/`, `/case-2/`, `/case-3/` | Páginas "coming soon". Os nomes são genéricos de propósito: o conteúdo pode mudar sem mudar o endereço. A ordem segue os cards da home |
-| `/pt/` | Página "em breve" em português. É um teste curto: os cliques no switch (`lang_pt_click`) e as visitas a `/pt/` dizem se vale localizar o site |
+| `/pt/` | Página "em breve" em português. É um teste de quatro semanas depois do go-live (até 03/02/2027): se mais de 15% das visitas da v2 clicarem em "pt" (`lang_pt_click`), a versão em português entra no plano |
 | `/my-shelf/` | Reservado; o link já está no menu, com `hidden` |
 
 - **Idiomas:** inglês na raiz e português em `/pt/`, com os mesmos caminhos quando existir (`/pt/case-1/`). Cada idioma é uma página própria, com `lang` próprio. O switch é um link para a página equivalente no outro idioma, não um botão.
