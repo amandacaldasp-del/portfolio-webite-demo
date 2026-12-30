@@ -7,9 +7,9 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 ## Diário de bordo — 30/12/2026 (quarta) · Espaços do mobile e texto do footer
 
 - **Texto do footer:** "remote" virou "Based in Brazil (remote)", em todas as páginas com footer. O "overlapping US hours" continua depois do ponto.
-- **O que mudou:** no mobile, o espaço entre o letreiro e "selected work" foi de 128 para 64 px, e o espaço entre os links do footer e "built with Claude Code" foi de 128 para 48 px. A partir de 768 px, nada muda.
-- **Por quê:** a Amanda achou os dois vazios grandes demais no celular. Eles usavam a mesma medida do desktop.
-- **Alternativa descartada:** reduzir todas as seções do mobile. O pedido era só para esses dois pontos.
+- **O que mudou:** no mobile, o espaço entre o letreiro e "selected work" foi de 128 para 64 px, e o espaço entre os links do footer e "built with Claude Code" foi de 128 para 48 px. Os espaços antes de "about" e de "let's work together" também foram para 64 px. A partir de 768 px, nada muda.
+- **Por quê:** a Amanda achou esses vazios grandes demais no celular. Eles usavam a mesma medida do desktop.
+- **Alternativa descartada:** mexer só em "selected work" e no fim do footer, como na primeira versão. As outras seções ficariam com o dobro do espaço.
 
 ---
 
