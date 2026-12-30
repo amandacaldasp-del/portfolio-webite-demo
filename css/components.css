@@ -8,24 +8,19 @@
 .site-nav a { color: var(--color-text-muted); text-decoration: none; }
 .site-nav a[aria-current] { color: var(--color-text); font-weight: 500; }
 .site-nav a:hover, .site-header__name:hover { color: var(--color-accent); }
-.menu-button { display: none; order: 2; width: var(--touch); height: var(--touch); padding: 0; border: 0; background: transparent; cursor: pointer; align-items: center; justify-content: center; }
-.menu-button svg { width: var(--icon); height: var(--icon); fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
-.menu-button__close, .menu-button[aria-expanded="true"] .menu-button__open { display: none; }
-.menu-button[aria-expanded="true"] .menu-button__close { display: block; }
 
 @media (min-width: 768px) {
   .site-header { padding-block: var(--space-4); }
   .site-header__right { gap: var(--space-4); }
   .site-nav { gap: var(--space-4); }
 }
+/* no mobile o nome sai do header (o hero já mostra); links e switch dividem uma linha, sem menu */
 @media (max-width: 767.98px) {
-  .site-header { min-height: calc(var(--touch) + 40px); }
-  .site-nav a { padding-block: 10px; }
-  /* sem JavaScript os links continuam na linha; com ele, vão para o painel */
-  .js .menu-button { display: flex; }
-  .js .site-nav { position: absolute; z-index: 30; top: 100%; left: 0; right: 0; display: none; flex-direction: column; gap: 0; padding: 4px var(--page-gutter) var(--space-2); background: var(--color-bg); border-bottom: 1px solid var(--color-border-soft); font: var(--t-nav-panel); }
-  .js .site-nav.is-open { display: flex; }
-  .js .site-nav a { padding-block: 12px; }
+  .site-header__name { display: none; }
+  .site-header__name--keep { display: block; }
+  .site-header__right { flex: 1; justify-content: space-between; }
+  .site-nav { gap: var(--nav-gap); font: var(--t-nav-sm); }
+  .site-nav a { padding-block: 10px; margin-block: -10px; white-space: nowrap; }
 }
 
 /* ---- switch en/pt: um link para a página no outro idioma ---- */
@@ -35,7 +30,7 @@
 html[lang^="pt"] .lang-switch__knob { transform: translateX(calc(var(--switch-w) - var(--switch-knob) - 2 * var(--pad))); }
 
 /* ---- botão principal ---- */
-.button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-width: var(--button-w); min-height: var(--button-h); padding: var(--space-2) var(--space-4); border: 0; border-radius: var(--radius-pill); background: var(--color-action); color: var(--color-on-action); font: var(--t-button); cursor: pointer; transition: transform var(--dur-press) var(--ease-spring); }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-width: var(--button-w); min-height: var(--button-h); padding: var(--button-pad); border: 0; border-radius: var(--radius-pill); background: var(--color-action); color: var(--color-on-action); font: var(--t-button); cursor: pointer; transition: transform var(--dur-press) var(--ease-spring); }
 .button:hover { transform: scale(var(--press-grow)); }
 .button:active { transform: scale(var(--press-shrink)); }
 .button svg { width: var(--icon); height: var(--icon); flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
@@ -44,8 +39,8 @@ html[lang^="pt"] .lang-switch__knob { transform: translateX(calc(var(--switch-w)
 .site-footer { position: relative; overflow: hidden; }
 .site-footer__inner { display: flex; flex-direction: column; gap: var(--space-8); padding-block: var(--space-8) var(--space-4); }
 .contact { display: flex; flex-direction: column; align-items: center; gap: var(--space-4); text-align: center; }
-.contact__open { font: var(--t-lead-tight); text-wrap: balance; }
-.contact__where { margin-top: var(--space-1); font: var(--t-body-sm); }
+.contact__open { font: var(--t-available); text-wrap: balance; }
+.contact__where { margin-top: var(--available-gap); font: var(--t-available-sm); }
 .contact__links { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2) var(--space-4); font: var(--t-link); }
 .contact__links a, .site-footer__end a { display: inline-block; padding-block: 10px; }
 .site-footer__end { display: flex; flex-direction: column; align-items: center; gap: var(--space-1); padding-bottom: 120px; font: var(--t-fine); }
@@ -63,6 +58,8 @@ html[lang^="pt"] .lang-switch__knob { transform: translateX(calc(var(--switch-w)
 
 /* ---- página "em breve" ---- */
 .soon { display: flex; flex-direction: column; align-items: center; gap: var(--space-3); padding-block: var(--space-8) 0; text-align: center; }
+.soon p { text-wrap: balance; }
+.soon__cat { width: 126px; height: 66px; }
 .soon a { padding-block: 10px; font: var(--t-link); }
 
 @media (prefers-reduced-motion: reduce) {
