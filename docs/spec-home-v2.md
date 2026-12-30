@@ -51,8 +51,13 @@ Canvas no Claude Design: https://claude.ai/artifact/VKUJ8aYBtUEGu2bHP2quxn (slug
 
 ## Menu
 
-- **work:** leva a `#work` na home.
-- **my shelf, writing, resume:** confirmar com a Amanda antes de codar. As páginas my shelf e writing ainda não existem. O resume pode ir para o PDF que já está no footer.
+Só entram no menu links que levam a uma página que existe. Os outros ficam no código, com o atributo `hidden`, como o switch:
+
+- **work:** visível, leva a `#work` na home.
+- **resume:** visível, abre o PDF do currículo (o mesmo link do footer).
+- **my shelf e writing:** com `hidden` até as páginas existirem. Para ligar, basta tirar o atributo, sem mexer no layout.
+
+Os links escondidos já apontam para os endereços definitivos (`/my-shelf/` e `/writing/`).
 
 ## Umami
 
