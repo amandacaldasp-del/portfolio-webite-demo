@@ -1,0 +1,12 @@
+/* só para design-system.html */
+.sg { padding-block: var(--space-6) var(--space-8); }
+.sg section { padding-top: var(--space-8); }
+.sg section > .title { margin-bottom: var(--space-5); }
+.sg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--space-3); font: var(--t-card); }
+.sg-swatch { display: block; height: var(--space-7); margin-bottom: var(--space-1); border: var(--stroke-card) solid var(--color-border-card); border-radius: var(--radius-card); }
+.sg-list { display: grid; gap: var(--space-4); }
+.sg-meta { margin-bottom: var(--space-1); color: var(--color-text-muted); font: var(--t-card); }
+.sg-table { margin-top: var(--space-3); overflow-x: auto; }
+.sg table { width: 100%; border-collapse: collapse; font: var(--t-card); }
+.sg caption { padding-bottom: var(--space-2); text-align: left; font: var(--t-link); }
+.sg th, .sg td { padding: var(--space-1) var(--space-2) var(--space-1) 0; border-bottom: 1px solid var(--color-border-soft); text-align: left; }

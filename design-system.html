@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Styleguide — Amanda Caldas</title>
+<meta name="description" content="Tokens e componentes da home v2.">
+<link rel="canonical" href="https://amandacaldas-p.com.br/design-system.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Amanda Caldas">
+<meta property="og:title" content="Styleguide — Amanda Caldas">
+<meta property="og:description" content="Tokens e componentes da home v2.">
+<meta property="og:url" content="https://amandacaldas-p.com.br/design-system.html">
+<meta property="og:image" content="https://amandacaldas-p.com.br/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Meet the content designer — Amanda Caldas">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" href="/assets/fonts/familjen-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/styleguide.css">
+<script type="module" src="/js/site.js"></script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<!-- Analytics sem cookies (Umami). data-domains: só conta visitas no domínio oficial, nunca no preview. -->
+<script defer src="https://cloud.umami.is/script.js" data-website-id="2cceb785-7c5a-4430-b3f3-7381e4cdf70a" data-domains="amandacaldas-p.com.br" data-tag="v2"></script>
+</head>
+<body>
+<a class="skip-link link" href="#main">skip to content</a>
+
+<main class="wrap sg" id="main">
+  <h1 class="title">styleguide</h1>
+  <p>O que a home v2 usa. Os valores vivem em <code>css/tokens.css</code>.</p>
+
+  <section aria-labelledby="sg-cor"><h2 class="title" id="sg-cor">cor</h2>
+  <ul class="sg-grid"><li><span class="sg-swatch" style="background:var(--ink)"></span><p><code>--ink</code> #111111<br>texto, gatos, foco</p></li><li><span class="sg-swatch" style="background:var(--paper)"></span><p><code>--paper</code> #ffffff<br>fundo</p></li><li><span class="sg-swatch" style="background:var(--muted)"></span><p><code>--muted</code> #666666<br>itens inativos do menu, anos</p></li><li><span class="sg-swatch" style="background:var(--blue)"></span><p><code>--blue</code> #036BB3<br>nome, botão principal, empresas</p></li><li><span class="sg-swatch" style="background:var(--gray)"></span><p><code>--gray</code> #E6E6E6<br>só decorativo</p></li></ul></section>
+
+  <section aria-labelledby="sg-tipo"><h2 class="title" id="sg-tipo">tipografia</h2>
+  <ul class="sg-list"><li><p class="sg-meta"><code>--t-title</code></p><p style="font:var(--t-title);letter-spacing:var(--tracking-title)">selected work</p></li><li><p class="sg-meta"><code>--t-role</code></p><p style="font:var(--t-role);letter-spacing:var(--tracking-title)">senior content designer</p></li><li><p class="sg-meta"><code>--t-lead</code></p><p style="font:var(--t-lead);">A systems thinker drawn to design operations.</p></li><li><p class="sg-meta"><code>--t-body</code></p><p style="font:var(--t-body);">I’m usually the person teams come to when content needs structure.</p></li><li><p class="sg-meta"><code>--t-body-sm</code></p><p style="font:var(--t-body-sm);">remote • overlapping US hours</p></li><li><p class="sg-meta"><code>--t-nav</code></p><p style="font:var(--t-nav);">work</p></li><li><p class="sg-meta"><code>--t-link</code></p><p style="font:var(--t-link);">linkedin</p></li><li><p class="sg-meta"><code>--t-fine</code></p><p style="font:var(--t-fine);">back to top</p></li></ul></section>
+
+  <section aria-labelledby="sg-comp"><h2 class="title" id="sg-comp">componentes</h2>
+  <ul class="sg-list">
+    <li><p class="sg-meta">botão · até ~26 caracteres em uma linha (o e-mail completo cabe em 320 px)</p><button type="button" class="button">copy email</button></li>
+    <li><p class="sg-meta">switch de idioma · é um link para a mesma página no outro idioma; fica com <code>hidden</code> até <code>/pt/</code> existir</p><a class="lang-switch" href="#sg-comp" aria-label="português (exemplo)"><span class="lang-switch__knob" aria-hidden="true">pt</span></a></li>
+    <li><p class="sg-meta">link</p><a class="link" href="#sg-comp">linkedin</a></li>
+    <li><p class="sg-meta">card de case · título até ~55 caracteres, texto até ~130; acima disso o card cresce e os três acompanham. Exemplo na <a class="link" href="/#work">home</a></p></li>
+  </ul></section>
+
+  <section aria-labelledby="sg-motion"><h2 class="title" id="sg-motion">motion</h2>
+  <p>A interface responde em até 500 ms e anima só <code>transform</code> e <code>opacity</code>. Com movimento reduzido, tudo aparece no último quadro.</p>
+  <div class="sg-table"><table>
+    <caption>Exceções de ilustração, até a Amanda decidir se encurta</caption>
+    <thead><tr><th scope="col">peça</th><th scope="col">duração</th><th scope="col">repete</th></tr></thead>
+    <tbody>
+      <tr><td>gato do hero</td><td>6,3 s</td><td>toca uma vez</td></tr>
+      <tr><td>ilustrações dos cards (também animam cor e <code>clip-path</code>)</td><td>11 s</td><td>sem parar; em telas de toque, só no card do meio</td></tr>
+      <tr><td>fotos do about</td><td>2,25 s, 450 ms cada</td><td>sem parar</td></tr>
+      <tr><td>letreiro no mobile</td><td>18 s</td><td>sem parar; parado a partir de 768 px</td></tr>
+      <tr><td>gato do mobile</td><td>respira em 3,4 s, abre um olho a cada 8 s</td><td>sem parar</td></tr>
+    </tbody>
+  </table></div></section>
+</main>
+</body>
+</html>
