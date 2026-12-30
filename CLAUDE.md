@@ -110,7 +110,7 @@ Os valores exatos estão em `css/tokens.css`.
 
 1. **Header.** "amanda caldas" à esquerda (só no desktop), o menu e o switch. No mobile, os links e o switch dividem uma linha, sem menu ☰.
 2. **Hero, centralizado.**
-   - A localização, com um ponto azul parado: "Remote • Based in Brazil 🇧🇷" (decisão da Amanda, 30/12). A disponibilidade fica só no footer.
+   - A localização, com um ponto azul parado: "Remote • Based in Brazil" e a bandeira do Brasil (decisão da Amanda, 30/12). A disponibilidade fica só no footer.
    - O nome (`h1`), com o gato.
    - "senior content designer".
    - Uma frase: "A systems thinker drawn to design operations, building content that scales for people and AI."
@@ -132,7 +132,7 @@ Os valores exatos estão em `css/tokens.css`.
 - Numeração decorativa "01 / 02" sem função.
 - Borda colorida em um lado só de um card.
 - Ponto pulsante antes de um rótulo. O ponto azul do hero é parado.
-- Emoji no papel de ícone. Exceção: a bandeira do Brasil no hero, escondida do leitor de tela.
+- Emoji no papel de ícone. A bandeira do Brasil no hero é um SVG, porque o Windows não desenha emojis de bandeira.
 - Bebas Neue ou Instrument Serif.
 - Paleta bege e laranja.
 - Frases-fórmula ("3 insights, 3 solutions") e métricas sem porquê.

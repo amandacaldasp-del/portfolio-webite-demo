@@ -4,6 +4,7 @@
 .hero { display: flex; flex-direction: column; align-items: center; padding-block: var(--space-3) var(--space-5); text-align: center; }
 .hero__status { display: inline-flex; align-items: center; gap: var(--space-1); margin-bottom: 20px; color: var(--color-text-muted); font: var(--t-status); }
 .hero__status::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: var(--radius-pill); background: var(--color-accent); }
+.hero__flag { flex: none; width: 20px; height: 14px; }
 .hero__role { margin-block: 12px var(--space-2); font: var(--t-role); letter-spacing: var(--tracking-title); }
 .hero__lead { max-width: var(--lead-max); font: var(--t-lead); text-wrap: balance; }
 
