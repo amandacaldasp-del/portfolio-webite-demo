@@ -1,5 +1,7 @@
 # Passagem para a sessão de design — Portfólio v2
 
+> **Documento histórico (30/12/2026).** As decisões em vigor estão no `CLAUDE.md`; onde este texto discordar dele, vale o `CLAUDE.md`.
+
 Escrito em 21/12/2026 pela sessão de gerenciamento. **Atualização do fim do dia 21/12:** a home foi fechada no canvas (paleta "clean, só azul", azul `#036BB3`). A identidade final está no `CLAUDE.md` e no [documento de identidade](https://claude.ai/artifact/J3eJNcW9Pe8jGNtd4QJKB4); onde este arquivo falar em `#3536d9`, rosa, what i bring ou quote, vale o documento. Próximo passo: tokens, template de case e home em 390 px.
 
  Leia antes de mexer no canvas, no Figma ou no código. As regras gerais (branches, constraints do design system, proibidos, conteúdo, identidade) estão no `CLAUDE.md` e valem aqui.

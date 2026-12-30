@@ -49,7 +49,12 @@ Cerca de 30% do tráfego do portfólio vem do celular. Por isso, o mobile deixou
 
 - O `CLAUDE.md` ainda descreve o carrossel, o footer e o menu antigos. A convenção de branches `v2/<bloco>` não funciona no GitHub enquanto existir a branch `v2`; na prática, está em uso `v2-<bloco>`.
 - Há imagens da v1 soltas na raiz do repositório (`event-*.png`, `portrait-*.jpg`, `if-design-award.png`). Confirmar se são usadas antes de apagar.
-- Movimento contínuo sem botão de pausa no mobile (WCAG 2.2.2) e o Lighthouse, que ainda não rodou.
+
+### Fim do dia
+
+- **Lighthouse da home, depois do PR #15:** 100 em desempenho, acessibilidade, boas práticas e SEO, no mobile e no desktop. Na auditoria da v1 (`docs/baseline-v1.md`, 07/12), a home tinha 90 em desempenho no mobile e 94 em acessibilidade. A marca de 100 virou regra no `CLAUDE.md`.
+- **Sem botão de pausa nos movimentos contínuos** (letreiro, fotos, gato e ilustrações), por decisão da Amanda. O que existe: o letreiro para no hover, no celular só o card do centro anima, e quem pede menos movimento no sistema não vê animação. Fica registrado que isso não atende ao critério 2.2.2 da WCAG (pausar, parar ou esconder).
+- **`CLAUDE.md` reescrito** para descrever o que está no ar e ser a única fonte da verdade: três sessões, branches `v2-<bloco>`, ambiente de teste, endereços, Umami, escala mobile, gatos, sombras e a home atual. A passagem de design, a especificação e o documento de identidade viraram histórico.
 
 ### Momento-chave
 

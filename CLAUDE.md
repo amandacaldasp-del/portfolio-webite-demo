@@ -1,63 +1,123 @@
 # Portfólio Amanda Caldas — instruções para o Claude
 
-Portfólio de Amanda Caldas, Senior Content Designer. A v1 está no ar em amandacaldas-p.com.br (GitHub Pages, branch `main`). A v2 está em construção na branch `v2` e vai ao ar em **06/01/2027**.
+Portfólio de Amanda Caldas, Senior Content Designer. A v1 está no ar em amandacaldas-p.com.br (GitHub Pages, branch `main`). A v2 está no ambiente de teste desde 30/12/2026 e vai para o domínio oficial em **06/01/2027**.
+
+**Este arquivo é a fonte da verdade.** Se ele discordar de outro documento (passagem de design, especificação, documento de identidade, canvas), vale ele, e os valores exatos vêm do código: `css/tokens.css` e `design-system.html`. Quem mudar uma decisão atualiza este arquivo no mesmo PR.
 
 - Plano e tarefas: [Plano de lançamento — Portfólio v2](https://claude.ai/artifact/TWHuMQJYQusjJkXNJ4arCe)
-- Diário de bordo: `DEVLOG.md` e `docs/`
-- Wireframes: [canvas no Claude Design](https://claude.ai/artifact/VKUJ8aYBtUEGu2bHP2quxn) e o arquivo do Figma "Portfólio v2 — wireframes da home" (fileKey `3HKKwOdiU2L8i3Rc1BXhrv`)
-- Passagem para a sessão de design: `docs/passagem-design.md`
-- Especificação do código da home: `docs/spec-home-v2.md`
+- Diário de bordo: `DEVLOG.md`
+- Design: [canvas no Claude Design](https://claude.ai/artifact/VKUJ8aYBtUEGu2bHP2quxn), página "Alta fidelidade"
+- Styleguide em código: `design-system.html` (fora do índice de busca)
+- Histórico, que não é mais referência: `docs/passagem-design.md`, `docs/spec-home-v2.md`, o [documento de identidade](https://claude.ai/artifact/J3eJNcW9Pe8jGNtd4QJKB4) e o arquivo do Figma
 
-## Duas sessões, dois papéis (desde 21/12)
+## Três sessões, três papéis
 
-- **Sessão de gerenciamento:** board, prazos, status, `DEVLOG.md`. Não mexe no canvas nem no Figma.
-- **Sessão de design:** canvas, Figma e, depois, o código da home e dos cases. Começa lendo `docs/passagem-design.md`. No fim de cada sessão, escreve a entrada do dia no `DEVLOG.md`; a sessão de gerenciamento lê o DEVLOG e atualiza o board.
+- **Gerenciamento:** board, prazos, status, `DEVLOG.md`. Não mexe no canvas, no Figma nem no código do site.
+- **Design:** canvas e Figma.
+- **Código:** o site, a partir do canvas e deste arquivo. Começa sempre numa conversa nova, para gastar menos tokens.
+- Toda sessão escreve a entrada do dia no `DEVLOG.md` antes de encerrar.
 
-## Regras de branch (não negociáveis)
+## Branches e ambientes
 
 - **Nunca faça push para `main`.** A `main` serve a v1, que a Amanda usa em candidaturas. Ela só recebe a v2 no go-live, por PR aprovado pela Amanda.
-- Todo trabalho da v2 sai de `v2` em branches curtas `v2/<bloco>` e volta por PR para `v2`.
-- Exceção única: o script de analytics da v1 entra na `main` por PR próprio, revisado pela Amanda.
-- Preview: Cloudflare (projeto `portfolio-v2`), protegido por Cloudflare Access. Cada push numa branch fora da `main` gera um preview.
+- Todo trabalho da v2 sai de `v2` em branches curtas `v2-<bloco>` e volta por PR para `v2`. O nome leva hífen porque o GitHub não aceita `v2/<bloco>` enquanto existir a branch `v2`.
+- Exceção única: o analytics da v1 entra na `main` por PR próprio, revisado pela Amanda.
+- **Ambiente de teste:** Worker `portfolio-v2` no Cloudflare, production branch `v2`, em `portfolio-v2.amandacaldas-p.workers.dev`, protegido por Cloudflare Access. Cada branch `v2-<bloco>` ganha um preview próprio. A configuração está em `wrangler.jsonc`; o que não vai para o site está em `.assetsignore`.
 
-## Stack
+## Stack e estrutura
 
-- HTML + CSS estático, sem framework e sem etapa de build. Servido pelo Cloudflare (Worker `portfolio-v2`, production branch `v2`) até o go-live.
-- EN é o idioma principal, na raiz (`/`). PT vem depois, em `/pt/`, com os mesmos caminhos. Cada idioma é uma página própria; o switch é um link entre as duas.
-- Cases em endereços genéricos: `/case-1/`, `/case-2/`, `/case-3/`.
-- Umami com `data-tag="v2"` na v2.
-- Público: recrutadores e gerentes de design de agências que contratam na LATAM para empresas dos EUA (fintech e software).
+- HTML, CSS e JavaScript estáticos, sem framework e sem etapa de build. Scripts em módulos (`js/`), folhas em `css/` (`tokens`, `base`, `components`, `home`, `illustrations`, `styleguide`).
+- Fontes servidas pelo próprio site, em woff2 (`assets/fonts/`). Imagens em AVIF, com JPG de reserva (`assets/img/`).
+- Público: recrutadores e gerentes de design de agências que contratam na LATAM para empresas dos EUA (fintech e software). Cerca de 30% do tráfego vem do celular.
+
+### Endereços
+
+| Endereço | O que é hoje |
+| --- | --- |
+| `/` | Home em inglês |
+| `/case-1/`, `/case-2/`, `/case-3/` | Páginas "coming soon". Os nomes são genéricos de propósito: o conteúdo pode mudar sem mudar o endereço. A ordem segue os cards da home |
+| `/pt/` | Página "em breve" em português, para medir o interesse por uma versão traduzida |
+| `/my-shelf/` | Reservado; o link já está no menu, com `hidden` |
+
+- **Idiomas:** inglês na raiz e português em `/pt/`, com os mesmos caminhos quando existir (`/pt/case-1/`). Cada idioma é uma página própria, com `lang` próprio. O switch é um link para a página equivalente no outro idioma, não um botão.
+- **Menu:** só aparecem links que levam a uma página que existe. Hoje: work · about · resume (o PDF no Google Drive). "my shelf" está no código com `hidden`; para ligar, basta tirar o atributo.
+
+### Umami
+
+- O mesmo site do Umami recebe as duas versões, separadas por tag:
+  - a v1 tem `data-tag="v1"` desde 30/12, às 10h09;
+  - a v2 tem `data-tag="v2"`;
+  - as visitas sem tag são da v1, de antes dessa data.
+- `data-domains="amandacaldas-p.com.br"`: o ambiente de teste não conta visitas.
+- Eventos: `case_card_click` (com `case`), `copy_email_click`, `resume_click` (com `location`), `linkedin_click`, `lang_pt_click`.
 
 ## Constraints do design system
 
-1. Nenhuma cor, espaço, duração ou breakpoint fora de `css/tokens.css`. Componentes usam tokens semânticos (`--color-action`), não primitivos.
+1. Nenhuma cor, espaço, raio, sombra, duração ou breakpoint fora de `css/tokens.css`. Componentes usam tokens semânticos (`--color-action`), não primitivos. As cores `--art-*` só existem dentro das ilustrações dos cards.
 2. Contraste mínimo WCAG 2.2 AA: 4.5:1 para texto, 3:1 para texto grande e UI.
-3. Foco sempre visível, com um único estilo de `:focus-visible`.
-4. Toda página EN terá um par em `/pt/` quando o português entrar; `title`, `aria-label` e `alt` também são traduzidos.
-5. Motion anima só `transform` e `opacity`, fica abaixo de 500 ms em UI e respeita `prefers-reduced-motion`.
-6. Toda imagem tem `width`/`height`, `loading="lazy"` (exceto acima da dobra) e `srcset`. Meta de peso: nenhum case acima de 1 MB.
-7. Site estático: o conteúdo é legível sem JavaScript.
-8. Links dentro de texto corrido são sublinhados.
-9. Um `h1` por página, dentro de `<main>`, sem saltos na hierarquia de títulos.
-10. Alvos de toque com no mínimo 24 × 24 px (44 px no mobile).
-11. Breakpoints: só 480 / 768 / 1024.
-
-## Identidade visual (home fechada em 21/12)
-
-Referência completa (tabelas de cor, tipo, layout e motion): [documento de identidade](https://claude.ai/artifact/J3eJNcW9Pe8jGNtd4QJKB4). Home de referência: quadro "home · desktop 1440" no canvas.
-
-- **Cor (paleta "clean, só azul"):** ink `#111111` · paper `#ffffff` · muted `#666666` (itens inativos do menu) · azul `#036BB3` (nome, botão principal com texto branco, moldura da foto, ilustrações dos cards) · cinza claro `#E6E6E6` (só decorativo, janela dos cards). O azul `#3536d9` e o rosa `#f7a8cf` saíram da home.
-- **Fontes:** Bowlby One SC só no nome · Familjen Grotesk no menu, nos títulos e nos botões · Archivo no corpo. Hanken Grotesk e Inter não entram no código.
-- **Nome:** "amanda caldas" em Bowlby One SC 112 px, azul. No HTML o texto fica em minúsculas; a fonte desenha em caixa alta.
-- **Gatos:** no hero, o gato corre, pousa no nome e dorme ao fim dele como ponto final (toca uma vez, cerca de 10 s; com reduced motion, último quadro direto). Também há um gato ao lado de "selected work" e um no footer.
-- **Header:** "amanda caldas" em texto à esquerda; menu com o item atual em ink e os outros em muted; switch en/pt no fim, depois de "resume".
-- **Switch en/pt:** trilho em ink 80 × 44 px, bolinha branca de 36 px com o idioma dentro. Desliza com `transform` em 280 ms, com leve quique (`cubic-bezier(0.34, 1.3, 0.64, 1)`); com reduced motion, troca sem animar. `role="switch"` com rótulo "português".
-- **Home:** header e hero → selected work (carrossel de 3 cards) → sobre mim (foto com moldura de rabisco azul) → footer branco com "hire me for a project" e o botão "copy email". What i bring e a quote ficaram fora.
-- **Em aberto:** as animações acima de 500 ms (gato do hero, deslize do carrossel de 1,4 s, ilustrações de 1 s) viram exceção documentada ou são encurtadas; versão 390 px.
+3. Foco sempre visível, com um único estilo de `:focus-visible` (anel de 3 px, afastado 4 px).
+4. Quando o português entrar, toda página EN ganha um par em `/pt/`; `title`, `aria-label` e `alt` também são traduzidos.
+5. Motion de interface anima só `transform` e `opacity` e fica abaixo de 500 ms. As exceções de ilustração estão nos tokens e em `design-system.html` e ficam como estão (decisão de 30/12): o gato do hero, as fotos do about, o gato e o letreiro do mobile e as ilustrações dos cards, que também animam cor e `clip-path`. Tudo para com `prefers-reduced-motion`.
+6. **Sem botão de pausa nos movimentos contínuos** (decisão da Amanda, 30/12). O letreiro para no hover; no celular, só o card do centro da tela anima a ilustração; quem pede menos movimento no sistema não vê nenhuma animação.
+7. Toda imagem tem `width`/`height`, `loading="lazy"` (exceto acima da dobra) e `srcset`. Meta de peso: nenhuma página acima de 1 MB.
+8. Site estático: o conteúdo é legível sem JavaScript, e o estado final das animações (o gato dormindo, o nome azul) está no HTML.
+9. Links dentro de texto corrido são sublinhados.
+10. Um `h1` por página, dentro de `<main>`, sem saltos na hierarquia de títulos.
+11. Alvos de toque com no mínimo 24 × 24 px (44 px no mobile).
+12. Breakpoints: só 480 / 768 / 1024 px. O CSS é escrito do mobile para o desktop.
+13. Lighthouse em 100 nas quatro categorias, no mobile e no desktop (marca de 30/12). Um PR que baixe a nota explica por quê.
 
 ### Componente pronto
 
-Usa só tokens; tem os estados default, hover, `focus-visible`, active e disabled (quando houver); funciona de 320 a 1440 px; passa nas regras de acessibilidade; foi testado com a string mais longa entre EN e PT; tem os limites de conteúdo documentados e um exemplo no styleguide (`design-system.html`).
+Usa só tokens; tem os estados default, hover, `focus-visible`, active e disabled (quando houver); funciona de 320 a 1440 px; passa nas regras de acessibilidade; tem os limites de conteúdo documentados e um exemplo em `design-system.html`.
+
+## Identidade visual
+
+Os valores exatos estão em `css/tokens.css`.
+
+- **Cor:**
+  - ink `#111111`;
+  - paper `#ffffff`;
+  - muted `#666666`, no texto secundário e nos itens inativos;
+  - azul `#036BB3`, no nome, no botão principal (com texto branco) e no ponto da disponibilidade;
+  - cinza claro `#E6E6E6`, nas janelas dos cards, só decorativo;
+  - ink a 20%, na borda dos cards.
+- **Fontes:** Bowlby One SC só no nome (400). Familjen Grotesk no menu, nos títulos (600) e nos botões (500). Archivo no texto (400).
+- **Escala, do mobile para o desktop (a partir de 768 px):**
+
+| Elemento | Mobile | Desktop |
+| --- | --- | --- |
+| Nome | até 60 px | até 112 px |
+| Títulos de seção | 32/40 | 48/56 |
+| "senior content designer" | 18/24 | 32/40 |
+| Texto do hero e disponibilidade | 17/26 | 24/40 e 24/32 |
+| Botão | 48 px de altura | 64 × 252 px |
+
+- **Sombras:** só nas fotos do about e nos cards (`--shadow-photo`, `--shadow-card`).
+- **Gatos:**
+  - **Desktop:** o gato do hero corre, pousa no nome e dorme ao fim dele como ponto final, e as letras passam de ink para azul. Toca uma vez, quando a página abre.
+  - **Mobile:** o gato do hero não corre. Ele dorme depois de "senior content designer", respira e às vezes abre um olho; um toque nele também abre o olho.
+  - **Footer:** um gato espia por baixo.
+- **Switch en/pt:** trilho em ink, com a bolinha branca e o idioma dentro (80 × 44 px no desktop, 60 × 32 px no mobile). Leva a `/pt/`.
+
+## Home
+
+1. **Header.** "amanda caldas" à esquerda (só no desktop), o menu e o switch. No mobile, os links e o switch dividem uma linha, sem menu ☰.
+2. **Hero, centralizado.**
+   - A disponibilidade, com um ponto azul parado: "Open to full-time roles and freelance projects".
+   - O nome (`h1`), com o gato.
+   - "senior content designer".
+   - Uma frase: "A systems thinker drawn to design operations, building content that scales for people and AI."
+   - Sem CTA, sem foto e sem localização.
+3. **Letreiro:** "Part of an iF Design Award winning team · Founding content designer twice". Corre em loop no mobile e fica parado a partir de 768 px.
+4. **Selected work.** Três cards estáticos, cada um com uma ilustração animada em HTML e CSS, um título e uma frase com o resultado. Os cards levam a `/case-1/` (content ops, Caju), `/case-2/` (chatbot, Caju) e `/case-3/` (Festival de Curitiba).
+5. **About.**
+   - Quatro parágrafos e a lista de experiência.
+   - Fotos: cinco no desktop; no mobile, três em leque.
+6. **Footer.**
+   - "let's work together", a disponibilidade e "remote • overlapping US hours".
+   - O botão "copy email" e os links linkedin, resume e substack.
+   - "built with Claude Code" e "back to top".
 
 ## Proibido (sinais de IA genérica e de template)
 
@@ -65,7 +125,7 @@ Usa só tokens; tem os estados default, hover, `focus-visible`, active e disable
 - Eyebrow de caixa alta espaçada (com ou sem traço) acima do título.
 - Numeração decorativa "01 / 02" sem função.
 - Borda colorida em um lado só de um card.
-- Ponto pulsante antes de um rótulo.
+- Ponto pulsante antes de um rótulo. O ponto azul da disponibilidade é parado.
 - Emoji no papel de ícone.
 - Bebas Neue ou Instrument Serif.
 - Paleta bege e laranja.
@@ -73,24 +133,20 @@ Usa só tokens; tem os estados default, hover, `focus-visible`, active e disable
 
 ## Conteúdo
 
-- **Hero:** o nome é o título (decidido em 08/12, referência sharpisingh.com) e a primeira frase logo abaixo carrega o posicionamento, sem precisar de rolagem; nada de foto antes disso. Trabalho visível na primeira rolagem. Sem localização no hero. Desde 14/12 o hero não tem CTAs; a ordem é: "Open to full-time roles and freelance projects" → nome → "senior content designer" → parágrafo de posicionamento.
-- **Template único de case:**
-  1. Resumo de 90 s (resultado, papel, prazo, status, 3 números, teaser visual).
-  2. Contexto e problema.
-  3. Impacto de negócio.
-  4. Hipóteses e restrições.
-  5. 2–3 insights.
-  6. Abordagem e trade-offs.
-  7. Solução final.
-  8. Aprendizados.
-  9. Próximos passos.
-- **Minúsculas:** nome, títulos, menu, botões e rótulos em minúsculas (voz da marca). Corpo de texto com maiúsculas normais e nomes próprios intactos. Menu: work · my shelf · writing · resume.
+- **Voz:** nome, títulos, menu, botões e rótulos em minúsculas. Corpo de texto com maiúsculas normais e nomes próprios intactos. A única caixa alta é a do letreiro.
+- **Hero:** o nome é o título (referência sharpisingh.com), e a frase logo abaixo carrega o posicionamento, sem precisar de rolagem. O trabalho aparece na primeira rolagem.
+- **Posicionamento:** a frase do hero precisa ser entendida em 5 segundos. Nunca usar a estrutura "transformo A em B". "Untangle" fica como metáfora do método (find the knot · pull one thread · weave it in). Detalhes na aba Posicionamento do plano.
+- **Cases:** os três estão escritos e em alta fidelidade no canvas: Festival (26/12), Content Ops (28/12) e Content Discovery (29/12). A estrutura deles é a referência para as páginas de case. No site, por enquanto, são páginas "coming soon".
 - **Visuais:** uma ideia por visual. Números fora do texto corrido. Sem prints de workshop.
-- **Cases:** em 21/12 só o Festival está pronto; a Amanda vai reescrever os outros.
-- **Números confirmados:** tickets do Festival ~40% (não ~50%); Méliuz = Founding Content Designer; Black Friday Hurb 2022 = 31% de receita contra meta de 22%; revisão de conteúdo na Caju de 5 para 2 dias = templates padronizados (não o Borô).
-- **Posicionamento:** o parágrafo do hero em uso desde 14/12 é "A systems thinker drawn to design operations, building content that scales for people and AI. I've built the content design practice from scratch twice, and 7 years in Brazilian fintech made me fluent in finance." Ele precisa ser entendido em 5 segundos. A versão anterior ("I'm the person fintech and software teams call when their content needs a system…") fica como referência na aba Posicionamento. Nunca usar a estrutura "transformo A em B". "Untangle" fica como metáfora do método e do visual Método: Find the knot · Pull one thread · Weave it in. Detalhes na aba Posicionamento do plano.
+- **Números confirmados:**
+  - Festival: ~40% menos chamados ligados a compra (não ~50%).
+  - Méliuz: Founding Content Designer.
+  - Hurb: 31% de receita na Black Friday de 2022, contra uma meta de 22%.
+  - Caju: revisão de conteúdo de 5 para 2 dias (cerca de 60%), com templates padronizados (não o Borô); 40 product designers treinados.
+  - Chatbot: 2.943 entradas analisadas.
 
 ## Rotina de cada sessão
 
 - No fim da sessão, acrescente uma entrada em `DEVLOG.md`: o que mudou, por quê, alternativas descartadas, momento-chave e material para o vídeo e o artigo.
 - Descreva bem os PRs: cada PR é um parágrafo do artigo de lançamento.
+- Se uma decisão mudar, atualize este arquivo no mesmo PR.
