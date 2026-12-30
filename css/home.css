@@ -80,7 +80,8 @@
 }
 
 /* ---- about ---- */
-.about { padding-top: var(--space-8); }
+.about { padding-top: var(--space-6); }
+@media (min-width: 768px) { .about { padding-top: var(--space-8); } }
 .about__cols { display: grid; gap: var(--space-3); margin-top: 40px; }
 .about__text { display: flex; flex-direction: column; gap: var(--space-3); max-width: var(--text-max); }
 .jobs { display: flex; flex-direction: column; gap: var(--space-2); }
