@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#1f2ed6"/>
-  <text x="32" y="45" text-anchor="middle" fill="#fdfdfc"
-        font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif"
-        font-size="38" font-weight="800" letter-spacing="-1.5">ac</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#036BB3"/><g transform="translate(32 37.4) scale(.76)"><g fill="#111111"><path d="M-30 -8L-29.6 -38C-29.5 -41.2 -26.6 -42 -24.6 -40L-7 -23ZM30 -8L29.6 -38C29.5 -41.2 26.6 -42 24.6 -40L7 -23Z"/><path d="M-32 1C-32 -12 -29.5 -19.5 -24 -23C-17 -26.4 17 -26.4 24 -23C29.5 -19.5 32 -12 32 1C32 17.5 21 26 0 26C-21 26 -32 17.5 -32 1Z"/></g><path d="M-22.5 -2A9.6 10.4 0 0 0 -3.5 -2ZM3.5 -2A9.6 10.4 0 0 0 22.5 -2Z" fill="#ffffff"/></g></svg>
