@@ -4,6 +4,54 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 
 ---
 
+## Diário de bordo — 30/12/2026 (quarta) · Home v2 em código
+
+**Fase:** código da home, na branch `v2/home`. Sessão de código, a partir de `docs/spec-home-v2.md`.
+
+### O que mudou
+
+- **Home em HTML, CSS e JS sem build:** header, hero com o gato, ticker, selected work, about, fotos e footer.
+- **Tokens em `css/tokens.css`**, com fontes hospedadas no próprio site (três arquivos woff2) e imagens em AVIF e JPG.
+- **Três páginas "coming soon"** em `/case-1/`, `/case-2/` e `/case-3/`.
+- **`design-system.html`** (noindex) mostra os tokens e componentes em uso.
+- **Cloudflare:** `wrangler.jsonc` e `.assetsignore`.
+- **Páginas e estilos da v1 removidos desta branch**, como a spec lista. As imagens da v1 em `assets/` ficaram.
+
+### Por quê
+
+| Tema | Decisão |
+| --- | --- |
+| Gato do hero | Mesma matemática do canvas, em JS puro. Sem JavaScript ou com reduced motion, a página mostra o último quadro |
+| Ilustrações dos cards | HTML e CSS em escala, em vez de imagem: ficam nítidas em qualquer largura |
+| Menu | "about" está no código com `hidden`, porque a spec só lista links que levam a páginas existentes |
+
+### Alternativas descartadas
+
+- Fotos com largura fixa de 184 px: somadas, passavam da tela em 1024 px. Agora a largura se ajusta.
+- Padding pequeno nos links do header e do footer: a área de toque ficava abaixo de 44 px no mobile.
+
+### Conferido
+
+- 320, 390, 768, 1024 e 1440 px, sem rolagem lateral; reduced motion; sem JavaScript; animação do gato; menu mobile; copiar e-mail.
+- **Falta:** Lighthouse, navegação completa por teclado e o build no Cloudflare.
+
+### Para revisar
+
+- Frase das páginas "coming soon": "I'm still writing this case study." Foi escrita pela sessão de código.
+- Cards, fotos e ticker mobile têm movimento contínuo sem botão de pausa (WCAG 2.2.2). O design system só registra a exceção das fotos.
+- Nomes das empresas na lista de experiência parecem links, mas não são.
+- O GitHub não aceita `v2/home` enquanto existir a branch `v2`. A convenção `v2/<bloco>` do `CLAUDE.md` precisa mudar.
+
+### Momento-chave
+
+Um teste num repositório descartável mostrou o conflito de nomes entre `v2` e `v2/home` antes do primeiro push.
+
+### Material para vídeo e artigo
+
+A corrida do gato pintando o nome de azul, e a comparação entre o canvas e a mesma animação em código.
+
+---
+
 ## Diário de bordo — 22/12/2026 (terça) · Página my shelf
 
 **Fase:** semana 3, dia 2. Amanhã, quarta 23/12, é o design freeze.
