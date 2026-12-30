@@ -40,7 +40,7 @@ html[lang^="pt"] .lang-switch__knob { transform: translateX(calc(var(--switch-w)
 .site-footer__inner { display: flex; flex-direction: column; gap: var(--space-5); padding-block: var(--space-8) var(--space-4); }
 .contact { display: flex; flex-direction: column; align-items: center; gap: var(--space-4); text-align: center; }
 .contact__open { font: var(--t-available); text-wrap: balance; }
-.contact__where { margin-top: var(--available-gap); font: var(--t-available-sm); }
+.contact__where { text-wrap: balance; margin-top: var(--available-gap); font: var(--t-available-sm); }
 .contact__links { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2) var(--space-4); font: var(--t-link); }
 .contact__links a, .site-footer__end a { display: inline-block; padding-block: 10px; }
 .site-footer__end { display: flex; flex-direction: column; align-items: center; gap: var(--space-1); padding-bottom: 120px; font: var(--t-fine); }

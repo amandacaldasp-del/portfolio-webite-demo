@@ -121,7 +121,7 @@ Os valores exatos estão em `css/tokens.css`.
    - Quatro parágrafos e a lista de experiência.
    - Fotos: cinco no desktop; no mobile, três em leque.
 6. **Footer.**
-   - "let's work together", a disponibilidade e "remote • overlapping US hours".
+   - "let's work together", a disponibilidade e "Based in Brazil (remote) • overlapping US hours".
    - O botão "copy email" e os links linkedin, resume e substack.
    - "built with Claude Code" e "back to top".
 
