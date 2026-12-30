@@ -4,6 +4,37 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 
 ---
 
+## Diário de bordo — 30/12/2026 (quarta) · Handoff da home aplicado
+
+Alterações do handoff de design de 30/12, na branch `v2-handoff-home`.
+
+### O que mudou
+
+- **Header:** entrou "about". No mobile, o nome e o menu ☰ saíram; os links e o switch dividem uma linha.
+- **Idioma:** o switch agora leva a `/pt/`, uma página "em breve" em português. É um link, não um `role="switch"`, porque navega.
+- **About:** texto novo em quatro parágrafos. No mobile, três fotos em leque em vez de cinco.
+- **Footer no mobile:** disponibilidade em 17/26 px e botão menor.
+- **Favicon:** gato do letreiro sobre azul.
+- **Contraste e peso:** textos cinza das ilustrações em `#666666`; imagem do Borô de 26 KB para 3 KB.
+
+### Por quê
+
+- O menu ☰ escondia links que só rolam a página.
+- A visita a `/pt/` mede se vale a pena traduzir o site.
+
+### Alternativas descartadas
+
+- Corrigir a ordem do foco no menu mobile, feita hoje de manhã, deixou de ser necessário: o menu não existe mais.
+- Mostrar "my shelf" já: o link levaria a uma página inexistente. Está no código com `hidden`.
+
+### Para revisar
+
+- Textos da página "em breve", escritos pela sessão de código.
+- Os arquivos do favicon citados no handoff não estavam no repositório; foram refeitos pela descrição.
+- O `CLAUDE.md` ainda descreve o carrossel, o footer e o menu antigos.
+
+---
+
 ## Diário de bordo — 30/12/2026 (quarta) · Home v2 em código
 
 **Fase:** código da home, na branch `v2/home`. Sessão de código, a partir de `docs/spec-home-v2.md`.
