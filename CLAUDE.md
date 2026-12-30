@@ -2,7 +2,13 @@
 
 Portfólio de Amanda Caldas, Senior Content Designer. A v1 está no ar em amandacaldas-p.com.br (GitHub Pages, branch `main`). A v2 está no ambiente de teste desde 30/12/2026 e vai para o domínio oficial em **06/01/2027**.
 
-**Este arquivo é a fonte da verdade.** Se ele discordar de outro documento (passagem de design, especificação, documento de identidade, canvas), vale ele, e os valores exatos vêm do código: `css/tokens.css` e `design-system.html`. Quem mudar uma decisão atualiza este arquivo no mesmo PR.
+**Este arquivo é a fonte da verdade.** A hierarquia é esta:
+
+1. **Este arquivo**, para regras e decisões.
+2. **O código**, para os valores exatos: `css/tokens.css` e `design-system.html`.
+3. **O [design system no Claude Design](https://claude.ai/artifact/LwmEVdD1KtfpRkNNgEdDvA)**, de onde os tokens saíram. Uma mudança de valor entra nos dois no mesmo dia.
+
+Se outro documento discordar (passagem de design, especificação, documento de identidade, canvas), vale esta ordem. Quem mudar uma decisão atualiza este arquivo no mesmo PR.
 
 - Plano e tarefas: [Plano de lançamento — Portfólio v2](https://claude.ai/artifact/TWHuMQJYQusjJkXNJ4arCe)
 - Diário de bordo: `DEVLOG.md`
