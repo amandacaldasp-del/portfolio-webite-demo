@@ -4,6 +4,22 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 
 ---
 
+## Diário de bordo — 01/01/2027 (sexta) · Gerenciamento: página de erro própria
+
+Entrada da sessão de gerenciamento, para o histórico de decisões.
+
+### Decisões
+
+| Tema | Decisão |
+| --- | --- |
+| Página de erro | A v2 tem uma página 404 própria, com o gato assustado (`404.html`). O Cloudflare a serve para qualquer endereço que não existe, e o GitHub Pages faz o mesmo com `404.html` depois do go-live |
+
+### Por quê
+
+A v1 não tinha página de erro própria. Um link quebrado ou digitado errado caía no 404 padrão do GitHub, sem nome, sem identidade e sem caminho de volta; a auditoria de 07/12 já tinha apontado isso. Na v2, quem erra o endereço continua dentro do portfólio e tem por onde seguir. A lição para o artigo: a página de erro é a primeira impressão de quem chega por um link velho.
+
+---
+
 ## Diário de bordo — 01/01/2027 (sexta) · Os três cases e a página 404 em código
 
 - **O que mudou:** as páginas "coming soon" deram lugar aos cases completos de Content Ops, Content Discovery e Festival, em desktop e mobile. O site ganhou uma página 404, com um gato que se assusta quando a página abre.
