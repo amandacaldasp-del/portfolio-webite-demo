@@ -1,0 +1,104 @@
+/* Páginas de case: layout, texto e figuras. Portado do canvas (CaseEstilos).
+   Até 1023 px, uma coluna e só o link "all work"; a partir de 1024 px, menu lateral fixo.
+   As telas remontadas dentro das figuras ficam em case-figures.css. */
+
+/* ---- layout ---- */
+.case { display: flex; flex-direction: column; }
+.case__side { padding-block: 4px var(--space-1); }
+.case__back { display: inline-flex; align-items: center; gap: var(--space-1); min-height: var(--touch); font: var(--t-nav-sm); font-weight: 500; text-decoration: none; }
+.case__back:hover { color: var(--color-accent); }
+.case__back svg, .cs-next svg { flex: none; width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.case__nav { display: none; }
+.case__body { min-width: 0; container-type: inline-size; }
+
+@media (min-width: 768px) {
+  .case { padding-top: var(--space-4); }
+  .case__side { padding-bottom: var(--space-4); }
+  .case__back { font: var(--t-nav); font-weight: 500; }
+}
+@media (min-width: 1024px) {
+  .case { display: grid; grid-template-columns: var(--case-side) minmax(0, 1fr); gap: var(--case-gap); align-items: start; padding-top: var(--space-6); }
+  .case__side { position: sticky; top: var(--space-4); display: flex; flex-direction: column; gap: var(--space-4); padding-block: 0; }
+  .case__nav { display: flex; flex-direction: column; font: var(--t-nav-sm); }
+  .case__nav a { display: flex; align-items: center; gap: 12px; min-height: 40px; color: var(--color-text-muted); text-decoration: none; }
+  .case__nav a:hover { color: var(--color-text); }
+  .case__nav a::before { content: ""; flex: none; width: 24px; height: 2px; background: currentColor; transform: scaleX(.5); transform-origin: 0 50%; transition: transform var(--dur-press); }
+  .case__nav a[aria-current] { color: var(--color-text); font-weight: 500; }
+  .case__nav a[aria-current]::before { transform: none; }
+}
+
+/* ---- texto ---- */
+.cs { font: var(--t-case-body); letter-spacing: var(--tracking-read); }
+.cs > *, .cs section > * { max-width: var(--text-max); }
+.cs > section, .cs section > .cs-fig, .cs section > .cs-nums { max-width: var(--case-fig-max); }
+.cs figure, .cs dl, .cs dd { margin: 0; }
+.cs b { font-weight: 600; }
+.cs h1 { font: var(--t-case-h1); letter-spacing: var(--tracking-title); text-wrap: balance; }
+.cs h2 { margin-bottom: calc(-1 * var(--space-1)); font: var(--t-case-h2); color: var(--color-text-muted); }
+.cs h3 { font: var(--t-case-h3); letter-spacing: var(--tracking-title); }
+.cs-top { display: flex; flex-direction: column; gap: var(--case-stack); }
+.cs-upd { margin-top: calc(-1 * var(--space-1)); font: var(--t-case-small); color: var(--color-text-muted); }
+.cs-meta { display: grid; gap: var(--space-2); padding-top: var(--space-1); }
+.cs-meta dt { font: var(--t-case-small); color: var(--color-text-muted); }
+.cs-meta dd { font: var(--t-case-meta); }
+.cs section { display: flex; flex-direction: column; gap: var(--case-stack); padding-top: var(--case-section); }
+.cs-list { display: flex; flex-direction: column; gap: var(--space-1); padding-left: 20px; list-style: disc; }
+.cs-block { display: flex; flex-direction: column; gap: var(--space-2); padding-top: var(--space-3); }
+.cs-nums { display: grid; gap: 28px; padding-block: var(--space-1); }
+.cs-nums > div { display: flex; flex-direction: column; gap: var(--space-1); }
+.cs-num { font: var(--t-case-num); letter-spacing: var(--tracking-title); }
+.cs-num-l { font: var(--t-case-label); color: var(--color-text-muted); }
+.cs-meter { display: inline-flex; gap: 4px; margin-right: var(--space-1); vertical-align: middle; }
+.cs-meter span { width: 20px; height: 8px; border: 2px solid var(--color-rule); border-radius: var(--radius-pill); }
+.cs-meter .on { background: var(--color-rule); }
+.cs-next { display: inline-flex; align-items: center; gap: 12px; min-height: var(--touch); margin-top: var(--case-section); font: var(--t-case-next); letter-spacing: var(--tracking-title); text-decoration: underline; text-decoration-thickness: var(--stroke-link); text-underline-offset: var(--link-offset); }
+.cs-next:hover { color: var(--color-accent); text-decoration-thickness: var(--stroke-link-hover); }
+
+@media (min-width: 768px) {
+  .cs-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3) var(--space-4); }
+  .cs-list { padding-left: var(--space-3); }
+  .cs-nums { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); padding-block: var(--space-3); }
+}
+
+/* ---- tabela: no mobile, cada linha vira um bloco ---- */
+.cs table { width: 100%; border-collapse: collapse; font: var(--t-case-meta); }
+.cs th { padding: 12px var(--space-2) 12px 0; border-bottom: 2px solid var(--color-rule); text-align: left; vertical-align: bottom; font: var(--t-case-small); color: var(--color-text-muted); }
+.cs td { padding: var(--space-2) var(--space-2) var(--space-2) 0; border-bottom: 1px solid var(--color-rule-soft); vertical-align: top; }
+.cs .cs-res { font-weight: 600; }
+@media (max-width: 767.98px) {
+  .cs table, .cs tbody, .cs td { display: block; }
+  .cs thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .cs tbody tr { display: flex; flex-direction: column; gap: 10px; padding-block: var(--space-2); border-bottom: 1px solid var(--color-rule-soft); }
+  .cs tbody tr:first-child { border-top: 2px solid var(--color-rule); }
+  .cs td { padding: 0; border: 0; }
+  .cs td:first-child { font: var(--t-case-cell-title); }
+  .cs td + td::before { content: attr(data-label); display: block; font: var(--t-case-small); color: var(--color-text-muted); }
+}
+
+/* ---- figuras: painéis, pins e legenda ---- */
+.cs-fig { display: flex; flex-direction: column; gap: var(--space-2); width: 100%; }
+.cs section > .cs-fig { margin-block: var(--space-2); }
+.cs-panels { display: grid; border-radius: var(--radius-panel); overflow: hidden; }
+.cs-panel { display: flex; flex-direction: column; gap: var(--case-panel-gap); min-width: 0; padding: var(--case-panel-pad); background: var(--color-panel); }
+.cs-panel--after { background: var(--color-panel-dark); }
+.cs-label { font: var(--t-case-label); color: var(--color-text-muted); }
+.cs-panel--after .cs-label, .cs-panel--after .cs-pins { color: var(--color-on-panel-dark-muted); }
+.cs-fig figcaption { font: var(--t-case-caption); color: var(--color-text-muted); }
+.cs-shot { position: relative; align-self: center; width: 100%; }
+.cs-shot img { width: 100%; height: auto; border-radius: var(--radius-box); }
+.cs-pin { position: absolute; left: var(--x); top: var(--y); transform: translate(-50%, -50%); display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border: 2px solid var(--color-rule); border-radius: var(--radius-pill); background: var(--color-bg); color: var(--color-text); font: 600 1rem/1 var(--font-ui); letter-spacing: 0; }
+/* pin dentro do texto de uma tela remontada, e não sobre a imagem */
+.cs-pin--in { position: static; flex: none; transform: none; width: 24px; height: 24px; font-size: .8125rem; }
+.cs-pins { display: flex; flex-direction: column; gap: 12px; counter-reset: pin; font: var(--t-case-pins); color: var(--color-text-muted); }
+.cs-pins--from-2 { counter-reset: pin 1; }
+.cs-pins li { position: relative; padding-left: 36px; counter-increment: pin; }
+.cs-pins li::before { content: counter(pin); position: absolute; left: 0; top: 0; display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; border: 2px solid currentColor; border-radius: var(--radius-pill); font: 600 .875rem/1 var(--font-ui); }
+@media (min-width: 768px) {
+  .cs section > .cs-fig { margin-block: var(--space-3); }
+  .cs-panels--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cs-shot { width: 88%; }
+  .cs-shot--narrow { width: 64%; }
+  .cs-pins li { padding-left: 40px; }
+}
+
+@media (prefers-reduced-motion: reduce) { .case__nav a::before { transition: none; } }

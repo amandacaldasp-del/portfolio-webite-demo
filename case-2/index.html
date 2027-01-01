@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Coming soon — Amanda Caldas</title>
-<meta name="description" content="This case study by Amanda Caldas is still being written.">
+<title>Finding access problems behind chatbot conversations — Amanda Caldas</title>
+<meta name="description" content="Amanda Caldas analyzed 2,943 chatbot entries and found that more than half of the problems people reported were about access.">
 <link rel="canonical" href="https://amandacaldas-p.com.br/case-2/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Amanda Caldas">
-<meta property="og:title" content="Coming soon — Amanda Caldas">
-<meta property="og:description" content="This case study by Amanda Caldas is still being written.">
+<meta property="og:title" content="Finding access problems behind chatbot conversations — Amanda Caldas">
+<meta property="og:description" content="Amanda Caldas analyzed 2,943 chatbot entries and found that more than half of the problems people reported were about access.">
 <meta property="og:url" content="https://amandacaldas-p.com.br/case-2/">
 <meta property="og:image" content="https://amandacaldas-p.com.br/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -18,11 +18,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <script>document.documentElement.classList.add('js');</script>
 <link rel="preload" href="/assets/fonts/familjen-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/tokens.css">
 <link rel="stylesheet" href="/css/base.css">
 <link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/case.css">
+<link rel="stylesheet" href="/css/case-figures.css">
 <script type="module" src="/js/site.js"></script>
+<script type="module" src="/js/case.js"></script>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -37,7 +40,7 @@
   <div class="site-header__right">
     <!-- my shelf fica com hidden até a página existir: basta tirar o atributo -->
     <nav class="site-nav" id="site-nav" aria-label="main">
-      <a href="/#work">work</a>
+      <a href="/#work" aria-current="true">work</a>
       <a href="/#about">about</a>
       <a href="/my-shelf/" hidden>my shelf</a>
       <a href="https://drive.google.com/file/d/1QOArd3FvOOF7_476XPd9VYaHMqSNtpHu/view?usp=sharing" target="_blank" rel="noopener" data-umami-event="resume_click" data-umami-event-location="header">resume</a>
@@ -46,10 +49,207 @@
   </div>
 </header>
 
-<main class="soon wrap" id="main">
-  <h1 class="title">coming soon</h1>
-  <p>I’m still writing this case study.</p>
-  <a class="link" href="/">back to home</a>
+<main class="case wrap" id="main">
+  <div class="case__side">
+    <a class="case__back" href="/#work"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>all work</a>
+    <nav class="case__nav" aria-label="on this page">
+      <a href="#tldr" aria-current="location">tl;dr</a>
+      <a href="#context">context</a>
+      <a href="#role">my role</a>
+      <a href="#found">what i found</a>
+      <a href="#bets">the bets</a>
+      <a href="#failed">what the pilot could and couldn’t show</a>
+      <a href="#rejected">options i rejected</a>
+      <a href="#changed">what changed</a>
+      <a href="#different">what i’d do differently</a>
+    </nav>
+  </div>
+  <div class="case__body"><article class="cs">
+<div class="cs-top">
+<h1>Finding access problems behind chatbot conversations</h1>
+<p class="cs-upd">last updated Dec 2026</p>
+<p>Caju’s website chatbot was built to capture leads, but people kept using it to ask for help. I proposed a discovery to find out what they needed and whether self-service could help.</p>
+<dl class="cs-meta"><div><dt>role</dt><dd>Content Designer · self-initiated discovery</dd></div><div><dt>company</dt><dd>Caju, benefits and HR platform</dd></div><div><dt>timeline</dt><dd>January–April 2024</dd></div><div><dt>team</dt><dd>Website Product Manager, CX</dd></div></dl>
+</div>
+<section id="tldr" aria-labelledby="tldr-title">
+<h2 id="tldr-title">tl;dr</h2>
+<p>People who couldn’t access their Caju accounts were looking for help in a chatbot with no support flows. I analyzed what they wrote, designed a decision-tree pilot and studied how they moved through it.</p>
+<p>The pilot confirmed the demand, but not that self-service solved the problem. Its main value was showing two issues behind the requests: Caju and its users organized access problems differently, and some B2B client logins still belonged to workers who had left the company.</p>
+<div class="cs-nums"><div>
+<p class="cs-num">50%+</p>
+<p class="cs-num-l">of reported problems were about access</p></div><div>
+<p class="cs-num">2,943</p>
+<p class="cs-num-l">chatbot entries in 25 days</p></div><div>
+<p class="cs-num">46%</p>
+<p class="cs-num-l">left the flow before finishing it</p></div></div>
+</section>
+<section id="context" aria-labelledby="context-title">
+<h2 id="context-title">context</h2>
+<p>While working on another project, I noticed that the website chatbot had no self-service flows for employees or companies. Meanwhile, access complaints kept appearing in NPS responses and sales conversations.</p>
+<p>Access was also the number one issue in CX’s own channels. My reading was that people either couldn’t reach those channels or were overflowing from them into the chatbot.</p>
+<p>This project started as my own initiative. I made it part of my development plan, brought the idea to my leadership and started early in the year, when the workload was lighter.</p>
+</section>
+<section id="role" aria-labelledby="role-title">
+<h2 id="role-title">my role</h2>
+<p>I led the discovery from research plan to recommendations. The website PM helped me define how to test inside the chatbot, validated the decision tree and implemented it. CX decided which recommendations to adopt.</p>
+<p>My responsibilities included:</p>
+<ul class="cs-list">
+<li>Research plan and hypotheses</li>
+<li>Analysis of chatbot entries, CX inputs and NPS responses</li>
+<li>Information architecture and decision tree</li>
+<li>Conversation flows and UX writing</li>
+<li>Pilot analysis and recommendations</li>
+</ul>
+</section>
+<section id="found" aria-labelledby="found-title">
+<h2 id="found-title">what i found</h2>
+<p>I started by reading open-ended chatbot entries, then spent three weeks measuring the patterns. The last two findings came from the pilot, which ran for 25 days.</p>
+<ul class="cs-list">
+<li><b>Access was the dominant problem.</b> It accounted for more than half of reported issues in both groups.</li>
+<li><b>A sales channel was doing support work.</b> People asked for help in a chatbot designed to capture leads.</li>
+<li><b>There was no path for them.</b> The most frequent questions weren’t in the existing decision tree.</li>
+<li><b>Caju and its users sorted problems differently.</b> Caju treated “theft or loss” as its own category. For users, it was one of the reasons they couldn’t log in.</li>
+<li><b>Some logins outlived their owners.</b> Among company users without access to the login email or phone, 86% said its owner no longer worked there (n≈28, estimated).</li>
+</ul>
+</section>
+<section id="bets" aria-labelledby="bets-title">
+<h2 id="bets-title">the bets</h2>
+<p>I had a clear problem, but little evidence about what would solve it. For each decision, I considered the assumption, the potential risk and how confident I was.</p>
+<div class="cs-block">
+<h3>1. A decision tree before an AI chatbot</h3>
+<p><b>Bet:</b> A small flow focused on access would be the cheapest way to learn whether people would use self-service.</p>
+<p><b>Risk:</b> Fixed paths could fail people whose problem didn’t match the options.</p>
+<p><b>Confidence:</b> <span aria-hidden="true" class="cs-meter"><span class="on"></span><span class="on"></span><span class="on"></span><span></span></span>Medium-high.<br>The demand was visible in the data, and the existing tool could support the test.</p></div>
+<div class="cs-block">
+<h3>2. Organizing help around what people can’t do</h3>
+<p><b>Bet:</b> People know what they’re blocked from doing, but not always why. After the pilot, I reorganized the architecture around “I can’t log in” and “I can’t sign up,” instead of internal categories.</p>
+<p><b>Risk:</b> The same cause can appear in more than one path. A missing authentication code, for example, can block both login and sign-up.</p>
+<p><b>Confidence:</b> <span aria-hidden="true" class="cs-meter"><span class="on"></span><span class="on"></span><span></span><span></span></span>Medium.<br>The pattern was clear in the pilot, but I didn’t test the new structure with users.</p></div>
+<figure class="cs-fig">
+<div class="cs-panels cs-panels--2">
+<div class="cs-panel">
+<p class="cs-label">caju’s model</p>
+<div class="mm">
+<div class="mm-c">
+<p class="mm-h">App access problems</p>
+<ul>
+<li>How do I sign up? (18+)</li>
+<li>How do I sign up? (under 18)</li>
+<li>My information is wrong</li>
+<li>I didn’t receive the authentication code</li>
+<li>I sent my ID photos and haven’t heard back</li>
+<li>I no longer have access to my login email or phone</li>
+</ul></div>
+<div class="mm-c">
+<p class="mm-h">Lost or stolen<span class="cs-pin cs-pin--in" aria-hidden="true">1</span></p>
+<ul>
+<li>My card</li>
+<li>The phone I use for the app</li>
+<li>Both my phone and my card</li>
+</ul></div></div>
+<ol class="cs-pins">
+<li>Caju treated lost or stolen items as a category of its own.</li>
+</ol></div>
+<div class="cs-panel">
+<p class="cs-label">users’ mental model</p>
+<div class="mm">
+<div class="mm-c">
+<p class="mm-h">I can’t log in</p>
+<ul>
+<li>I can’t reset my password</li>
+<li>I didn’t receive the authentication code<span class="cs-pin cs-pin--in" aria-hidden="true">3</span></li>
+<li>I have a new phone number</li>
+<li>I have a new email</li>
+<li>My phone or card was lost or stolen<span class="cs-pin cs-pin--in" aria-hidden="true">2</span></li>
+</ul></div>
+<div class="mm-c">
+<p class="mm-h">I can’t sign up</p>
+<ul>
+<li>I didn’t receive my temporary password</li>
+<li>I didn’t receive the authentication code<span class="cs-pin cs-pin--in" aria-hidden="true">3</span></li>
+</ul></div>
+<p class="mm-q"><span class="cs-pin cs-pin--in" aria-hidden="true">4</span>Can you still access the {email or phone} on your account?</p></div>
+<ol class="cs-pins cs-pins--from-2" start="2">
+<li>For users, a lost or stolen phone or card was just one more reason they couldn’t log in.</li>
+<li>The same cause shows up in both paths, the risk of this structure.</li>
+<li>A question asked along both paths. Company users who answered no showed that some logins belonged to people who had left.</li>
+</ol></div></div>
+<figcaption>Caju grouped problems by topic. Users started from the action they couldn’t complete. Adapted from Portuguese.</figcaption>
+</figure>
+<div class="cs-block">
+<h3>3. Keeping the pilot live after the analysis</h3>
+<p><b>Bet:</b> Chatbot conversations could reveal new problems as they happened, not just explain old ones.</p>
+<p><b>Risk:</b> With a small sample, a normal variation could look like a warning.</p>
+<p><b>Confidence:</b> <span aria-hidden="true" class="cs-meter"><span class="on"></span><span></span><span></span><span></span></span>Low.<br>An unusual spike around one access issue appeared in the chatbot about two days before CX flagged the same issue on Slack. It was a single event, so I treated it as a reason to investigate, not a monitoring system.</p></div>
+</section>
+<section id="failed" aria-labelledby="failed-title">
+<h2 id="failed-title">what the pilot could and couldn’t show</h2>
+<div class="cs-table">
+<table role="table">
+<thead role="rowgroup">
+<tr role="row"><th role="columnheader" scope="col">Signal</th><th role="columnheader" scope="col">What it can’t show</th><th role="columnheader" scope="col">Result</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Signal">Demand for help</td><td role="cell" data-label="What it can’t show">Shows usage, not resolution</td><td role="cell" class="cs-res" data-label="Result">2,943 entries: 57% employee help, 18% company help</td></tr>
+<tr role="row"><td role="cell" data-label="Signal">Flow abandonment</td><td role="cell" data-label="What it can’t show">Can’t separate people who gave up from those who got their answer and left</td><td role="cell" class="cs-res" data-label="Result">46% (1,353)</td></tr>
+<tr role="row"><td role="cell" data-label="Signal">User ratings</td><td role="cell" data-label="What it can’t show">How most people felt: only 10% of entries were rated</td><td role="cell" class="cs-res" data-label="Result">84 positive, 209 negative</td></tr>
+<tr role="row"><td role="cell" data-label="Signal">Access recovered without human help</td><td role="cell" data-label="What it can’t show">Needed CX and access-system data the pilot didn’t collect</td><td role="cell" class="cs-res" data-label="Result">Not measured</td></tr>
+</tbody>
+</table></div>
+<p><b>Demand: the clearest signal.</b> People looked for support in this channel, and most of them were employees (B2C clients).</p>
+<p><b>Satisfaction: the warning.</b> Of the 293 ratings, 71% were negative, mostly from the employee flow. The mismatch in how problems were organized probably contributed. Satisfied users may also have left without rating, but I can’t confirm either explanation.</p>
+<p><b>Resolution: the unanswered question.</b> I set out to learn whether self-service could restore access without human help. The pilot didn’t answer that, because I didn’t plan for the data I would need.</p>
+</section>
+<section id="rejected" aria-labelledby="rejected-title">
+<h2 id="rejected-title">options i rejected, and what they cost</h2>
+<div class="cs-block">
+<h3>1. Building a full AI chatbot</h3>
+<p><b>Option:</b> Let people describe their problem freely and have AI answer.</p>
+<p><b>Decision:</b> Start with a decision tree. In early 2024, AI wasn’t mature enough at Caju for us to rely on it to answer access questions.</p>
+<p><b>Trade-off:</b> A more rigid experience that depended on people recognizing their problem in a list.</p></div>
+<div class="cs-block">
+<h3>2. Interviewing users and testing prototypes</h3>
+<p><b>Option:</b> Add interviews and prototype tests to the discovery.</p>
+<p><b>Decision:</b> Work with what people had already written, given the time available.</p>
+<p><b>Trade-off:</b> I learned the words people used, but not everything behind them.</p></div>
+</section>
+<section id="changed" aria-labelledby="changed-title">
+<h2 id="changed-title">what changed</h2>
+<p><b>The FAQ gained a new structure.</b> A dedicated FAQ team was already planned, and this discovery was one of the studies behind its new architecture.</p>
+<figure class="cs-fig">
+<div class="cs-panels">
+<div class="cs-panel">
+<p class="cs-label">caju’s help center today</p>
+<div class="hc" role="img" aria-label="The Caju help center: tabs For you and For your company, category chips, and under Sign-up and app access, three questions written as people would ask them.">
+<p class="hc-h">How can we help?</p>
+<div class="hc-search">Type your question…</div>
+<div class="hc-tabs"><span class="hc-tab hc-tab--on">For you</span><span class="hc-tab">For your company</span><span class="hc-tab">About Caju</span></div>
+<div class="hc-chips"><span class="hc-chip">I don’t recognize my account</span><span class="hc-chip">Payroll loans</span><span class="hc-chip hc-on">Sign-up and app access</span><span class="hc-chip">Passwords</span><span class="hc-chip">Card delivery and activation</span><span class="hc-chip">Pix and Caju balance</span><span class="hc-chip">Purchases and payments</span><span class="hc-chip">Where to use each category</span><span class="hc-chip">Advances and reimbursements</span><span class="hc-chip">Vacation and payslips</span></div>
+<ul class="hc-q">
+<li><span>I can’t log in to the Caju app. What should I do?</span><span class="cs-pin cs-pin--in" aria-hidden="true">1</span><em>Read article →</em></li>
+<li><span>How do I log in for the first time?</span><em>Read article →</em></li>
+<li><span>I didn’t receive my two-step verification code. What now?</span><em>Read article →</em></li>
+</ul>
+</div></div>
+</div>
+<ol class="cs-pins">
+<li>Access questions now start from what people can’t do, in their own words. That’s how users sorted their problems in the pilot, instead of by Caju’s categories.</li>
+</ol>
+</figure>
+<p><b>A support issue became visible as a product problem.</b> CX saw the account ownership issue ticket by ticket, but Product didn’t have the aggregated view. The findings helped the teams responsible for access reorganize and prioritize access topics on their roadmap.</p>
+<p><b>CX added more people to its support channels.</b> I had brought CX a problem that wasn’t on its radar, and solving it required people who hadn’t been planned for. That created some tension at first. I presented the evidence, and CX decided what to prioritize. It later restructured its support teams and hired more people for these channels.</p>
+</section>
+<section id="different" aria-labelledby="different-title">
+<h2 id="different-title">what i’d do differently</h2>
+<ul class="cs-list">
+<li><b>Measure resolution from the start.</b> I’d connect chatbot conversations with CX tickets and access data, such as password and phone number changes.</li>
+<li><b>Agree on ownership earlier.</b> I’d define who would act on the findings and when we’d review them.</li>
+<li><b>Include a solution I could own.</b> That would let me measure impact without depending on another team’s roadmap.</li>
+<li><b>Test the new architecture with users.</b> Then I’d bring the same language to the chatbot, the FAQ and the login screen.</li>
+</ul>
+<p>I started out asking whether a chatbot could help people recover access. I ended up looking at how Caju named and organized the problem in the first place. If people can’t recognize their situation in the options, they won’t reach the solution, even when it exists.</p>
+</section>
+<a href="/case-3/" class="cs-next">next case: From 1,000+ performances to one clearer experience<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</article></div>
 </main>
 
 <footer class="site-footer">
