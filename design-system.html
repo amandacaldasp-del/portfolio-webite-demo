@@ -23,6 +23,8 @@
 <link rel="stylesheet" href="/css/tokens.css">
 <link rel="stylesheet" href="/css/base.css">
 <link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/case.css">
+<link rel="stylesheet" href="/css/case-figures.css">
 <link rel="stylesheet" href="/css/styleguide.css">
 <script type="module" src="/js/site.js"></script>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -50,6 +52,10 @@
     <li><p class="sg-meta">switch de idioma · é um link para a mesma página no outro idioma; leva a <code>/pt/</code>, a página "em breve"</p><a class="lang-switch" href="#sg-comp" aria-label="português (exemplo)"><span class="lang-switch__knob" aria-hidden="true">pt</span></a></li>
     <li><p class="sg-meta">link</p><a class="link" href="#sg-comp">linkedin</a></li>
     <li><p class="sg-meta">card de case · título até ~55 caracteres, texto até ~130; acima disso o card cresce e os três acompanham. Exemplo na <a class="link" href="/#work">home</a></p></li>
+    <li><p class="sg-meta">números do case · três por case, valor até ~7 caracteres e legenda até ~80; empilham no mobile</p><div class="cs"><div class="cs-nums"><div><p class="cs-num">40</p><p class="cs-num-l">Product Designers trained over six months</p></div></div></div></li>
+    <li><p class="sg-meta">figura de case · painel cinza, legenda até três linhas e até quatro notas numeradas. Exemplos em <a class="link" href="/case-1/">content ops</a>, <a class="link" href="/case-2/">content discovery</a> e <a class="link" href="/case-3/">festival</a></p></li>
+    <li><p class="sg-meta">tabela de case · três colunas; no mobile, cada linha vira um bloco com o nome da coluna (<code>data-label</code>). Exemplo em <a class="link" href="/case-3/#failed">festival</a></p></li>
+    <li><p class="sg-meta">página não encontrada · <a class="link" href="/404.html">404</a></p></li>
   </ul></section>
 
   <section aria-labelledby="sg-motion"><h2 class="title" id="sg-motion">motion</h2>
@@ -62,6 +68,7 @@
       <tr><td>ilustrações dos cards (também animam cor e <code>clip-path</code>)</td><td>11 s</td><td>sem parar; em telas de toque, só no card do meio</td></tr>
       <tr><td>fotos do about</td><td>450 ms cada: cinco no desktop, três no mobile</td><td>sem parar</td></tr>
       <tr><td>letreiro no mobile</td><td>18 s</td><td>sem parar; parado a partir de 768 px</td></tr>
+      <tr><td>susto do gato da 404</td><td>760 ms</td><td>ao abrir, no hover e no toque, no máximo uma vez a cada 900 ms</td></tr>
       <tr><td>gato do mobile</td><td>respira em 3,4 s, abre um olho a cada 8 s</td><td>sem parar</td></tr>
     </tbody>
   </table></div></section>

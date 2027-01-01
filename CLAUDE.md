@@ -32,7 +32,7 @@ Se outro documento discordar (passagem de design, especificação, documento de 
 
 ## Stack e estrutura
 
-- HTML, CSS e JavaScript estáticos, sem framework e sem etapa de build. Scripts em módulos (`js/`), folhas em `css/` (`tokens`, `base`, `components`, `home`, `illustrations`, `styleguide`).
+- HTML, CSS e JavaScript estáticos, sem framework e sem etapa de build. Scripts em módulos (`js/`), folhas em `css/` (`tokens`, `base`, `components`, `home`, `illustrations`, `case`, `case-figures`, `404`, `styleguide`).
 - Fontes servidas pelo próprio site, em woff2 (`assets/fonts/`). Imagens em AVIF, com JPG de reserva (`assets/img/`).
 - Público: recrutadores e gerentes de design de agências que contratam na LATAM para empresas dos EUA (fintech e software). Cerca de 30% do tráfego vem do celular.
 
@@ -41,8 +41,9 @@ Se outro documento discordar (passagem de design, especificação, documento de 
 | Endereço | O que é hoje |
 | --- | --- |
 | `/` | Home em inglês |
-| `/case-1/`, `/case-2/`, `/case-3/` | Páginas "coming soon". Os nomes são genéricos de propósito: o conteúdo pode mudar sem mudar o endereço. A ordem segue os cards da home |
+| `/case-1/`, `/case-2/`, `/case-3/` | Os três cases, em inglês: Content Ops, Content Discovery e Festival. Os nomes são genéricos de propósito: o conteúdo pode mudar sem mudar o endereço. A ordem segue os cards da home |
 | `/pt/` | Página "em breve" em português. É um teste curto: os cliques no switch (`lang_pt_click`) e as visitas a `/pt/` dizem se vale localizar o site |
+| `404.html` | Página de "não encontrado", com o gato assustado. O Cloudflare a serve por `not_found_handling` no `wrangler.jsonc`; o GitHub Pages, por estar na raiz |
 | `/my-shelf/` | Reservado; o link já está no menu, com `hidden` |
 
 - **Idiomas:** inglês na raiz e português em `/pt/`, com os mesmos caminhos quando existir (`/pt/case-1/`). Cada idioma é uma página própria, com `lang` próprio. O switch é um link para a página equivalente no outro idioma, não um botão.
@@ -63,7 +64,7 @@ Se outro documento discordar (passagem de design, especificação, documento de 
 2. Contraste mínimo WCAG 2.2 AA: 4.5:1 para texto, 3:1 para texto grande e UI.
 3. Foco sempre visível, com um único estilo de `:focus-visible` (anel de 3 px, afastado 4 px).
 4. Quando o português entrar, toda página EN ganha um par em `/pt/`; `title`, `aria-label` e `alt` também são traduzidos.
-5. Motion de interface anima só `transform` e `opacity` e fica abaixo de 500 ms. As exceções de ilustração estão nos tokens e em `design-system.html` e ficam como estão (decisão de 30/12): o gato do hero, as fotos do about, o gato e o letreiro do mobile e as ilustrações dos cards, que também animam cor e `clip-path`. Tudo para com `prefers-reduced-motion`.
+5. Motion de interface anima só `transform` e `opacity` e fica abaixo de 500 ms. As exceções de ilustração estão nos tokens e em `design-system.html` e ficam como estão (decisão de 30/12): o gato do hero, as fotos do about, o gato e o letreiro do mobile, as ilustrações dos cards, que também animam cor e `clip-path`, e o susto do gato da 404 (760 ms, 01/01). Tudo para com `prefers-reduced-motion`.
 6. **Sem botão de pausa nos movimentos contínuos** (decisão da Amanda, 30/12). O letreiro para no hover; no celular, só o card do centro da tela anima a ilustração; quem pede menos movimento no sistema não vê nenhuma animação.
 7. Toda imagem tem `width`/`height`, `loading="lazy"` (exceto acima da dobra) e `srcset`. Meta de peso: nenhuma página acima de 1 MB.
 8. Site estático: o conteúdo é legível sem JavaScript, e o estado final das animações (o gato dormindo, o nome azul) está no HTML.
@@ -88,7 +89,7 @@ Os valores exatos estão em `css/tokens.css`.
   - azul `#036BB3`, no nome, no botão principal (com texto branco) e no ponto da linha de localização;
   - cinza claro `#E6E6E6`, nas janelas dos cards, só decorativo;
   - ink a 20%, na borda dos cards.
-- **Fontes:** Bowlby One SC só no nome (400). Familjen Grotesk no menu, nos títulos (600) e nos botões (500). Archivo no texto (400).
+- **Fontes:** Bowlby One SC só no nome (400). Familjen Grotesk no menu, nos títulos (600) e nos botões (500). Archivo no texto (400). Inter só no miolo das páginas de case (400 a 700).
 - **Escala, do mobile para o desktop (a partir de 768 px):**
 
 | Elemento | Mobile | Desktop |
@@ -125,6 +126,13 @@ Os valores exatos estão em `css/tokens.css`.
    - O botão "copy email" e os links linkedin, resume e substack.
    - "built with Claude Code" e "back to top".
 
+## Páginas de case
+
+- **Estrutura:** título, resumo e ficha (role, client, timeline, team); depois tl;dr com três números e as seções. No fim, o link para o próximo case: Festival → Content Ops → Content Discovery → Festival.
+- **Desktop (a partir de 1024 px):** menu lateral fixo, que marca a seção atual. Texto em Inter 20/34, coluna de 680 px, figuras de 884 px.
+- **Mobile:** sem menu de seções (o canvas de 01/01 desligou a barra presa no topo); só o link "all work". Texto em Inter 18/30. As figuras mantêm margem e cantos arredondados, e as tabelas viram blocos.
+- **Figuras:** estáticas, em painel cinza; o "after" do Festival é preto. Os números sobre a figura remetem à lista logo abaixo. Telas em português remontadas em inglês levam a nota na legenda.
+
 ## Proibido (sinais de IA genérica e de template)
 
 - Uma palavra do título trocando de fonte ou de cor de destaque.
@@ -142,7 +150,7 @@ Os valores exatos estão em `css/tokens.css`.
 - **Voz:** nome, títulos, menu, botões e rótulos em minúsculas. Corpo de texto com maiúsculas normais e nomes próprios intactos. A única caixa alta é a do letreiro.
 - **Hero:** o nome é o título (referência sharpisingh.com), e a frase logo abaixo carrega o posicionamento, sem precisar de rolagem. O trabalho aparece na primeira rolagem.
 - **Posicionamento:** a frase do hero precisa ser entendida em 5 segundos. Nunca usar a estrutura "transformo A em B". "Untangle" fica como metáfora do método (find the knot · pull one thread · weave it in). Detalhes na aba Posicionamento do plano.
-- **Cases:** os três estão escritos e em alta fidelidade no canvas: Festival (26/12), Content Ops (28/12) e Content Discovery (29/12). A estrutura deles é a referência para as páginas de case. No site, por enquanto, são páginas "coming soon".
+- **Cases:** os três estão escritos e em alta fidelidade no canvas: Festival (26/12), Content Ops (28/12) e Content Discovery (29/12). Estão em código desde 01/01/2027. O texto sai do canvas; quem mudar um lado muda o outro.
 - **Visuais:** uma ideia por visual. Números fora do texto corrido. Sem prints de workshop.
 - **Números confirmados:**
   - Festival: ~40% menos chamados ligados a compra (não ~50%).
