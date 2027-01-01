@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Coming soon — Amanda Caldas</title>
-<meta name="description" content="This case study by Amanda Caldas is still being written.">
+<title>From 1,000+ performances to one clearer experience — Amanda Caldas</title>
+<meta name="description" content="Amanda Caldas redesigned Festival de Curitiba’s website architecture and content, contributing to ~40% fewer purchase-related support requests.">
 <link rel="canonical" href="https://amandacaldas-p.com.br/case-3/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Amanda Caldas">
-<meta property="og:title" content="Coming soon — Amanda Caldas">
-<meta property="og:description" content="This case study by Amanda Caldas is still being written.">
+<meta property="og:title" content="From 1,000+ performances to one clearer experience — Amanda Caldas">
+<meta property="og:description" content="Amanda Caldas redesigned Festival de Curitiba’s website architecture and content, contributing to ~40% fewer purchase-related support requests.">
 <meta property="og:url" content="https://amandacaldas-p.com.br/case-3/">
 <meta property="og:image" content="https://amandacaldas-p.com.br/assets/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -18,11 +18,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <script>document.documentElement.classList.add('js');</script>
 <link rel="preload" href="/assets/fonts/familjen-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/tokens.css">
 <link rel="stylesheet" href="/css/base.css">
 <link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/case.css">
+<link rel="stylesheet" href="/css/case-figures.css">
 <script type="module" src="/js/site.js"></script>
+<script type="module" src="/js/case.js"></script>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -37,7 +40,7 @@
   <div class="site-header__right">
     <!-- my shelf fica com hidden até a página existir: basta tirar o atributo -->
     <nav class="site-nav" id="site-nav" aria-label="main">
-      <a href="/#work">work</a>
+      <a href="/#work" aria-current="true">work</a>
       <a href="/#about">about</a>
       <a href="/my-shelf/" hidden>my shelf</a>
       <a href="https://drive.google.com/file/d/1QOArd3FvOOF7_476XPd9VYaHMqSNtpHu/view?usp=sharing" target="_blank" rel="noopener" data-umami-event="resume_click" data-umami-event-location="header">resume</a>
@@ -46,10 +49,273 @@
   </div>
 </header>
 
-<main class="soon wrap" id="main">
-  <h1 class="title">coming soon</h1>
-  <p>I’m still writing this case study.</p>
-  <a class="link" href="/">back to home</a>
+<main class="case wrap" id="main">
+  <div class="case__side">
+    <a class="case__back" href="/#work"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>all work</a>
+    <nav class="case__nav" aria-label="on this page">
+      <a href="#tldr" aria-current="location">tl;dr</a>
+      <a href="#context">context</a>
+      <a href="#role">my role</a>
+      <a href="#found">what i found</a>
+      <a href="#bets">the bets</a>
+      <a href="#failed">how i’d know if it failed</a>
+      <a href="#rejected">options i rejected</a>
+      <a href="#after">after launch</a>
+      <a href="#different">what i’d do differently</a>
+    </nav>
+  </div>
+  <div class="case__body"><article class="cs">
+<div class="cs-top">
+<h1>From 1,000+ performances to one clearer experience</h1>
+<p class="cs-upd">last updated Dec 2026</p>
+<p>After years of writing for financial apps, this was my first project in the entertainment and cultural industries.</p>
+<dl class="cs-meta"><div><dt>role</dt><dd>Product Designer, freelance</dd></div><div><dt>client</dt><dd>Festival de Curitiba</dd></div><div><dt>timeline</dt><dd>Full website redesign in 2 months, launched after 4 months · 2026</dd></div><div><dt>team</dt><dd>PM, product design, engineering, marketing</dd></div></dl>
+</div>
+<section id="tldr" aria-labelledby="tldr-title">
+<h2 id="tldr-title">tl;dr</h2>
+<p>The festival’s biggest source of complaints was the ticket-buying experience. In two months, I led the full website redesign, from wireframes to information architecture and content: the schedule became the main entry point, internal terminology was replaced with descriptions of the experience, and filters were built around the questions people ask when making a decision.</p>
+<div class="cs-nums"><div>
+<p class="cs-num">~40%</p>
+<p class="cs-num-l">fewer ticket-purchase support requests, exceeding the 30% target</p></div><div>
+<p class="cs-num">8.1/10</p>
+<p class="cs-num-l">purchase experience score, up from a low of 6/10</p></div><div>
+<p class="cs-num">630k+</p>
+<p class="cs-num-l">views on the new schedule pages, which became the two most visited pages on the site</p></div></div>
+</section>
+<section id="context" aria-labelledby="context-title">
+<h2 id="context-title">context</h2>
+<p>In <i>Festival de Curitiba’s</i> 2025 satisfaction survey, the biggest audience complaint was how difficult it was to buy tickets. I was hired as a freelancer to redesign the website’s information architecture and content for the festival’s 34th edition in 2026.</p>
+<p>The site had gone years with only minor updates and struggled to keep up with the festival’s growth: 8 products, 300+ events, 1,000+ performances and nearly 50 venues, with free, paid and pay-what-you-can tickets, all connected to a complex ticketing system.</p>
+</section>
+<section id="role" aria-labelledby="role-title">
+<h2 id="role-title">my role</h2>
+<p>I worked from diagnosis to delivery, alongside the PM, product design, engineering and marketing:</p>
+<ul class="cs-list">
+<li>Diagnosis of the existing site</li>
+<li>Information architecture for the new site</li>
+<li>Wireframes for every screen (high-fidelity design and visual identity by Jean Berti)</li>
+<li>All content: microcopy, naming and filters</li>
+<li>Hands-on QA support before launch</li>
+</ul>
+<figure class="cs-fig">
+<div class="cs-panels">
+<div class="cs-panel">
+<p class="cs-label">new information architecture · simplified view</p>
+<div class="ia">
+<p class="ia-card ia-card--home"><span>Home page</span></p>
+<ul class="ia-cols" aria-label="site areas">
+<li class="ia-col">
+<ul>
+<li class="ia-card ia-card--area"><span>34th edition</span></li>
+<li class="ia-card"><span>Full schedule</span><span class="cs-pin cs-pin--in" aria-hidden="true">1</span></li>
+<li class="ia-card"><span>Schedule by day</span><span class="cs-pin cs-pin--in" aria-hidden="true">1</span></li>
+<li class="ia-card"><span>Visitor info</span></li>
+</ul></li>
+<li class="ia-col">
+<ul>
+<li class="ia-card ia-card--area"><span>Institutional</span></li>
+<li class="ia-card"><span>About the festival</span></li>
+<li class="ia-card"><span>Supporters</span></li>
+<li class="ia-card"><span>Past editions</span></li>
+</ul></li>
+<li class="ia-col">
+<ul>
+<li class="ia-card ia-card--area"><span>Blog</span></li>
+<li class="ia-card"><span>News</span></li>
+<li class="ia-card"><span>Reviews</span></li>
+</ul></li>
+<li class="ia-col">
+<ul>
+<li class="ia-card ia-card--area"><span>Help</span></li>
+<li class="ia-card"><span>FAQ</span></li>
+<li class="ia-card"><span>Legal terms</span></li>
+</ul></li>
+<li class="ia-col">
+<ul>
+<li class="ia-card ia-card--area"><span>Signed-in area</span></li>
+<li class="ia-card"><span>My tickets</span><span class="cs-pin cs-pin--in" aria-hidden="true">2</span></li>
+<li class="ia-card"><span>Favorites</span><span class="cs-pin cs-pin--in" aria-hidden="true">2</span></li>
+</ul></li>
+</ul></div>
+</div></div>
+<ol class="cs-pins">
+<li>The schedule, full and by day, opens the 34th edition area, and comes back in the footer’s quick links.</li>
+<li>Tickets and favorites sit in the pinned navigation, one tap away from any page.</li>
+</ol>
+<figcaption>A simplified view, to illustrate the structure: the home, its five areas and their main pages. The full site map has more pages and sub-pages.</figcaption>
+</figure>
+</section>
+<section id="found" aria-labelledby="found-title">
+<h2 id="found-title">what i found</h2>
+<p>The main problems with the old site:</p>
+<ul class="cs-list">
+<li><b>A maze, not a navigation system.</b> Paths were long, and users could land on important pages without knowing where they were or how to get back.</li>
+<li><b>No clear hierarchy.</b> Tickets and shows had the same visual weight as trivia and news.</li>
+<li><b>A desktop-first site for a mobile audience.</b> About 70% of traffic came from phones, but the header took up almost the entire first screen.</li>
+<li><b>Search as the main entry point.</b> Search works when you know what you’re looking for, but most visitors come to discover what’s on.</li>
+<li><b>Filters and labels in internal language.</b> Terms like “Mish Mash” only made sense to people who already knew the festival.</li>
+<li><b>Visual overload.</b> Too many colors, fonts and animations, with little visual hierarchy, poor scannability and insufficient contrast.</li>
+</ul>
+<figure class="cs-fig">
+<div class="cs-panels">
+<div class="cs-panel">
+<p class="cs-label">before</p>
+<div class="cs-shot cs-shot--narrow">
+<picture><source type="image/avif" srcset="/assets/img/festival-home-before-600.avif 600w, /assets/img/festival-home-before-1050.avif 1050w" sizes="(min-width: 1024px) 525px, (min-width: 768px) 60vw, calc(100vw - 72px)"><img src="/assets/img/festival-home-before-1050.jpg" srcset="/assets/img/festival-home-before-600.jpg 600w, /assets/img/festival-home-before-1050.jpg 1050w" sizes="(min-width: 1024px) 525px, (min-width: 768px) 60vw, calc(100vw - 72px)" width="1200" height="2240" alt="The old Festival de Curitiba home page: a tall header with sponsors, a red menu bar and a blue search and filter bar, then a large illustration, a video and a grid of news." loading="lazy" decoding="async"></picture><span class="cs-pin" aria-hidden="true" style="--x: 50%; --y: 5.5%">1</span><span class="cs-pin" aria-hidden="true" style="--x: 24%; --y: 13.7%">2</span><span class="cs-pin" aria-hidden="true" style="--x: 20%; --y: 63%">3</span></div>
+<ol class="cs-pins">
+<li>The header and its two bars took a big share of the screen, and on phones, all of the first screen.</li>
+<li>Search was the front door, but most people come to discover what to see.</li>
+<li>News had the same visual weight as tickets and shows.</li>
+</ol></div></div>
+<figcaption>The Festival de Curitiba home page on desktop, before the redesign.</figcaption>
+</figure>
+</section>
+<section id="bets" aria-labelledby="bets-title">
+<h2 id="bets-title">the bets</h2>
+<p>Every design decision was a bet. None was tested with the audience before launch, so I documented the assumption, its potential risk and my confidence level.</p>
+<div class="cs-block">
+<h3>1. The schedule as the main entry point</h3>
+<p><b>Bet:</b> Visitors come to discover what to see, not just find a specific show. The schedule got dedicated full and daily views, while search became secondary.</p>
+<p><b>Risk:</b> Returning visitors could lose a quick way to find specific shows.</p>
+<p><b>Confidence:</b> <span aria-hidden="true" class="cs-meter"><span class="on"></span><span class="on"></span><span></span><span></span></span>Medium.<br>Benchmarks and stakeholder insights supported the decision, but search remained accessible globally and within pages.</p></div>
+<figure class="cs-fig">
+<div class="cs-panels cs-panels--2">
+<div class="cs-panel">
+<p class="cs-label">schedule by day</p>
+<div class="cs-shot">
+<picture><source type="image/avif" srcset="/assets/img/festival-schedule-day-360.avif 360w, /assets/img/festival-schedule-day-700.avif 700w" sizes="(min-width: 768px) 334px, calc(100vw - 72px)"><img src="/assets/img/festival-schedule-day-700.jpg" srcset="/assets/img/festival-schedule-day-360.jpg 360w, /assets/img/festival-schedule-day-700.jpg 700w" sizes="(min-width: 768px) 334px, calc(100vw - 72px)" width="1200" height="1575" alt="The schedule by day page: a row of day tabs with Friday, March 14 selected, and below it a list of that day’s events, each starting with the time, followed by the show and venue and a colored tag for the event type." loading="lazy" decoding="async"></picture><span class="cs-pin" aria-hidden="true" style="--x: 24%; --y: 21%">1</span><span class="cs-pin" aria-hidden="true" style="--x: 10.7%; --y: 32%">2</span></div>
+<ol class="cs-pins">
+<li>Pick any day and see everything happening that day, in time order.</li>
+<li>Each line starts with the time, so people can plan their day at a glance.</li>
+</ol></div>
+<div class="cs-panel">
+<p class="cs-label">full schedule</p>
+<div class="cs-shot">
+<picture><source type="image/avif" srcset="/assets/img/festival-schedule-full-360.avif 360w, /assets/img/festival-schedule-full-700.avif 700w" sizes="(min-width: 768px) 334px, calc(100vw - 72px)"><img src="/assets/img/festival-schedule-full-700.jpg" srcset="/assets/img/festival-schedule-full-360.jpg 360w, /assets/img/festival-schedule-full-700.jpg 700w" sizes="(min-width: 768px) 334px, calc(100vw - 72px)" width="1176" height="1900" alt="The full schedule page: a search field, a date picker and a filters button, active filters shown as removable chips, and a grid of show cards." loading="lazy" decoding="async"></picture><span class="cs-pin" aria-hidden="true" style="--x: 3.8%; --y: 2%">1</span><span class="cs-pin" aria-hidden="true" style="--x: 9%; --y: 19.5%">2</span></div>
+<ol class="cs-pins">
+<li>The full schedule used to sit behind a secondary “see more” button. Now it’s in the pinned menu, reachable from anywhere on the site.</li>
+<li>Active filters show up as chips, so people can see and undo each choice.</li>
+</ol></div></div>
+<figcaption>The two new schedule pages, by day and in full.</figcaption>
+</figure>
+<div class="cs-block">
+<h3>2. Names that describe the experience</h3>
+<p><b>Bet:</b> Internal product names like “Mish Mash” confused first-time visitors. Replacing them with familiar descriptions (variety show, circus) would make the festival easier to navigate.</p>
+<p><b>Risk:</b> Longtime visitors might miss familiar names or feel disconnected from the festival’s identity.</p>
+<p><b>Confidence:</b> <span aria-hidden="true" class="cs-meter"><span class="on"></span><span class="on"></span><span class="on"></span><span></span></span>Medium-high.<br>I had attended the festival for years and still didn’t understand several product names. Some stakeholders couldn’t clearly explain them either.</p></div>
+<div class="cs-block">
+<h3>3. Filters built on the questions people ask when deciding</h3>
+<p><b>Bet:</b> People choose shows based on their interests, routines and needs, not the festival’s internal structure. I grouped filters into four categories: intent, context, audience and sorting.</p>
+<p><b>Risk:</b> If we got the questions wrong, visitors would ignore the filters and fall back on search.</p>
+<p><b>Confidence:</b> <span aria-hidden="true" class="cs-meter"><span class="on"></span><span class="on"></span><span></span><span></span></span>Low to medium.<br>The categories came from benchmarks and personal experience, with no prior testing. This was the decision we monitored most closely after launch.</p></div>
+<figure class="cs-fig">
+<div class="cs-panels">
+<div class="cs-panel">
+<p class="cs-label">before</p>
+<div class="fl-grid fl-grid--before">
+<div class="fl-col">
+<div class="cs-shot">
+<picture><source type="image/avif" srcset="/assets/img/festival-filter-event-before-300.avif 300w, /assets/img/festival-filter-event-before-600.avif 600w" sizes="300px"><img src="/assets/img/festival-filter-event-before-600.jpg" srcset="/assets/img/festival-filter-event-before-300.jpg 300w, /assets/img/festival-filter-event-before-600.jpg 600w" sizes="300px" width="605" height="646" alt="The old event filter: a native dropdown listing the festival’s internal event names, such as Guritiba, MishMash and Risorama." loading="lazy" decoding="async"></picture><span class="cs-pin" aria-hidden="true" style="--x: 0%; --y: 83.5%">1</span></div>
+<div class="cs-shot">
+<picture><source type="image/avif" srcset="/assets/img/festival-filter-date-before-380.avif 380w, /assets/img/festival-filter-date-before-767.avif 767w" sizes="(min-width: 1024px) 576px, (min-width: 768px) 60vw, calc(100vw - 72px)"><img src="/assets/img/festival-filter-date-before-767.jpg" srcset="/assets/img/festival-filter-date-before-380.jpg 380w, /assets/img/festival-filter-date-before-767.jpg 767w" sizes="(min-width: 1024px) 576px, (min-width: 768px) 60vw, calc(100vw - 72px)" width="767" height="446" alt="The old date filter: a two-month calendar to pick a date range, with Cancel and Apply buttons." loading="lazy" decoding="async"></picture><span class="cs-pin" aria-hidden="true" style="--x: 50%; --y: 7.5%">3</span></div></div>
+<div class="fl-col">
+<div class="cs-shot">
+<picture><source type="image/avif" srcset="/assets/img/festival-filter-genre-before-220.avif 220w, /assets/img/festival-filter-genre-before-440.avif 440w" sizes="220px"><img src="/assets/img/festival-filter-genre-before-440.jpg" srcset="/assets/img/festival-filter-genre-before-220.jpg 220w, /assets/img/festival-filter-genre-before-440.jpg 440w" sizes="220px" width="453" height="1175" alt="The old genre filter: a native dropdown with 26 genres, from Autofiction to Tragicomedy." loading="lazy" decoding="async"></picture><span class="cs-pin" aria-hidden="true" style="--x: 0%; --y: 78%">2</span></div></div></div>
+<ol class="cs-pins">
+<li>Events were listed by their internal names: Guritiba, MishMash, Risorama.</li>
+<li>26 genres in one long list, with overlaps like “Musical” and “Música e musical”.</li>
+<li>Dates came from a two-month calendar, with no shortcuts.</li>
+</ol></div>
+<div class="cs-panel cs-panel--after">
+<p class="cs-label">after</p>
+<div class="fl-grid fl-grid--after">
+<div class="fl-col">
+<div class="cs-shot">
+<picture><source type="image/avif" srcset="/assets/img/festival-filters-after-400.avif 400w, /assets/img/festival-filters-after-769.avif 769w" sizes="(min-width: 768px) 398px, calc(100vw - 72px)"><img src="/assets/img/festival-filters-after-769.jpg" srcset="/assets/img/festival-filters-after-400.jpg 400w, /assets/img/festival-filters-after-769.jpg 769w" sizes="(min-width: 768px) 398px, calc(100vw - 72px)" width="769" height="1367" alt="The new filters panel, grouped into “I’m looking for”, age rating, ticket type, accessibility and location, with Clear and Show results buttons." loading="lazy" decoding="async"></picture><span class="cs-pin" aria-hidden="true" style="--x: 0%; --y: 7.7%">1</span><span class="cs-pin" aria-hidden="true" style="--x: 0%; --y: 29.2%">3</span></div></div>
+<div class="fl-col">
+<div class="cs-shot">
+<picture><source type="image/avif" srcset="/assets/img/festival-filter-date-after-400.avif 400w, /assets/img/festival-filter-date-after-620.avif 620w" sizes="(min-width: 768px) 398px, calc(100vw - 72px)"><img src="/assets/img/festival-filter-date-after-620.jpg" srcset="/assets/img/festival-filter-date-after-400.jpg 400w, /assets/img/festival-filter-date-after-620.jpg 620w" sizes="(min-width: 768px) 398px, calc(100vw - 72px)" width="620" height="801" alt="The new date panel, with Today, Tomorrow and This weekend shortcuts above a one-month calendar." loading="lazy" decoding="async"></picture><span class="cs-pin" aria-hidden="true" style="--x: 0%; --y: 22.5%">2</span></div>
+<div class="cs-shot">
+<picture><source type="image/avif" srcset="/assets/img/festival-sort-after-220.avif 220w, /assets/img/festival-sort-after-319.avif 319w" sizes="220px"><img src="/assets/img/festival-sort-after-319.jpg" srcset="/assets/img/festival-sort-after-220.jpg 220w, /assets/img/festival-sort-after-319.jpg 319w" sizes="220px" width="319" height="191" alt="The new sort menu: alphabetical or most recent first." loading="lazy" decoding="async"></picture><span class="cs-pin" aria-hidden="true" style="--x: 0%; --y: 50%">4</span></div></div></div>
+<ol class="cs-pins">
+<li>Intent, what do I want to see? Plain-language chips, like Comedy, Circus or Street events.</li>
+<li>Context, how does it fit my routine? Today, Tomorrow and This weekend come before the calendar.</li>
+<li>Audience, who is it for? Age rating and accessibility, side by side with ticket type.</li>
+<li>Sorting, how do I want to see the list?</li>
+</ol></div></div>
+<figcaption>The schedule filters, before and after: from three native dropdowns to four questions.</figcaption>
+</figure>
+<div class="cs-block">
+<h3>4. Mobile-first</h3>
+<p><b>Bet:</b> Design the entire experience for mobile first, including navigation, filters, favorites, tickets, daily schedules, FAQs and support forms.</p>
+<p><b>Risk:</b> The desktop experience could feel secondary or incomplete.</p>
+<p><b>Confidence:</b> <span aria-hidden="true" class="cs-meter"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span></span>High.<br>Around 70% of site traffic came from mobile.</p></div>
+</section>
+<section id="failed" aria-labelledby="failed-title">
+<h2 id="failed-title">how i’d know if it failed</h2>
+<div class="cs-table">
+<table role="table">
+<thead role="rowgroup">
+<tr role="row"><th role="columnheader" scope="col">Metric</th><th role="columnheader" scope="col">Failure signal / limitation</th><th role="columnheader" scope="col">Result</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Metric">Purchase-related support tickets</td><td role="cell" data-label="Failure signal / limitation">Less than 30% reduction (project target)</td><td role="cell" class="cs-res" data-label="Result">Estimated ~40% reduction YoY, according to the support team</td></tr>
+<tr role="row"><td role="cell" data-label="Metric">Purchase experience score</td><td role="cell" data-label="Failure signal / limitation">No improvement from previous editions (as low as 6/10)</td><td role="cell" class="cs-res" data-label="Result">8.1/10</td></tr>
+<tr role="row"><td role="cell" data-label="Metric">Schedule page traffic</td><td role="cell" data-label="Failure signal / limitation">Low traffic, suggesting the schedule wasn’t serving as the main entry point</td><td role="cell" class="cs-res" data-label="Result">630k+ views; the two most visited pages on the site</td></tr>
+<tr role="row"><td role="cell" data-label="Metric">Visit-to-purchase conversion</td><td role="cell" data-label="Failure signal / limitation">No reliable baseline for comparison</td><td role="cell" class="cs-res" data-label="Result">8%</td></tr>
+</tbody>
+</table></div>
+<p><b>Support tickets: the strongest signal.</b> The estimated ~40% drop exceeded the 30% target, even with the external checkout (outside my team’s scope) crashing on launch day. One caveat: this compares absolute numbers, not tickets per 1,000 purchases, which would be a fairer measure.</p>
+<p><b>Conversion: a promising result, not proof.</b> The 8% visit-to-purchase rate is above typical e-commerce averages, but festival audiences already have purchase intent. I can’t isolate the redesign’s impact from the appeal of the 2026 lineup, so this year becomes the baseline.</p>
+<p><b>Schedule traffic: strong interest, but not necessarily discovery.</b> The 630k views could indicate exploration or users struggling to find their way. Combined with higher conversion and fewer support tickets, exploration seems more likely. Exit rates would help confirm that.</p>
+</section>
+<section id="rejected" aria-labelledby="rejected-title">
+<h2 id="rejected-title">options i rejected, and what they cost</h2>
+<div class="cs-block">
+<h3>1. Integrating checkout into the site</h3>
+<p><b>Option:</b> A seamless, white-label checkout integration.</p>
+<p><b>Decision:</b> Cut due to engineering capacity and launch deadlines.</p>
+<p><b>Trade-off:</b> The external checkout remained a broken part of the journey. The site stopped crashing on launch day, but users still experienced checkout failures as a site-wide problem.</p></div>
+<div class="cs-block">
+<h3>2. Better navigation for shows with multiple venues</h3>
+<p><b>Option:</b> Tabs or cards showing venue changes, instead of a navigable date chip.</p>
+<p><b>Decision:</b> Kept the chip as the quickest solution within the timeline.</p>
+<p><b>Trade-off:</b> Less intuitive navigation. With more time, I’d use tabs or cards.</p></div>
+<div class="cs-block">
+<h3>3. Clickable sponsor logos</h3>
+<p><b>Option:</b> Expandable banners with sponsor descriptions and website links.</p>
+<p><b>Decision:</b> Cut due to the time needed for the partnerships team to collect and approve content with sponsors.</p>
+<p><b>Trade-off:</b> Static logos, with no space for sponsors to tell their stories.</p></div>
+<div class="cs-block">
+<h3>4. A full 35th-anniversary section</h3>
+<p><b>Option:</b> A dedicated section telling the festival’s history.</p>
+<p><b>Decision:</b> Deferred to v2. The priority was anything directly affecting the purchase experience.</p>
+<p><b>Trade-off:</b> A smaller institutional presence in a symbolic year.</p></div>
+</section>
+<section id="after" aria-labelledby="after-title">
+<h2 id="after-title">after launch</h2>
+<p><b>Launch was the test.</b> With no pre-launch testing, we monitored support tickets in real time and made fixes while sales were running. That’s how the date chip solution emerged.</p>
+<p><b>The site held up; checkout didn’t.</b> The site absorbed the opening-day traffic spike that had caused crashes in previous years. The external checkout didn’t. The next step is an API integration between the ticketing system and the site.</p>
+<p><b>What held true:</b></p>
+<ul class="cs-list">
+<li>Support reported fewer tickets and found the remaining issues easier to resolve.</li>
+<li>Unprompted satisfaction survey responses described the purchase experience as simple and functional.</li>
+<li>The full schedule and daily schedule became the site’s most visited pages, supporting the showcase hypothesis.</li>
+<li>Newcomers had clearer descriptions of events, replacing internal terminology that had previously been a barrier to discovery.</li>
+</ul>
+<p><b>Built for the next edition.</b> With a rotating freelance team each year, the naming system, filter logic and information architecture were documented for continuity. The structure was also designed with engineering to be modular and reusable.</p>
+</section>
+<section id="different" aria-labelledby="different-title">
+<h2 id="different-title">what i’d do differently</h2>
+<ul class="cs-list">
+<li><b>Secure access to historical support data earlier.</b> This would strengthen the diagnosis and give me a fairer baseline for measuring results.</li>
+<li><b>Test before launch.</b> Even a quick round of testing, starting with the filters, my least certain bet.</li>
+<li><b>Push for end-to-end alignment, including checkout.</b> Users don’t see team boundaries or integrations. They judge whether buying a ticket was easy and whether it worked.</li>
+<li><b>Track schedule page exit rates.</b> To distinguish visitors exploring from those struggling to find their way.</li>
+</ul>
+<p>Coming from fintech, where content mistakes can create regulatory or financial risks, I had to recalibrate for a cultural product that’s more fluid, subjective and emotional. But the groundwork remains the same: Content Design isn’t just about writing screens. It’s about deciding what people need to know, in what order and when — even when the risk isn’t financial, but the frustration of someone just trying to buy a ticket to see a play.</p>
+</section>
+<a href="/case-1/" class="cs-next">next case: Scaling content design beyond one person<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</article></div>
 </main>
 
 <footer class="site-footer">

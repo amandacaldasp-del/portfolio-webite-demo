@@ -4,6 +4,19 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 
 ---
 
+## Diário de bordo — 01/01/2027 (sexta) · Os três cases e a página 404 em código
+
+- **O que mudou:** as páginas "coming soon" deram lugar aos cases completos de Content Ops, Content Discovery e Festival, em desktop e mobile. O site ganhou uma página 404, com um gato que se assusta quando a página abre.
+- **Por quê:** o handoff de 01/01 fechou o mobile dos cases e o desenho da 404. O content freeze é em 03/01 e o go-live, em 06/01.
+- **Canvas acima do handoff:** o handoff descreve uma barra de seções presa no topo do celular e figuras de ponta a ponta. O canvas, editado depois, desligou a barra e manteve as margens. O código segue o canvas.
+- **Diferenças em relação ao canvas:** os cards do guia de conteúdo perderam a borda azul no topo, e os rótulos do estudo de naming perderam a caixa alta espaçada, porque as duas coisas estão na lista do que é proibido. Os cinzas claros viraram `#666666`, por contraste. Os breakpoints 700 e 900 viraram 768 e 1024.
+- **Alternativa descartada:** usar prints das telas da Caju. As figuras são HTML e CSS, então o texto fica nítido, é lido por leitor de tela e se reorganiza no celular. Só as telas do Festival são imagens.
+- **Conferido no Chrome:** sete larguras, de 320 a 1440 px, sem rolagem lateral; contraste AA no texto em HTML; teclado no desktop; movimento reduzido na 404; no máximo 272 KB por página. Falta Lighthouse, Safari e leitor de tela.
+- **Textos aprovados pela Amanda:** no Festival, só "~40%" (a tabela e o texto diziam "40–50%"); em Content Discovery, "lost or stolen" no lugar de "theft or loss"; em Content Ops, a legenda do Borô sem "Left / Right", que não fazia sentido com as imagens empilhadas no celular. O canvas ainda tem os textos antigos.
+- **Para o vídeo e o artigo:** o susto do gato na 404 e a mesma figura no desktop e no celular.
+
+---
+
 ## Diário de bordo — 30/12/2026 (quarta) · Espaços do mobile e texto do footer
 
 - **Linha do topo do hero:** "Open to full-time roles and freelance projects" virou "Remote • Based in Brazil", com a bandeira do Brasil, no desktop e no mobile. A bandeira é um SVG: o emoji foi descartado porque o Windows mostra as letras "BR" no lugar. A disponibilidade continua no footer.

@@ -1,5 +1,6 @@
 {
   "name": "portfolio-v2",
   "compatibility_date": "2026-12-30",
-  "assets": { "directory": "./" }
+  // 404.html responde a todo endereço que não existe, como no GitHub Pages
+  "assets": { "directory": "./", "not_found_handling": "404-page" }
 }
