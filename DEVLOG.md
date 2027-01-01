@@ -12,7 +12,7 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 - **Diferenças em relação ao canvas:** os cards do guia de conteúdo perderam a borda azul no topo, e os rótulos do estudo de naming perderam a caixa alta espaçada, porque as duas coisas estão na lista do que é proibido. Os cinzas claros viraram `#666666`, por contraste. Os breakpoints 700 e 900 viraram 768 e 1024.
 - **Alternativa descartada:** usar prints das telas da Caju. As figuras são HTML e CSS, então o texto fica nítido, é lido por leitor de tela e se reorganiza no celular. Só as telas do Festival são imagens.
 - **Conferido no Chrome:** sete larguras, de 320 a 1440 px, sem rolagem lateral; contraste AA no texto em HTML; teclado no desktop; movimento reduzido na 404; no máximo 272 KB por página. Falta Lighthouse, Safari e leitor de tela.
-- **Em aberto, com a Amanda:** no Festival, "40–50%" na tabela e "~40%" no resumo; em Content Discovery, "theft or loss" ou "lost or stolen"; em Content Ops, a legenda "Left / Right", que no celular fica empilhada.
+- **Textos aprovados pela Amanda:** no Festival, só "~40%" (a tabela e o texto diziam "40–50%"); em Content Discovery, "lost or stolen" no lugar de "theft or loss"; em Content Ops, a legenda do Borô sem "Left / Right", que não fazia sentido com as imagens empilhadas no celular. O canvas ainda tem os textos antigos.
 - **Para o vídeo e o artigo:** o susto do gato na 404 e a mesma figura no desktop e no celular.
 
 ---
