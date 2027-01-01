@@ -11,6 +11,9 @@
   --blue: #036BB3;
   --gray: #E6E6E6;
   --ink-20: #11111133;
+  --ink-10: #1111111a;
+  --panel: #F4F4F4;
+  --paper-72: rgba(255, 255, 255, .72);
 
   /* ---- semânticos: cor ---- */
   --color-text: var(--ink);
@@ -24,6 +27,13 @@
   --color-border-soft: var(--gray);
   --color-window: var(--gray);
   --color-focus: var(--ink);
+  --color-panel: var(--panel);              /* fundo das figuras dos cases */
+  --color-panel-dark: var(--ink);           /* o painel "after" */
+  --color-on-panel-dark: var(--paper);
+  --color-on-panel-dark-muted: var(--paper-72);
+  --color-rule: var(--ink);
+  --color-rule-soft: var(--ink-20);
+  --color-rule-faint: var(--ink-10);
   --color-switch: var(--ink);
   --color-switch-knob: var(--paper);
 
@@ -31,6 +41,7 @@
   --font-name: "Bowlby One SC", system-ui, sans-serif;
   --font-ui: "Familjen Grotesk", system-ui, sans-serif;
   --font-text: "Archivo", system-ui, sans-serif;
+  --font-read: "Inter", "Archivo", system-ui, sans-serif; /* só no miolo dos cases */
   --tracking-name: -0.01em;
   --tracking-title: -0.02em;
   --tracking-marquee: 0.04em;
@@ -48,6 +59,7 @@
   /* ---- raio e traço ---- */
   --radius-card: 20px;
   --radius-window: 16px;
+  --radius-box: 12px;        /* caixas dentro das figuras dos cases */
   --radius-pill: 999px;
   --stroke-card: 1px;
   --stroke-link: 2px;
@@ -64,6 +76,7 @@
   --dur-photo: 450ms;        /* cada foto do about: cinco no desktop, três no mobile */
   --dur-breath: 3400ms;      /* gato do mobile respirando */
   --dur-peek: 8000ms;        /* gato do mobile abre um olho */
+  --dur-startle: 760ms;      /* gato da 404: um susto */
   --dur-marquee: 18000ms;    /* letreiro no mobile */
   --dur-art: 11000ms;        /* volta das ilustrações dos cards */
   --ease-spring: cubic-bezier(0.34, 1.3, 0.64, 1);
@@ -114,6 +127,36 @@
   --t-marquee: 500 0.8125rem/1.25rem var(--font-ui);
   --t-fine: 400 1rem/1.5rem var(--font-ui);
   --t-switch: 500 0.8125rem/1 var(--font-text);
+
+  /* ---- páginas de case ---- */
+  --case-side: clamp(200px, 17vw, 220px);
+  --case-gap: clamp(48px, calc((100vw - 1024px) / 5 + 48px), 96px);
+  --case-section: var(--space-6);
+  --case-fig-max: 884px;
+  --case-panel-pad: 20px 16px 28px;
+  --case-panel-gap: 20px;
+  --case-stack: 20px;
+  --radius-panel: 16px;
+  --tracking-read: 0;
+  --t-case-h1: 600 2.125rem/2.5rem var(--font-ui);
+  --t-case-h2: 400 1rem/1.5rem var(--font-read);
+  --t-case-h3: 600 1.25rem/1.75rem var(--font-ui);
+  --t-case-body: 400 1.125rem/1.875rem var(--font-read);
+  --t-case-small: 400 0.875rem/1.25rem var(--font-read);
+  --t-case-meta: 400 1rem/1.5rem var(--font-read);
+  --t-case-label: 400 1rem/1.5rem var(--font-read);
+  --t-case-num: 400 3.5rem/3.75rem var(--font-ui);
+  --t-case-pins: 400 0.9375rem/1.5rem var(--font-read);
+  --t-case-caption: 400 0.875rem/1.375rem var(--font-read);
+  --t-case-cell-title: 600 1.125rem/1.625rem var(--font-ui);
+  --t-case-next: 600 1.25rem/1.75rem var(--font-ui);
+
+  /* ---- 404 ---- */
+  --lost-cat: 120px;
+  --lost-text-max: 520px;
+  --tracking-404: -0.04em;
+  --t-404: 500 7rem/1 var(--font-ui);
+  --t-404-text: 400 1.0625rem/1.75rem var(--font-text);
 }
 
 @media (min-width: 768px) {
@@ -136,6 +179,28 @@
     --t-lead: 400 1.5rem/2.5rem var(--font-text);
     --t-marquee: 500 1rem/1.5rem var(--font-ui);
     --t-switch: 500 1rem/1 var(--font-text);
+
+    --case-section: var(--space-7);
+    --case-panel-pad: 24px 32px 48px;
+    --case-panel-gap: var(--space-3);
+    --case-stack: var(--space-3);
+    --radius-panel: var(--radius-card);
+    --tracking-read: 0.01em;
+    --t-case-h1: 600 3rem/3.5rem var(--font-ui);
+    --t-case-h2: 400 1.25rem/2rem var(--font-read);
+    --t-case-h3: 600 1.5rem/2rem var(--font-ui);
+    --t-case-body: 400 1.25rem/2.125rem var(--font-read);
+    --t-case-small: 400 1rem/1.5rem var(--font-read);
+    --t-case-meta: 400 1.125rem/1.75rem var(--font-read);
+    --t-case-label: 400 1.125rem/1.75rem var(--font-read);
+    --t-case-num: 400 min(4.5rem, 9cqi)/5rem var(--font-ui);  /* cqi: a largura do artigo */
+    --t-case-pins: 400 1rem/1.625rem var(--font-read);
+    --t-case-caption: 400 1rem/1.5rem var(--font-read);
+    --t-case-next: 600 1.5rem/2rem var(--font-ui);
+
+    --lost-cat: 150px;
+    --t-404: 500 10rem/1 var(--font-ui);
+    --t-404-text: 400 1.25rem/2rem var(--font-text);
   }
 }
 
@@ -146,7 +211,7 @@
   }
 }
 
-/* Cores das ilustrações dos cards. Imitam telas reais (Caju, Festival de Curitiba) e o logo
+/* Cores das ilustrações dos cards e das telas remontadas nos cases. Imitam telas reais (Caju, Festival de Curitiba) e o logo
    do iF. São desenho: nunca use em texto, botão ou componente do site. */
 :root {
   --art-black: #111111;
@@ -166,6 +231,7 @@
   --flag-green: #009739;     /* bandeira do Brasil, só no hero */
   --flag-yellow: #FEDD00;
   --flag-blue: #012169;
+  --art-link: #1264A3;
   --art-gray-33: #333333;
   --art-gray-44: #444444;
   --art-gray-55: #555555;

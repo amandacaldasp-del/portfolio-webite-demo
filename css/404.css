@@ -1,0 +1,23 @@
+/* Página 404 (canvas: Erro404 e Erro404Mobile) */
+.lost { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: calc(100vh - 72px); min-height: calc(100svh - 72px); padding-block: var(--space-2) var(--space-6); text-align: center; }
+.lost__cat { width: var(--lost-cat); height: auto; overflow: visible; -webkit-tap-highlight-color: transparent; }
+.lost h1 { margin-top: var(--space-2); font: var(--t-404); letter-spacing: var(--tracking-404); }
+.lost p { max-width: var(--lost-text-max); margin-top: var(--space-2); font: var(--t-404-text); }
+.lost__actions { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); margin-top: var(--space-4); }
+.lost__actions .button { min-width: 0; min-height: 48px; padding: 12px 32px; font: var(--t-nav); font-weight: 500; text-decoration: none; }
+.lost__actions .link { display: inline-flex; align-items: center; min-height: var(--touch); font: var(--t-nav); font-weight: 500; }
+@media (min-width: 768px) {
+  .lost { min-height: calc(100vh - 108px); padding-bottom: var(--space-7); }
+  .lost p { margin-top: var(--space-3); }
+  .lost__actions { flex-direction: row; gap: var(--space-4); margin-top: 40px; }
+}
+
+/* o susto: encolhe, pula com o pelo em pé e aterrissa; três tracinhos piscam sobre a cabeça */
+.lost__body { transform-box: view-box; transform-origin: 100px 194px; }
+.lost__marks { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  .is-startled .lost__body { animation: startle-jump var(--dur-startle) var(--startle-wait, 0s) both; }
+  .is-startled .lost__marks { animation: startle-marks var(--dur-startle) var(--startle-wait, 0s) both; }
+}
+@keyframes startle-jump { 0%, 100% { transform: none; } 16% { transform: translateY(3px) scale(1.04, .94); } 46% { transform: translateY(-18px) scale(.97, 1.05); } 74% { transform: scale(1.03, .97); } }
+@keyframes startle-marks { 0%, 30% { opacity: 0; transform: translateY(6px); } 50% { opacity: 1; transform: translateY(-10px); } 100% { opacity: 0; transform: translateY(-14px); } }
