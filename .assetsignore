@@ -2,6 +2,7 @@
 docs/
 *.md
 wrangler.jsonc
+_config.yml
 .git
 .github
 .gitignore
