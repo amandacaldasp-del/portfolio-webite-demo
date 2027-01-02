@@ -4,6 +4,15 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 
 ---
 
+## Diário de bordo — 01/01/2027 (sexta) · Imagens do Festival que não apareciam
+
+- **O que mudou:** três imagens do case do Festival (programação completa, painel de filtros novo e filtro antigo de gênero) não apareciam em tela retina. Os arquivos AVIF foram regravados.
+- **Por quê:** o conversor do macOS grava imagens altas em blocos. Com altura ímpar, o Chrome baixa o arquivo, mas não consegue desenhá-lo, e como não há erro, o JPG de reserva não entra.
+- **Como passou:** o teste anterior só confirmava que o arquivo tinha carregado. Agora ele também confere se a imagem é desenhada, nas quatro páginas, com densidade de tela 1, 2 e 3.
+- **Quem achou:** a Amanda, conferindo o case no ambiente de teste.
+
+---
+
 ## Diário de bordo — 01/01/2027 (sexta) · Os três cases e a página 404 em código
 
 - **O que mudou:** as páginas "coming soon" deram lugar aos cases completos de Content Ops, Content Discovery e Festival, em desktop e mobile. O site ganhou uma página 404, com um gato que se assusta quando a página abre.
