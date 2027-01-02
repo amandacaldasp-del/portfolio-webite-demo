@@ -66,7 +66,7 @@ Se outro documento discordar (passagem de design, especificação, documento de 
 4. Quando o português entrar, toda página EN ganha um par em `/pt/`; `title`, `aria-label` e `alt` também são traduzidos.
 5. Motion de interface anima só `transform` e `opacity` e fica abaixo de 500 ms. As exceções de ilustração estão nos tokens e em `design-system.html` e ficam como estão (decisão de 30/12): o gato do hero, as fotos do about, o gato e o letreiro do mobile, as ilustrações dos cards, que também animam cor e `clip-path`, e o susto do gato da 404 (760 ms, 01/01). Tudo para com `prefers-reduced-motion`.
 6. **Sem botão de pausa nos movimentos contínuos** (decisão da Amanda, 30/12). O letreiro para no hover; no celular, só o card do centro da tela anima a ilustração; quem pede menos movimento no sistema não vê nenhuma animação.
-7. Toda imagem tem `width`/`height`, `loading="lazy"` (exceto acima da dobra) e `srcset`. Meta de peso: nenhuma página acima de 1 MB.
+7. Toda imagem tem `width`/`height`, `loading="lazy"` (exceto acima da dobra) e `srcset`. Meta de peso: nenhuma página acima de 1 MB. AVIF sempre com largura e altura pares: com altura ímpar, o conversor do macOS gera arquivos que o Chrome não desenha.
 8. Site estático: o conteúdo é legível sem JavaScript, e o estado final das animações (o gato dormindo, o nome azul) está no HTML.
 9. Links dentro de texto corrido são sublinhados.
 10. Um `h1` por página, dentro de `<main>`, sem saltos na hierarquia de títulos.
