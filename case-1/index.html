@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scaling content design beyond one person — Amanda Caldas</title>
+<meta name="description" content="Amanda Caldas built Caju’s Content Design practice, trained 40 Product Designers and cut average review time from 5 to 2 days.">
+<link rel="canonical" href="https://amandacaldas-p.com.br/case-1/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Amanda Caldas">
+<meta property="og:title" content="Scaling content design beyond one person — Amanda Caldas">
+<meta property="og:description" content="Amanda Caldas built Caju’s Content Design practice, trained 40 Product Designers and cut average review time from 5 to 2 days.">
+<meta property="og:url" content="https://amandacaldas-p.com.br/case-1/">
+<meta property="og:image" content="https://amandacaldas-p.com.br/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Meet the content designer — Amanda Caldas">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preload" href="/assets/fonts/familjen-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/components.css">
+<link rel="stylesheet" href="/css/case.css">
+<link rel="stylesheet" href="/css/case-figures.css">
+<script type="module" src="/js/site.js"></script>
+<script type="module" src="/js/case.js"></script>
+<link rel="icon" href="/assets/favicon-v2.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-v2-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon-v2.png">
+<!-- Analytics sem cookies (Umami). data-domains: só conta visitas no domínio oficial, nunca no preview. -->
+<script defer src="https://cloud.umami.is/script.js" data-website-id="2cceb785-7c5a-4430-b3f3-7381e4cdf70a" data-domains="amandacaldas-p.com.br" data-tag="v2"></script>
+</head>
+<body>
+<a class="skip-link link" href="#main">skip to content</a>
+
+<header class="site-header wrap" id="top">
+  <a class="site-header__name" href="/">amanda caldas</a>
+  <div class="site-header__right">
+    <!-- my shelf fica com hidden até a página existir: basta tirar o atributo -->
+    <nav class="site-nav" id="site-nav" aria-label="main">
+      <a href="/#work" aria-current="true">work</a>
+      <a href="/#about">about</a>
+      <a href="/my-shelf/" hidden>my shelf</a>
+      <a href="https://drive.google.com/file/d/1QOArd3FvOOF7_476XPd9VYaHMqSNtpHu/view?usp=sharing" target="_blank" rel="noopener" data-umami-event="resume_click" data-umami-event-location="header">resume</a>
+    </nav>
+    <a class="lang-switch" href="/pt/" hreflang="pt-BR" lang="pt-BR" aria-label="português" data-umami-event="lang_pt_click"><span class="lang-switch__knob" aria-hidden="true">en</span></a>
+  </div>
+</header>
+
+<main class="case wrap" id="main">
+  <div class="case__side">
+    <a class="case__back" href="/#work"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>all work</a>
+    <nav class="case__nav" aria-label="on this page">
+      <a href="#tldr" aria-current="location">tl;dr</a>
+      <a href="#context">context</a>
+      <a href="#role">my role</a>
+      <a href="#found">what i found</a>
+      <a href="#bets">the bets</a>
+      <a href="#failed">how i’d know if it failed</a>
+      <a href="#rejected">options i rejected</a>
+      <a href="#changed">what changed</a>
+      <a href="#different">what i’d do differently</a>
+    </nav>
+  </div>
+  <div class="case__body"><article class="cs">
+<div class="cs-top">
+<h1>Scaling content design beyond one person</h1>
+<p class="cs-upd">last updated Dec 2026</p>
+<p>I joined Caju as its first Content Designer. Reviewing every screen myself was never going to scale, so I built a system that helped other people make better content decisions.</p>
+<dl class="cs-meta"><div><dt>role</dt><dd>Content Designer, Design Ops</dd></div><div><dt>company</dt><dd>Caju, benefits and HR platform</dd></div><div><dt>timeline</dt><dd>2023–2026 · An ongoing practice built in phases</dd></div><div><dt>team</dt><dd>Design System, Motion, Illustration, AI Operations, Brand &amp; Marketing, Product</dd></div></dl>
+</div>
+<section id="tldr" aria-labelledby="tldr-title">
+<h2 id="tldr-title">tl;dr</h2>
+<p>Caju had no dedicated content ownership, shared standards, or structured support model. I built the foundations of its Content Design practice: established a content system, trained 40 Product Designers, introduced a structured support model, and prepared our guidelines to power an AI agent in Slack.</p>
+<p>The result was a more autonomous design team, faster reviews, and more consistent content flows.</p>
+<div class="cs-nums"><div>
+<p class="cs-num">2 days</p>
+<p class="cs-num-l">review and consultation time, down from 5 days</p></div><div>
+<p class="cs-num">3.84/5</p>
+<p class="cs-num-l">designers’ average confidence in making content decisions, up from 3.23</p></div><div>
+<p class="cs-num">40</p>
+<p class="cs-num-l">Product Designers trained over six months</p></div></div>
+</section>
+<section id="context" aria-labelledby="context-title">
+<h2 id="context-title">context</h2>
+<p>Caju’s products serve companies and their employees across two web portals and a mobile app. Content decisions were distributed across teams, with no one responsible for maintaining consistency across the experience.</p>
+<p>I started with an audit of eight touchpoints and research involving 103 participants. 45% perceived Caju’s communication as inconsistent across channels.</p>
+<p>As the only Content Designer supporting 16 squads, I had to be deliberate about where to focus. I looked for three things: what could be changed most easily, what had the greatest impact on users, and where I could find allies to help move things forward.</p>
+</section>
+<section id="role" aria-labelledby="role-title">
+<h2 id="role-title">my role</h2>
+<p>I owned Content Design strategy, governance, and operations. I reported to the Design Ops Manager and shared progress and results with the Head of Design quarterly.</p>
+<p>My responsibilities included:</p>
+<ul class="cs-list">
+<li>Content audit and research</li>
+<li>Content system: voice and tone, terminology, accessibility, channel guidelines, and component-level writing standards</li>
+<li>Naming framework and platform names</li>
+<li>Training for Product Design and CX</li>
+<li>Support model: office hours, request forms, and asynchronous triage</li>
+<li>Content guidelines, QA, and test scenarios for Borô, our AI agent (implemented by the AI specialist)</li>
+</ul>
+<figure class="cs-fig">
+<div class="cs-panels">
+<div class="cs-panel">
+<p class="cs-label">content system · simplified view</p>
+<div class="csy">
+<p class="csy-root">Content guide<span>on Zeroheight, part of the design system</span></p>
+<ul class="csy-cols" aria-label="four areas of the content guide">
+<li class="csy-area">
+<p class="csy-h">How Caju speaks<span>5 pages</span></p>
+<ul>
+<li>Writing principles</li>
+<li>Glossary</li>
+<li>Product and feature naming<span class="cs-pin cs-pin--in" aria-hidden="true">1</span></li>
+<li>Terms to avoid</li>
+<li>Abbreviations and acronyms</li>
+</ul></li>
+<li class="csy-area">
+<p class="csy-h">Data formatting<span>6 pages</span></p>
+<ul>
+<li>Money and currencies</li>
+<li>Codes and personal data</li>
+<li>Dates and times</li>
+<li>Percentages and fees</li>
+<li>Quantities and units</li>
+<li>Masking and hiding data</li>
+</ul></li>
+<li class="csy-area">
+<p class="csy-h">Context and channels<span>7 pages</span></p>
+<ul>
+<li>Introducing features</li>
+<li>Explaining first use</li>
+<li>Urgencies and blocks<span class="cs-pin cs-pin--in" aria-hidden="true">2</span></li>
+<li>Push notifications</li>
+<li>In-app messages</li>
+<li>SMS</li>
+<li>Transactional emails</li>
+</ul></li>
+<li class="csy-area">
+<p class="csy-h">Components<span>7 pages</span></p>
+<ul>
+<li>Buttons</li>
+<li>Bottom sheet</li>
+<li>Breadcrumb</li>
+<li>Feedback pages</li>
+<li>Links</li>
+<li>Stepper</li>
+<li>Tabs</li>
+</ul></li>
+</ul></div>
+</div></div>
+<ol class="cs-pins">
+<li>The naming framework from bet 1 lives here, next to the glossary and the terms to avoid.</li>
+<li>Security checks, blocked cards and other high-stakes moments, where clarity comes before personality (bet 2).</li>
+</ol>
+<figcaption>The content guide in four areas, with its main pages. Each page pairs the rule with do and don’t examples from real screens.</figcaption>
+</figure>
+</section>
+<section id="found" aria-labelledby="found-title">
+<h2 id="found-title">what i found</h2>
+<p>The audit revealed five recurring problems:</p>
+<ul class="cs-list">
+<li><b>One platform, four names.</b> The company platform was called “HR Portal,” “Sponsor App,” “Dashboard,” and “Admin Platform.”</li>
+<li><b>Names built from the inside out.</b> Many features had aspirational or internal names that didn’t reflect what users would actually understand.</li>
+<li><b>A voice that didn’t adapt.</b> The tone stayed the same even when the context changed.</li>
+<li><b>Fragmented patterns.</b> Terminology and writing conventions varied across touchpoints, and some content had accessibility issues.</li>
+<li><b>Help came too late.</b> Most requests that reached me were last-minute revisions rather than opportunities to contribute strategically.</li>
+</ul>
+</section>
+<section id="bets" aria-labelledby="bets-title">
+<h2 id="bets-title">the bets</h2>
+<p>I couldn’t tackle everything at once. Some decisions were backed by research; others came from patterns I observed while supporting 16 squads.</p>
+<p>For each one, I considered the assumption, the potential risk, and how confident I was in moving forward.</p>
+<div class="cs-block">
+<h3>1. Naming as a usability decision</h3>
+<p><b>Bet:</b> Product names should help people understand what they’re using before expressing the brand.</p>
+<p>I proposed a simple naming logic to the Marketing team: use “Portal” for web products, “app” for mobile, “da Caju” to distinguish our products from the other tools HR teams use, and specify the audience when relevant.</p>
+<p>“Portal da Caju para empresas” (roughly, “Caju Portal for companies”) works across teams because HR isn’t the only department using the platform.</p>
+<p>For new features, I also created a flexible naming framework with clear criteria and user validation.</p>
+<p><b>Risk:</b> Naming was traditionally treated as a creative exercise. Introducing a structured process could feel restrictive and discourage teams from adopting it.</p>
+<p><b>Confidence:</b> <span aria-hidden="true" class="cs-meter"><span class="on"></span><span class="on"></span><span class="on"></span><span></span></span>Medium-high.<br>The confusion was visible, but adoption depended on teams that didn’t report to me. I started with teams that were open to experimenting. Some of the teams that initially resisted eventually came to me to use the process.</p></div>
+<figure class="cs-fig">
+<div class="cs-panels">
+<div class="cs-panel">
+<p class="cs-label">naming logic</p>
+<div class="nl">
+<p class="nl-name"><span class="nl-w"><span lang="pt-BR">Portal</span><i class="nl-br nl-br--down" aria-hidden="true"></i><span class="nl-ann nl-ann--down"><span>Portal = web<br>app = mobile</span></span></span> <span class="nl-w nl-w--blue"><span lang="pt-BR">da Caju</span><span class="nl-ann nl-ann--up"><span>Sets us apart from the many platforms HR uses every day</span></span><i class="nl-br nl-br--up" aria-hidden="true"></i></span> <span class="nl-w"><span lang="pt-BR">para empresas</span><i class="nl-br nl-br--down" aria-hidden="true"></i><span class="nl-ann nl-ann--down"><span>HR isn’t the only team using the platform</span></span></span></p></div>
+</div></div>
+<figcaption>“Portal da Caju para empresas” (roughly, “Caju Portal for companies”): each part of the name answers a question users had.</figcaption>
+</figure>
+<figure class="cs-fig">
+<div class="cs-panels">
+<div class="cs-panel ns">
+<p class="cs-label">naming study · crédito consignado do trabalhador (payroll-deducted loan for employees)</p>
+<div class="ns-q">
+<p class="ns-k">research question</p>
+<p class="ns-big">Do people understand the new payroll loan, and does the name “crédito consignado” (payroll-deducted loan) lead them to it?</p>
+<p class="ns-s">Survey with 354 people from the active employee app base, before launch.</p></div>
+<div class="ns-grid">
+<div class="ns-find">
+<p class="ns-k">what we found</p>
+<div class="ns-bars">
+<div class="ns-bar">
+<p><span>“Crédito consignado”</span><b>42%</b></p><span class="ns-track"><span style="--v: 42%"></span></span></div>
+<div class="ns-bar ns-bar--on">
+<p><span>“Crédito consignado <em>do trabalhador</em>”</span><b>80%</b></p><span class="ns-track"><span style="--v: 80%"></span></span></div>
+<p class="ns-s">identified the product correctly</p></div>
+<ul class="ns-list">
+<li><b>29%</b> linked the short name to the government payroll loan for retirees and pensioners.</li>
+<li><b>57%</b> chose the interest rate as their main decision factor; the monthly installment came second.</li>
+</ul></div>
+<div class="ns-dec">
+<p class="ns-k">decision</p>
+<p class="ns-big">Always “Crédito Consignado do Trabalhador”, never the short name.</p>
+<p class="ns-s">The flow and messages lead with the lower interest rate, not just the installment, and say early that only formally employed workers can apply, not contractors.</p></div></div>
+</div></div>
+<figcaption>The study that tested the name before the August launch. What it showed went into the flow, the notifications and the concept doc that feeds Borô.</figcaption>
+</figure>
+<div class="cs-block">
+<h3>2. Clarity before personality in high-stakes moments</h3>
+<p><b>Bet:</b> Users strongly recognized Caju’s Brazilian character, but perceptions of “ease” and “versatility” were less consistent. In contexts like security and billing, simpler language would work better than playful copy.</p>
+<p><b>Risk:</b> The product could lose part of what made the brand recognizable.</p>
+<p><b>Confidence:</b> <span aria-hidden="true" class="cs-meter"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span></span>High.<br>A blind read test showed that simpler language performed better in these contexts.</p></div>
+<figure class="cs-fig">
+<div class="cs-panels cs-panels--2">
+<div class="cs-panel">
+<p class="cs-label">before</p>
+<div class="ph" role="img" aria-label="Before: a phone screen titled Your device ready to use, with a padlock illustration, a paragraph and a red button that says Validate my device.">
+<p class="ph-t ph-el"><span class="cs-pin" aria-hidden="true" style="--x: -24px; --y: 16px">1</span>Your device ready to use</p><img class="ph-ill" src="/assets/img/device-padlock.png" width="250" height="240" alt="" loading="lazy">
+<p class="ph-b ph-el"><span class="cs-pin" aria-hidden="true" style="--x: -24px; --y: calc(100% - 12px)">2</span>Before browsing the app, confirm this device to keep your data safe. We use facial recognition technology to make everything easier for you. It’s quick and simple!</p>
+<p class="ph-btn ph-el"><span class="cs-pin" aria-hidden="true" style="--x: -24px; --y: 50%">3</span>Validate my device</p></div>
+<ol class="cs-pins">
+<li>The title says the device is ready, but the person still has to do something.</li>
+<li>A promise of speed, to someone who might be standing in a supermarket checkout line.</li>
+<li>The button doesn’t say what happens next.</li>
+</ol></div>
+<div class="cs-panel">
+<p class="cs-label">after</p>
+<div class="ph" role="img" aria-label="After: a phone screen titled We protect your access, with the same padlock illustration, a short paragraph and a red button that says Start facial recognition.">
+<p class="ph-t">We protect your access</p><img class="ph-ill" src="/assets/img/device-padlock.png" width="250" height="240" alt="" loading="lazy">
+<p class="ph-b ph-el"><span class="cs-pin" aria-hidden="true" style="--x: -24px; --y: 16px">1</span>Your security comes first. <b>Authorize this device</b> so only you can access your app!</p>
+<p class="ph-btn ph-el"><span class="cs-pin" aria-hidden="true" style="--x: -24px; --y: 50%">2</span>Start facial recognition</p></div>
+<ol class="cs-pins">
+<li>“Security,” said plainly. Copy that used the word raised trust to 75% in the test.</li>
+<li>The button names the step: “facial recognition,” not “biometrics,” which some people read as fingerprint.</li>
+</ol></div></div>
+<figcaption>The device check shown to new users and to people who missed the rollout, translated from Portuguese. We also dropped “guarantee,” which sounded like a sales pitch or a voucher, and kept “device,” the word the market uses and one that signals something important.</figcaption>
+</figure>
+<div class="cs-block">
+<h3>3. Training designers instead of reviewing everything</h3>
+<p><b>Bet:</b> Documentation alone wouldn’t change how people worked. A six-month, hands-on training program could help 40 Product Designers think about information, hierarchy, and flows before opening a screen.</p>
+<p><b>Risk:</b> Mandatory training could become just another task for already overloaded teams, with little impact on their daily work.</p>
+<p><b>Confidence:</b> <span aria-hidden="true" class="cs-meter"><span class="on"></span><span class="on"></span><span></span><span></span></span>Medium.<br>Design leadership was already aligned with the change, but building new habits would take time.</p></div>
+<p>The training eventually became part of the onboarding process through Zeroheight. I also presented the work to leaders outside Design, which led to plain-language and accessibility training for the entire CX team.</p>
+<div class="cs-block">
+<h3>4. Guidelines an AI could follow</h3>
+<p><b>Bet:</b> Borô, an AI agent integrated into Slack, could give designers quick content guidance when I wasn’t available.</p>
+<p>For that to work, I had to rethink how the guidelines were written. The AI couldn’t reliably infer what to do from a rule that only explained what to avoid. Each guideline needed explicit instructions and clear examples of both what to do and what not to do.</p>
+<p><b>Risk:</b> Borô could provide incorrect guidance, and designers might not recognize the mistake.</p>
+<p><b>Confidence:</b> <span aria-hidden="true" class="cs-meter"><span class="on"></span><span class="on"></span><span></span><span></span></span>Low to medium.<br>First-round accuracy was 76%, below our 85% target. I decided that imperfect guidance was better than no guidance at all for flows I couldn’t personally review. Designers could also bring incorrect or unhelpful answers back to me.</p></div>
+<figure class="cs-fig">
+<div class="cs-panels cs-panels--2">
+<div class="cs-panel">
+<p class="cs-label">the guide · one page, written for both</p>
+<div class="gw" role="img" aria-label="A page of the content guide called Money and currencies, with three rules and a table of what to do and what not to do.">
+<p class="gw-lb">Data formatting</p>
+<p class="gw-h">Money and currencies</p>
+<ul class="gw-ul">
+<li>Leave a space between R$ and the number.</li>
+<li>Use a comma for the decimal places.</li>
+<li>Always show the cents, even when they’re zero.</li>
+<li>Above 3 digits, use a period for thousands. Never “k”.</li>
+</ul>
+<div class="gw-tb"><span class="cs-pin" aria-hidden="true" style="--x: -14px; --y: 50%">1</span>
+<div class="gw-r gw-r--h"><span>Do</span><span>Don’t</span></div>
+<div class="gw-r"><span>R$ 1.000,00</span><span>R$1000 or R$1.000</span></div>
+<div class="gw-r"><span>−R$ 45,00</span><span>-R$ 45,00 (hyphen)</span></div>
+<div class="gw-r"><span>R$ 1.500,00</span><span>R$ 1500 or R$ 1,5k</span></div></div>
+</div>
+<ol class="cs-pins">
+<li>Every rule comes with what to do and what not to do. From a “don’t” alone, the AI couldn’t work out the right form.</li>
+</ol></div>
+<div class="cs-panel">
+<p class="cs-label">borô · a real thread in slack</p>
+<div class="sl" role="img" aria-label="A Slack thread: a designer asks Borô the difference between a glossary term and a product name, and Borô answers pointing to two pages of the design system, each with a source link.">
+<p class="sl-top">Thread <span>Borô</span></p>
+<div class="sl-m"><span class="sl-av sl-av--u">A</span>
+<p class="sl-n">mandes <i>17:33</i></p>
+<p>What’s the difference between a term in the Caju Glossary and an equivalent term used in Product naming?</p></div>
+<div class="sl-m"><img class="sl-av" src="/assets/img/boro-64.webp" width="64" height="64" alt="" loading="lazy">
+<p class="sl-n">Borô <b>APP</b> <i>17:33</i></p>
+<p class="sl-mut">Thinking… I’ll be right back with your answer ⏳</p>
+<p>I found two pages in Castanha, Caju’s design system:</p>
+<p>1. For official terms and what not to use, see <b>Caju Glossary</b>: “Access,” “Physical card,” “Pix,” “Reset password” and more. Source: <u>Caju Glossary</u></p>
+<p class="sl-src"><span class="cs-pin" aria-hidden="true" style="--x: -22px; --y: 50%">2</span>2. For naming products and features, with name types, a step-by-step process and restrictions, see <b>Product and feature naming</b>. Source: <u>Product and feature naming</u></p></div>
+</div>
+<ol class="cs-pins cs-pins--from-2" start="2">
+<li>Each answer links the page it came from, so designers can check it, and bring wrong answers back to me.</li>
+</ol></div></div>
+<figcaption>A page from the data formatting section of the content guide, and a real Borô thread, translated from Portuguese.</figcaption>
+</figure>
+</section>
+<section id="failed" aria-labelledby="failed-title">
+<h2 id="failed-title">how i’d know if it failed</h2>
+<div class="cs-table">
+<table role="table">
+<thead role="rowgroup">
+<tr role="row"><th role="columnheader" scope="col">Metric</th><th role="columnheader" scope="col">Limitation</th><th role="columnheader" scope="col">Result</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Metric">Designer confidence</td><td role="cell" data-label="Limitation">Self-reported; doesn’t measure content quality</td><td role="cell" class="cs-res" data-label="Result">3.23 → 3.84 / 5</td></tr>
+<tr role="row"><td role="cell" data-label="Metric">Review and consultation time</td><td role="cell" data-label="Limitation">Can’t isolate the effects of training, support, and Borô</td><td role="cell" class="cs-res" data-label="Result">5 → 2 days</td></tr>
+<tr role="row"><td role="cell" data-label="Metric">Share of requests that were revisions</td><td role="cell" data-label="Limitation">Small sample, no formal baseline</td><td role="cell" class="cs-res" data-label="Result">From about three-quarters to less than half</td></tr>
+<tr role="row"><td role="cell" data-label="Metric">Borô’s first-round accuracy</td><td role="cell" data-label="Limitation">Target was 85%</td><td role="cell" class="cs-res" data-label="Result">76%</td></tr>
+<tr role="row"><td role="cell" data-label="Metric">Borô usage and satisfaction</td><td role="cell" data-label="Limitation">Shows adoption, not whether answers were right</td><td role="cell" class="cs-res" data-label="Result">~170 interactions/month, 4.38/5 CSAT</td></tr>
+</tbody>
+</table></div>
+<p><b>Review time: the clearest signal.</b> Reviews became faster because flows reached me with fewer errors. Training, the new support model, and Borô were introduced during the same period, so I can’t attribute the improvement to any single initiative.</p>
+<p><b>Revision requests: a directional signal, not proof.</b> The decline suggests I had more room for strategic work, but the volume of requests handled by one person is a limited sample.</p>
+<p><b>User perception: the unanswered question.</b> I left the company before I could repeat the research, so I don’t know whether the 45% figure changed.</p>
+</section>
+<section id="rejected" aria-labelledby="rejected-title">
+<h2 id="rejected-title">options i rejected, and what they cost</h2>
+<p>Not every possible solution was the right one. These were three approaches I considered but chose not to pursue.</p>
+<div class="cs-block">
+<h3>1. Making the naming process mandatory</h3>
+<p><b>Option:</b> Require every team to adopt the framework from day one.</p>
+<p><b>Decision:</b> Start with willing teams and let the results make the case.</p>
+<p><b>Trade-off:</b> Slower adoption, with old and new naming practices coexisting for longer.</p></div>
+<div class="cs-block">
+<h3>2. Reviewing every flow myself</h3>
+<p><b>Option:</b> Keep Content Design as a centralized review service.</p>
+<p><b>Decision:</b> Invest in training, documentation, and structured support instead.</p>
+<p><b>Trade-off:</b> Some flows shipped without a specialist’s review.</p></div>
+<div class="cs-block">
+<h3>3. Building a full baseline before making changes</h3>
+<p><b>Option:</b> Assess every flow before introducing any changes.</p>
+<p><b>Decision:</b> Address the most visible problems first, given the capacity of a one-person function.</p>
+<p><b>Trade-off:</b> Weaker evidence of impact and no comprehensive ranking of the most inconsistent flows.</p></div>
+</section>
+<section id="changed" aria-labelledby="changed-title">
+<h2 id="changed-title">what changed</h2>
+<p><b>Content moved earlier in the design process.</b> Designers rated the training 4.0/5 for helping them define information before designing screens and 4.2/5 for applying what they learned in their daily work.</p>
+<p><b>Disagreements became easier to navigate.</b> When business or regulatory requirements overruled a content recommendation, we documented the original recommendation, the final decision, its trade-offs, and what to monitor.</p>
+<p><b>Content became part of product decisions.</b> I worked alongside Product Designers on content, patterns, templates, and naming. One of the resulting redesigns received an <a href="https://ifdesign.com/en/winner-ranking/project/caju-redesign-seameless-experience-all-in-one/763909" target="_blank" rel="noopener">iF Design Award in 2026 for Mobile App and Desktop Website</a>.</p>
+<p><b>Some challenges remained.</b> When I left, Borô hadn’t reached its accuracy target, and governance hadn’t yet expanded to every team producing customer-facing content.</p>
+</section>
+<section id="different" aria-labelledby="different-title">
+<h2 id="different-title">what i’d do differently</h2>
+<ul class="cs-list">
+<li><b>Prioritize flows using evidence.</b> I’d compare inconsistencies across flows with their CX ticket volume, then address the most critical ones first and document decisions along the way.</li>
+<li><b>Study how people ask for help.</b> I’d run more tests with designers to understand how they phrase questions to Borô and where the agent struggles to interpret their needs.</li>
+<li><b>Establish a baseline from the start.</b> Even a simple request log would have made it easier to measure the impact of the changes.</li>
+<li><b>Repeat the perception research.</b> Asking users the same questions again would help establish whether they actually noticed a difference.</li>
+</ul>
+<p>I started out thinking about how to make Caju’s content more consistent. With 16 squads and one Content Designer, I eventually realized the bigger challenge was building a practice that could help people make better decisions, even when I wasn’t in the room.</p>
+</section>
+<a href="/case-2/" class="cs-next">next case: Finding access problems behind chatbot conversations<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</article></div>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner wrap">
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 class="title" id="contact-title">let’s work together</h2>
+      <div>
+        <p class="contact__open">Open to full-time Senior Content Design roles and to freelance projects</p>
+        <p class="contact__where">Based in Brazil (remote)&nbsp;• overlapping US hours</p>
+      </div>
+      <button type="button" class="button" data-copy-email="amandacaldas.p@gmail.com" data-umami-event="copy_email_click">
+        <span data-label aria-live="polite">copy email</span>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24" hidden><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+      </button>
+      <noscript><a class="link" href="mailto:amandacaldas.p@gmail.com">amandacaldas.p@gmail.com</a></noscript>
+      <div class="contact__links">
+        <a class="link" href="https://www.linkedin.com/in/amandacaldas-p/" target="_blank" rel="noopener" data-umami-event="linkedin_click">linkedin</a>
+        <a class="link" href="https://drive.google.com/file/d/1QOArd3FvOOF7_476XPd9VYaHMqSNtpHu/view?usp=sharing" target="_blank" rel="noopener" data-umami-event="resume_click" data-umami-event-location="footer">resume</a>
+        <a class="link" href="https://substack.com/@amndclds" target="_blank" rel="noopener">substack</a>
+      </div>
+    </section>
+    <div class="site-footer__end">
+      <p>built with Claude Code</p>
+      <a class="link" href="#top">back to top</a>
+    </div>
+  </div>
+  <svg class="footer-cat" aria-hidden="true" viewBox="0 -4 260 174">
+    <g class="footer-cat__body">
+      <g transform="translate(130 104) scale(2.45)"><g style="fill:var(--ink)"><path d="M-30 -8L-29.6 -38C-29.5 -41.2 -26.6 -42 -24.6 -40L-7 -23ZM30 -8L29.6 -38C29.5 -41.2 26.6 -42 24.6 -40L7 -23Z"/><path d="M-32 1C-32 -12 -29.5 -19.5 -24 -23C-17 -26.4 17 -26.4 24 -23C29.5 -19.5 32 -12 32 1C32 17.5 21 26 0 26C-21 26 -32 17.5 -32 1Z"/></g><path d="M-27 9L-43 6M-27 14.5L-42 17M27 9L43 6M27 14.5L42 17" style="fill:none;stroke:var(--ink)" stroke-width="2.6" stroke-linecap="round"/></g>
+      <g class="footer-cat__eyes"><g style="fill:var(--paper)"><ellipse cx="99" cy="99" rx="23.5" ry="25.5"/><ellipse cx="161" cy="99" rx="23.5" ry="25.5"/></g><g style="fill:var(--ink)"><ellipse data-pupil cx="99" cy="100" rx="11.3" ry="17"/><ellipse data-pupil cx="161" cy="100" rx="11.3" ry="17"/><rect x="70" y="68" width="120" height="25"/></g></g>
+      <path class="footer-cat__smile" d="M80 104Q99 86 118 104M142 104Q161 86 180 104" style="fill:none;stroke:var(--paper)" stroke-width="6" stroke-linecap="round"/>
+    </g>
+  </svg>
+</footer>
+</body>
+</html>

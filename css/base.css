@@ -1,0 +1,27 @@
+/* Fontes servidas daqui (OFL, licenças em /assets/fonts/), reset e utilitários */
+@font-face { font-family: "Bowlby One SC"; font-weight: 400; font-display: swap; src: url("/assets/fonts/bowlby-one-sc-latin.woff2") format("woff2"); }
+@font-face { font-family: "Familjen Grotesk"; font-weight: 400 700; font-display: swap; src: url("/assets/fonts/familjen-grotesk-latin.woff2") format("woff2"); }
+@font-face { font-family: "Archivo"; font-weight: 400 700; font-display: swap; src: url("/assets/fonts/archivo-latin.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 400 700; font-display: swap; src: url("/assets/fonts/inter-latin.woff2") format("woff2"); } /* só nos cases */
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body { margin: 0; background: var(--color-bg); color: var(--color-text); font: var(--t-body); }
+h1, h2, h3, p, ol, ul { margin: 0; }
+ol, ul { padding: 0; list-style: none; }
+img, svg { display: block; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+
+/* um único estilo de foco para o site inteiro */
+:focus-visible { outline: var(--focus-w) solid var(--color-focus); outline-offset: var(--focus-offset); }
+
+.wrap { width: 100%; max-width: var(--page-max); margin-inline: auto; padding-inline: var(--page-gutter); }
+.title { font: var(--t-title); letter-spacing: var(--tracking-title); text-wrap: balance; }
+.link { text-decoration: underline; text-decoration-thickness: var(--stroke-link); text-underline-offset: var(--link-offset); }
+.link:hover { text-decoration-thickness: var(--stroke-link-hover); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip-link { position: absolute; left: var(--space-2); top: var(--space-1); z-index: 40; padding: var(--space-1) var(--space-2); background: var(--color-bg); font: var(--t-link); transform: translateY(-200%); }
+.skip-link:focus { transform: none; }

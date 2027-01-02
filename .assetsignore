@@ -1,0 +1,12 @@
+# Documentos de trabalho: não vão para o site
+docs/
+*.md
+wrangler.jsonc
+_config.yml
+.git
+.github
+.gitignore
+.claude
+.wrangler
+.DS_Store
+assets/originals/

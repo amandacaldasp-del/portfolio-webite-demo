@@ -1,0 +1,9 @@
+# GitHub Pages: documentos de trabalho que não vão para o site.
+# É o equivalente do .assetsignore, que só vale no Cloudflare.
+exclude:
+  - CLAUDE.md
+  - DEVLOG.md
+  - docs
+  - wrangler.jsonc
+  - assets/README.md
+  - assets/originals

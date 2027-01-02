@@ -1,0 +1,69 @@
+/* Header, switch de idioma, botão e footer: usados em todas as páginas */
+
+/* ---- header ---- */
+.site-header { position: relative; display: flex; justify-content: space-between; align-items: center; gap: var(--space-2); padding-block: 20px; }
+.site-header__name { font: var(--t-nav); font-weight: 500; text-decoration: none; white-space: nowrap; padding-block: 10px; margin-block: -10px; }
+.site-header__right { display: flex; align-items: center; gap: 12px; }
+.site-nav { display: flex; gap: var(--space-3); font: var(--t-nav); }
+.site-nav a { color: var(--color-text-muted); text-decoration: none; }
+.site-nav a[aria-current] { color: var(--color-text); font-weight: 500; }
+.site-nav a:hover, .site-header__name:hover { color: var(--color-accent); }
+
+@media (min-width: 768px) {
+  .site-header { padding-block: var(--space-4); }
+  .site-header__right { gap: var(--space-4); }
+  .site-nav { gap: var(--space-4); }
+}
+/* no mobile o nome sai do header (o hero já mostra); links e switch dividem uma linha, sem menu */
+@media (max-width: 767.98px) {
+  .site-header__name { display: none; }
+  .site-header__name--keep { display: block; }
+  .site-header__right { flex: 1; justify-content: space-between; }
+  .site-nav { gap: var(--nav-gap); font: var(--t-nav-sm); }
+  .site-nav a { padding-block: 10px; margin-block: -10px; white-space: nowrap; }
+}
+
+/* ---- switch en/pt: um link para a página no outro idioma ---- */
+.lang-switch { position: relative; flex: none; display: block; width: var(--switch-w); height: var(--switch-h); border-radius: var(--radius-pill); background: var(--color-switch); }
+.lang-switch::after { content: ""; position: absolute; inset: calc((var(--switch-h) - var(--touch)) / 2) 0; }
+.lang-switch__knob { --pad: calc((var(--switch-h) - var(--switch-knob)) / 2); position: absolute; left: var(--pad); top: var(--pad); width: var(--switch-knob); height: var(--switch-knob); border-radius: var(--radius-pill); background: var(--color-switch-knob); color: var(--color-text); display: flex; align-items: center; justify-content: center; font: var(--t-switch); transition: transform var(--dur-switch) var(--ease-spring); }
+html[lang^="pt"] .lang-switch__knob { transform: translateX(calc(var(--switch-w) - var(--switch-knob) - 2 * var(--pad))); }
+
+/* ---- botão principal ---- */
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-width: var(--button-w); min-height: var(--button-h); padding: var(--button-pad); border: 0; border-radius: var(--radius-pill); background: var(--color-action); color: var(--color-on-action); font: var(--t-button); cursor: pointer; transition: transform var(--dur-press) var(--ease-spring); }
+.button:hover { transform: scale(var(--press-grow)); }
+.button:active { transform: scale(var(--press-shrink)); }
+.button svg { width: var(--icon); height: var(--icon); flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* ---- footer ---- */
+.site-footer { position: relative; overflow: hidden; }
+.site-footer__inner { display: flex; flex-direction: column; gap: var(--space-5); padding-block: var(--space-6) var(--space-4); }
+.contact { display: flex; flex-direction: column; align-items: center; gap: var(--space-4); text-align: center; }
+.contact__open { font: var(--t-available); text-wrap: balance; }
+.contact__where { text-wrap: balance; margin-top: var(--available-gap); font: var(--t-available-sm); }
+.contact__links { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2) var(--space-4); font: var(--t-link); }
+.contact__links a, .site-footer__end a { display: inline-block; padding-block: 10px; }
+.site-footer__end { display: flex; flex-direction: column; align-items: center; gap: var(--space-1); padding-bottom: 120px; font: var(--t-fine); }
+@media (min-width: 768px) {
+  .site-footer__inner { gap: var(--space-8); padding-top: var(--space-8); }
+  .site-footer__end { flex-direction: row; justify-content: space-between; padding-bottom: 0; }
+}
+
+/* o gato espia; quando o e-mail é copiado, sobe e sorri */
+.footer-cat { position: absolute; left: 50%; bottom: 0; width: 260px; height: 174px; margin-left: -130px; overflow: hidden; pointer-events: none; }
+.footer-cat__body { transform: translateY(34px); transition: transform var(--dur-cat) var(--ease-spring); }
+.footer-cat__smile { opacity: 0; }
+.footer-cat.is-happy .footer-cat__body { transform: none; }
+.footer-cat.is-happy .footer-cat__smile { opacity: 1; }
+.footer-cat.is-happy .footer-cat__eyes { opacity: 0; }
+
+/* ---- página "em breve" ---- */
+.soon { display: flex; flex-direction: column; align-items: center; gap: var(--space-3); padding-block: var(--space-8) 0; text-align: center; }
+.soon p { text-wrap: balance; }
+.soon__cat { width: 126px; height: 66px; }
+.soon a { padding-block: 10px; font: var(--t-link); }
+
+@media (prefers-reduced-motion: reduce) {
+  .button, .lang-switch__knob, .footer-cat__body { transition: none; }
+  .button:hover, .button:active { transform: none; }
+}

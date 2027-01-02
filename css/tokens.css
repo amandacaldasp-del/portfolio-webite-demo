@@ -1,0 +1,263 @@
+/* Tokens do site. Fonte: design system "amanda caldas" no Claude Design.
+   Nenhuma cor, espaço, raio ou duração fora deste arquivo.
+   Breakpoints: só 480 / 768 / 1024 px. CSS não aceita variável em @media, então os
+   números aparecem escritos nas folhas; use apenas estes três. */
+
+:root {
+  /* ---- primitivos: cor ---- */
+  --ink: #111111;
+  --paper: #ffffff;
+  --muted: #666666;
+  --blue: #036BB3;
+  --gray: #E6E6E6;
+  --ink-20: #11111133;
+  --ink-10: #1111111a;
+  --panel: #F4F4F4;
+  --paper-72: rgba(255, 255, 255, .72);
+
+  /* ---- semânticos: cor ---- */
+  --color-text: var(--ink);
+  --color-text-muted: var(--muted);
+  --color-bg: var(--paper);
+  --color-name: var(--blue);
+  --color-action: var(--blue);
+  --color-on-action: var(--paper);
+  --color-accent: var(--blue);
+  --color-border-card: var(--ink-20);
+  --color-border-soft: var(--gray);
+  --color-window: var(--gray);
+  --color-focus: var(--ink);
+  --color-panel: var(--panel);              /* fundo das figuras dos cases */
+  --color-panel-dark: var(--ink);           /* o painel "after" */
+  --color-on-panel-dark: var(--paper);
+  --color-on-panel-dark-muted: var(--paper-72);
+  --color-rule: var(--ink);
+  --color-rule-soft: var(--ink-20);
+  --color-rule-faint: var(--ink-10);
+  --color-switch: var(--ink);
+  --color-switch-knob: var(--paper);
+
+  /* ---- fontes ---- */
+  --font-name: "Bowlby One SC", system-ui, sans-serif;
+  --font-ui: "Familjen Grotesk", system-ui, sans-serif;
+  --font-text: "Archivo", system-ui, sans-serif;
+  --font-read: "Inter", "Archivo", system-ui, sans-serif; /* só no miolo dos cases */
+  --tracking-name: -0.01em;
+  --tracking-title: -0.02em;
+  --tracking-marquee: 0.04em;
+
+  /* ---- espaço ---- */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+  --space-7: 96px;
+  --space-8: 128px;
+
+  /* ---- raio e traço ---- */
+  --radius-card: 20px;
+  --radius-window: 16px;
+  --radius-box: 12px;        /* caixas dentro das figuras dos cases */
+  --radius-pill: 999px;
+  --stroke-card: 1px;
+  --stroke-link: 2px;
+  --stroke-link-hover: 4px;
+  --link-offset: 5px;
+  --focus-w: 3px;
+  --focus-offset: 4px;
+
+  /* ---- motion ---- */
+  --dur-press: 200ms;
+  --dur-switch: 280ms;
+  --dur-cat: 420ms;
+  /* exceções ao limite de 500 ms, registradas em design-system.html */
+  --dur-photo: 450ms;        /* cada foto do about: cinco no desktop, três no mobile */
+  --dur-breath: 3400ms;      /* gato do mobile respirando */
+  --dur-peek: 8000ms;        /* gato do mobile abre um olho */
+  --dur-startle: 760ms;      /* gato da 404: um susto */
+  --dur-marquee: 18000ms;    /* letreiro no mobile */
+  --dur-art: 11000ms;        /* volta das ilustrações dos cards */
+  --ease-spring: cubic-bezier(0.34, 1.3, 0.64, 1);
+  --ease-pop: cubic-bezier(0.2, 0.9, 0.3, 1.25);
+  --press-grow: 1.04;
+  --press-shrink: 0.97;
+  --shadow-photo: 0 8px 18px -10px rgba(17, 17, 17, 0.45);
+  --shadow-card: 0 28px 56px -20px rgba(17, 17, 17, 0.28);
+
+  /* ---- tamanhos (mobile primeiro) ---- */
+  --page-max: 1280px;
+  --page-gutter: 20px;
+  --text-max: 680px;
+  --lead-max: 880px;
+  --touch: 44px;
+  --button-h: 48px;
+  --button-w: 0;
+  --button-pad: 12px 28px;
+  --available-gap: 4px;
+  --nav-gap: clamp(8px, calc((100vw - 300px) / 5), 18px); /* quatro links + switch cabem a partir de 320 px */
+  --switch-w: 60px;
+  --switch-h: 32px;
+  --switch-knob: 24px;
+  --icon: 24px;
+  --photo-w: min(150px, calc((100vw - 40px) / 2.3));
+  --card-w: 480;             /* medidas do card no canvas, sem unidade */
+  --card-h: 680;
+  --card-gap: var(--space-3);
+
+  /* o nome cabe na linha: a largura do texto é ~8,8em */
+  --name-size: min(60px, calc((100vw - 2 * var(--page-gutter)) / 8.9));
+
+  /* ---- estilos de texto: peso tamanho/entrelinha fonte ---- */
+  --t-name: 400 var(--name-size)/0.95 var(--font-name);
+  --t-title: 600 2rem/2.5rem var(--font-ui);
+  --t-role: 600 1.125rem/1.5rem var(--font-ui);
+  --t-status: 400 1rem/1.5rem var(--font-text);
+  --t-lead: 400 1.0625rem/1.625rem var(--font-text);
+  --t-available: 400 1.0625rem/1.625rem var(--font-text);
+  --t-available-sm: 400 0.875rem/1.25rem var(--font-text);
+  --t-body: 400 1.25rem/2rem var(--font-text);
+  --t-body-sm: 400 1.125rem/1.75rem var(--font-text);
+  --t-card: 400 1rem/1.5rem var(--font-text);
+  --t-button: 500 1.0625rem/1.5rem var(--font-ui);
+  --t-nav: 400 1.125rem/1.5rem var(--font-ui);
+  --t-nav-sm: 400 1rem/1.5rem var(--font-ui);
+  --t-link: 500 1.125rem/1.75rem var(--font-ui);
+  --t-marquee: 500 0.8125rem/1.25rem var(--font-ui);
+  --t-fine: 400 1rem/1.5rem var(--font-ui);
+  --t-switch: 500 0.8125rem/1 var(--font-text);
+
+  /* ---- páginas de case ---- */
+  --case-side: clamp(200px, 17vw, 220px);
+  --case-gap: clamp(48px, calc((100vw - 1024px) / 5 + 48px), 96px);
+  --case-section: var(--space-6);
+  --case-fig-max: 884px;
+  --case-panel-pad: 20px 16px 28px;
+  --case-panel-gap: 20px;
+  --case-stack: 20px;
+  --radius-panel: 16px;
+  --tracking-read: 0;
+  --t-case-h1: 600 2.125rem/2.5rem var(--font-ui);
+  --t-case-h2: 400 1rem/1.5rem var(--font-read);
+  --t-case-h3: 600 1.25rem/1.75rem var(--font-ui);
+  --t-case-body: 400 1.125rem/1.875rem var(--font-read);
+  --t-case-small: 400 0.875rem/1.25rem var(--font-read);
+  --t-case-meta: 400 1rem/1.5rem var(--font-read);
+  --t-case-label: 400 1rem/1.5rem var(--font-read);
+  --t-case-num: 400 3.5rem/3.75rem var(--font-ui);
+  --t-case-pins: 400 0.9375rem/1.5rem var(--font-read);
+  --t-case-caption: 400 0.875rem/1.375rem var(--font-read);
+  --t-case-cell-title: 600 1.125rem/1.625rem var(--font-ui);
+  --t-case-next: 600 1.25rem/1.75rem var(--font-ui);
+
+  /* ---- 404 ---- */
+  --lost-cat: 120px;
+  --lost-text-max: 520px;
+  --tracking-404: -0.04em;
+  --t-404: 500 7rem/1 var(--font-ui);
+  --t-404-text: 400 1.0625rem/1.75rem var(--font-text);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --page-gutter: 40px;
+    --switch-w: 80px;
+    --switch-h: 44px;
+    --switch-knob: 36px;
+    /* nome + gato ocupam ~9,7em; o resto é folga para a barra de rolagem */
+    --name-size: min(112px, calc((100vw - 2 * var(--page-gutter)) / 10));
+    --t-title: 600 3rem/3.5rem var(--font-ui);
+    --t-role: 600 2rem/2.5rem var(--font-ui);
+    --button-h: 64px;
+    --button-w: 252px;
+    --button-pad: 16px 32px;
+    --available-gap: 8px;
+    --t-available: 400 1.5rem/2rem var(--font-text);
+    --t-available-sm: 400 1.125rem/1.75rem var(--font-text);
+    --t-button: 500 1.25rem/1.75rem var(--font-ui);
+    --t-lead: 400 1.5rem/2.5rem var(--font-text);
+    --t-marquee: 500 1rem/1.5rem var(--font-ui);
+    --t-switch: 500 1rem/1 var(--font-text);
+
+    --case-section: var(--space-7);
+    --case-panel-pad: 24px 32px 48px;
+    --case-panel-gap: var(--space-3);
+    --case-stack: var(--space-3);
+    --radius-panel: var(--radius-card);
+    --tracking-read: 0.01em;
+    --t-case-h1: 600 3rem/3.5rem var(--font-ui);
+    --t-case-h2: 400 1.25rem/2rem var(--font-read);
+    --t-case-h3: 600 1.5rem/2rem var(--font-ui);
+    --t-case-body: 400 1.25rem/2.125rem var(--font-read);
+    --t-case-small: 400 1rem/1.5rem var(--font-read);
+    --t-case-meta: 400 1.125rem/1.75rem var(--font-read);
+    --t-case-label: 400 1.125rem/1.75rem var(--font-read);
+    --t-case-num: 400 min(4.5rem, 9cqi)/5rem var(--font-ui);  /* cqi: a largura do artigo */
+    --t-case-pins: 400 1rem/1.625rem var(--font-read);
+    --t-case-caption: 400 1rem/1.5rem var(--font-read);
+    --t-case-next: 600 1.5rem/2rem var(--font-ui);
+
+    --lost-cat: 150px;
+    --t-404: 500 10rem/1 var(--font-ui);
+    --t-404-text: 400 1.25rem/2rem var(--font-text);
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --photo-w: min(184px, calc((100vw - 2 * var(--page-gutter) - 4 * var(--space-3) - 16px) / 5));
+    --card-gap: 40px;
+  }
+}
+
+/* Cores das ilustrações dos cards e das telas remontadas nos cases. Imitam telas reais (Caju, Festival de Curitiba) e o logo
+   do iF. São desenho: nunca use em texto, botão ou componente do site. */
+:root {
+  --art-black: #111111;
+  --art-white: #ffffff;
+  --art-blue: #036BB3;
+  --art-red: #D72E3E;
+  --art-red-soft: #FDE7EA;
+  --art-red-line: #E7C3C7;
+  --art-no: #D52F3E;
+  --art-ok: #1E9E4A;
+  --art-yellow: #F9B11E;
+  --art-green: #1FA651;
+  --art-leaf: #3FAE49;
+  --art-orange: #F28C28;
+  --art-slate: #5A6B85;
+  --art-if-red: #EC2810;
+  --flag-green: #009739;     /* bandeira do Brasil, só no hero */
+  --flag-yellow: #FEDD00;
+  --flag-blue: #012169;
+  --art-link: #1264A3;
+  --art-gray-33: #333333;
+  --art-gray-44: #444444;
+  --art-gray-55: #555555;
+  --art-gray-66: #666666;
+  --art-gray-99: #999999;
+  --art-gray-9a: #9A9A9A;
+  --art-gray-bb: #BBBBBB;
+  --art-gray-cf: #CFCFCF;
+  --art-gray-e6: #E6E6E6;
+  --art-gray-ed: #EDEDED;
+  --art-gray-ee: #EEEEEE;
+  --art-gray-ef: #EFEFEF;
+  --art-gray-f1: #F1F1F1;
+  --art-gray-f2: #F2F2F2;
+  --art-gray-f24: #F2F2F4;
+  --art-gray-f4: #F4F4F4;
+  --art-gray-f7: #F7F7F7;
+  --art-gray-fa: #FAFAFA;
+  --art-photo-1: linear-gradient(160deg, #3a3a3a, #141414);
+  --art-photo-2: linear-gradient(160deg, #2b3550, #10131c);
+  --art-photo-3: linear-gradient(160deg, #4a2b2b, #160e0e);
+  --art-photo-4: linear-gradient(160deg, #2e3d33, #0f1511);
+  --art-shade-25: rgba(0, 0, 0, .25);
+  --art-shade-35: rgba(17, 17, 17, .35);
+  --art-shade-40: rgba(0, 0, 0, .4);
+  --art-shade-50: rgba(17, 17, 17, .5);
+  --art-light-35: rgba(255, 255, 255, .35);
+  --art-light-90: rgba(255, 255, 255, .9);
+}

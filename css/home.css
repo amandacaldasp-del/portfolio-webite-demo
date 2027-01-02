@@ -1,0 +1,130 @@
+/* Seções da home, na ordem da página */
+
+/* ---- hero ---- */
+.hero { display: flex; flex-direction: column; align-items: center; padding-block: var(--space-3) var(--space-5); text-align: center; }
+.hero__status { display: inline-flex; align-items: center; gap: var(--space-1); margin-bottom: 20px; color: var(--color-text-muted); font: var(--t-status); }
+.hero__status::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: var(--radius-pill); background: var(--color-accent); }
+.hero__flag { flex: none; width: 20px; height: 14px; }
+.hero__role { margin-block: 12px var(--space-2); font: var(--t-role); letter-spacing: var(--tracking-title); }
+.hero__lead { max-width: var(--lead-max); font: var(--t-lead); text-wrap: balance; }
+
+/* tudo aqui dentro é medido em em, então o nome e o gato encolhem juntos */
+.hero-name { position: relative; font: var(--t-name); letter-spacing: var(--tracking-name); color: var(--color-name); white-space: nowrap; }
+.hero-name h1 { font: inherit; letter-spacing: inherit; }
+.hero-name__cat, .hero-name__stage { display: none; }
+
+/* no mobile o gato dorme depois do cargo, respira e às vezes abre um olho */
+.role-cat { position: relative; display: inline-block; width: 42px; height: 22px; margin-left: var(--space-1); vertical-align: -3px; }
+.role-cat img { position: absolute; inset: 0; width: 100%; height: 100%; transform-origin: 50% 100%; animation: cat-breath var(--dur-breath) ease-in-out infinite, cat-asleep var(--dur-peek) steps(1, end) infinite; }
+.role-cat img + img { opacity: 0; animation-name: cat-breath, cat-peek; }
+.role-cat.is-peeking img { opacity: 0; animation-name: cat-breath; }
+.role-cat.is-peeking img + img { opacity: 1; }
+@keyframes cat-breath { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.05); } }
+@keyframes cat-asleep { 0%, 84% { opacity: 1; } 86%, 96% { opacity: 0; } 98%, 100% { opacity: 1; } }
+@keyframes cat-peek { 0%, 84% { opacity: 0; } 86%, 96% { opacity: 1; } 98%, 100% { opacity: 0; } }
+
+@media (min-width: 768px) {
+  .hero { padding-block: var(--space-5) var(--space-6); }
+  .hero__status { margin-bottom: var(--space-3); }
+  .hero__role { margin-block: var(--space-2) var(--space-4); }
+  .role-cat { display: none; }
+  .hero-name { padding-right: 0.91em; }
+  .hero-name__cat { display: block; position: absolute; left: 8.884em; top: .455em; width: .884em; height: .375em; }
+  .hero-name__stage { display: block; position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+  /* antes de o gato entrar em cena: nome em ink, gato fora */
+  .hero-play .hero-name { color: var(--color-text); }
+  .hero-play .hero-name__cat { visibility: hidden; }
+}
+
+/* ---- letreiro ---- */
+.ticker { overflow: hidden; font: var(--t-marquee); letter-spacing: var(--tracking-marquee); }
+.ticker__track { display: flex; width: max-content; animation: ticker var(--dur-marquee) linear infinite; }
+.ticker__set { display: flex; flex: none; align-items: center; gap: var(--space-4); padding-right: var(--space-4); white-space: nowrap; }
+.ticker__set svg { flex: none; width: 22px; height: 22px; }
+.ticker:hover .ticker__track { animation-play-state: paused; }
+@keyframes ticker { to { transform: translateX(-16.6667%); } }
+@media (min-width: 768px) {
+  .ticker__track { width: 100%; justify-content: center; animation: none; }
+  .ticker__set { padding-inline: var(--space-4); }
+  .ticker__set ~ .ticker__set { display: none; }
+}
+
+/* ---- selected work ---- */
+.work { padding-top: var(--space-6); }
+@media (min-width: 768px) { .work { padding-top: var(--space-8); } }
+.work__inner { container-type: inline-size; }
+/* --u é 1 px do desenho do card (480 × 680), já na escala da tela */
+.work__grid { --u: calc(min(100cqw, 480px) / 480); display: grid; grid-template-columns: calc(var(--card-w) * var(--u)); justify-content: center; gap: var(--card-gap); margin-top: var(--space-5); }
+@media (min-width: 1024px) {
+  .work__grid { --u: calc((100cqw - 2 * var(--card-gap)) / 1440); grid-template-columns: repeat(3, calc(var(--card-w) * var(--u))); }
+}
+.case-card { position: relative; display: flex; flex-direction: column; height: 100%; min-height: calc(var(--card-h) * var(--u)); padding: calc(28 * var(--u)) calc(28 * var(--u)) calc(68 * var(--u)); border: var(--stroke-card) solid var(--color-border-card); border-radius: var(--radius-card); background: var(--color-bg); text-align: center; text-decoration: none; transition: transform var(--dur-switch) var(--ease-pop); }
+/* a sombra é uma camada própria, para animar só opacity */
+.case-card::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: var(--shadow-card); opacity: 0; pointer-events: none; transition: opacity var(--dur-switch) ease-out; }
+.case-card { scroll-margin-block: var(--space-4); } /* folga para o anel de foco não cortar na borda da tela */
+.case-card:hover, .case-card:focus-visible { transform: translateY(-10px) scale(1.04); z-index: 1; }
+.case-card:hover::after, .case-card:focus-visible::after { opacity: 1; }
+.case-card__window { container-type: inline-size; flex: none; width: 100%; aspect-ratio: 424 / 352; border-radius: var(--radius-window); overflow: hidden; background: var(--color-window); }
+.case-card__window--paper { background: var(--color-bg); }
+.case-card__title { margin-top: calc(12 * var(--u)); padding-inline: calc(4 * var(--u)); font: 600 calc(32 * var(--u))/1.25 var(--font-ui); letter-spacing: var(--tracking-title); text-wrap: balance; }
+.case-card__text { margin-top: calc(12 * var(--u)); padding-inline: calc(4 * var(--u)); font: var(--t-card); text-wrap: balance; }
+.case-card__mark { position: absolute; right: calc(24 * var(--u)); bottom: calc(24 * var(--u)); width: calc(36 * var(--u)); height: calc(36 * var(--u)); transform: rotate(180deg); }
+
+/* telas de toque: o card no meio da tela sobe e toca a ilustração; os outros esperam */
+@media (hover: none) {
+  .case-card:hover { transform: none; }
+  .case-card:hover::after { opacity: 0; }
+  .case-card.is-centered { transform: translateY(-6px) scale(1.02); }
+  .case-card.is-centered::after { opacity: 1; }
+  .case-card:active { transform: scale(.98); }
+  .js .case-card:not(.is-centered) .art * { animation-play-state: paused !important; }
+}
+
+/* ---- about ---- */
+.about { padding-top: var(--space-6); }
+@media (min-width: 768px) { .about { padding-top: var(--space-8); } }
+.about__cols { display: grid; gap: var(--space-3); margin-top: 40px; }
+.about__text { display: flex; flex-direction: column; gap: var(--space-3); max-width: var(--text-max); }
+.jobs { display: flex; flex-direction: column; gap: var(--space-2); }
+.jobs__company { color: var(--color-accent); text-decoration: underline; text-decoration-thickness: var(--stroke-link); text-underline-offset: var(--link-offset); }
+.jobs__years { color: var(--color-text-muted); font: var(--t-body-sm); }
+@media (min-width: 1024px) {
+  .about__cols { grid-template-columns: minmax(0, var(--text-max)) max-content; justify-content: space-between; column-gap: clamp(var(--space-5), 10vw, var(--space-8)); }
+}
+
+/* fotos: três em leque até 1023 px, cinco em linha a partir de 1024 px; uma por vez, 450 ms cada */
+.photos { display: flex; align-items: flex-start; justify-content: center; margin-top: var(--space-5); padding-block: 20px var(--space-1); }
+.photos__item { position: relative; flex: none; width: var(--photo-w); aspect-ratio: 2 / 3; animation: photos-fan calc(3 * var(--dur-photo)) steps(1, end) infinite; }
+.photos__item img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 1023.98px) {
+  .photos__item { margin-left: calc(var(--photo-w) * -.52); transform-origin: 50% 100%; transform: rotate(var(--r)) translateY(var(--y)); z-index: var(--z); box-shadow: var(--shadow-photo); }
+  .photos__item:nth-child(1), .photos__item:nth-child(5) { display: none; }
+  .photos__item:nth-child(2) { margin-left: 0; --r: -8deg; --y: 12px; --z: 1; }
+  .photos__item:nth-child(3) { --r: 0deg; --y: 0px; --z: 2; animation-delay: var(--dur-photo); }
+  .photos__item:nth-child(4) { --r: 8deg; --y: 12px; --z: 3; animation-delay: calc(2 * var(--dur-photo)); }
+}
+@media (min-width: 1024px) {
+  .photos { gap: var(--space-3); margin-top: var(--space-6); padding-block: 0; }
+  .photos__item { animation-name: photos-one; animation-duration: calc(5 * var(--dur-photo)); }
+  .photos__item:nth-child(2) { animation-delay: calc(-4 * var(--dur-photo)); }
+  .photos__item:nth-child(3) { animation-delay: calc(-3 * var(--dur-photo)); }
+  .photos__item:nth-child(4) { animation-delay: calc(-2 * var(--dur-photo)); }
+  .photos__item:nth-child(5) { animation-delay: calc(-1 * var(--dur-photo)); }
+}
+@keyframes photos-fan {
+  0% { transform: rotate(var(--r)) translateY(calc(var(--y) - 20px)) scale(1.06); z-index: 9; }
+  33.333%, 100% { transform: rotate(var(--r)) translateY(var(--y)); z-index: var(--z); }
+}
+@keyframes photos-one { 0% { opacity: 1; } 20%, 100% { opacity: 0; } }
+
+/* ---- movimento reduzido: tudo no último quadro ---- */
+@media (prefers-reduced-motion: reduce) {
+  .role-cat img, .photos__item, .ticker__track { animation: none; }
+  .case-card, .case-card::after { transition: none; }
+  .case-card:hover, .case-card:focus-visible, .case-card.is-centered { transform: none; }
+}
+@media (max-width: 767.98px) and (prefers-reduced-motion: reduce) {
+  .ticker__track { width: 100%; justify-content: center; }
+  .ticker__set ~ .ticker__set { display: none; }
+  .ticker__set { display: grid; grid-template-columns: auto auto; justify-content: center; gap: 6px var(--space-1); padding-inline: var(--page-gutter); }
+}
