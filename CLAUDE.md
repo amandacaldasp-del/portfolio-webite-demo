@@ -1,6 +1,6 @@
 # Portfólio Amanda Caldas — instruções para o Claude
 
-Portfólio de Amanda Caldas, Senior Content Designer. A v1 está no ar em amandacaldas-p.com.br (GitHub Pages, branch `main`). A v2 está no ambiente de teste desde 30/12/2026 e vai para o domínio oficial em **06/01/2027**.
+Portfólio de Amanda Caldas, Senior Content Designer. A v2 está no ambiente de teste desde 30/12/2026 e entra em amandacaldas-p.com.br (GitHub Pages, branch `main`) com o merge do PR de go-live, aberto em **01/01/2027**. O plano original era 06/01; a Amanda antecipou, e o que falta entra em versões seguintes.
 
 **Este arquivo é a fonte da verdade.** A hierarquia é esta:
 
@@ -25,10 +25,10 @@ Se outro documento discordar (passagem de design, especificação, documento de 
 
 ## Branches e ambientes
 
-- **Nunca faça push para `main`.** A `main` serve a v1, que a Amanda usa em candidaturas. Ela só recebe a v2 no go-live, por PR aprovado pela Amanda.
+- **Nunca faça push para `main`.** A `main` é o site no ar, que a Amanda usa em candidaturas. Ela só recebe mudanças por PR aprovado pela Amanda, depois de conferidas na `v2`.
 - Todo trabalho da v2 sai de `v2` em branches curtas `v2-<bloco>` e volta por PR para `v2`. O nome leva hífen porque o GitHub não aceita `v2/<bloco>` enquanto existir a branch `v2`.
 - Exceção única: o analytics da v1 entra na `main` por PR próprio, revisado pela Amanda.
-- **Ambiente de teste:** Worker `portfolio-v2` no Cloudflare, production branch `v2`, em `portfolio-v2.amandacaldas-p.workers.dev`, protegido por Cloudflare Access. Cada branch `v2-<bloco>` ganha um preview próprio. A configuração está em `wrangler.jsonc`; o que não vai para o site está em `.assetsignore`.
+- **Ambiente de teste:** Worker `portfolio-v2` no Cloudflare, production branch `v2`, em `portfolio-v2.amandacaldas-p.workers.dev`, protegido por Cloudflare Access. Cada branch `v2-<bloco>` ganha um preview próprio. A configuração está em `wrangler.jsonc`; o que não vai para o site está em `.assetsignore`. No domínio oficial, quem faz esse papel é o `_config.yml`: um documento de trabalho novo entra nos dois.
 
 ## Stack e estrutura
 
@@ -44,6 +44,7 @@ Se outro documento discordar (passagem de design, especificação, documento de 
 | `/case-1/`, `/case-2/`, `/case-3/` | Os três cases, em inglês: Content Ops, Content Discovery e Festival. Os nomes são genéricos de propósito: o conteúdo pode mudar sem mudar o endereço. A ordem segue os cards da home |
 | `/pt/` | Página "em breve" em português. É um teste curto: os cliques no switch (`lang_pt_click`) e as visitas a `/pt/` dizem se vale localizar o site |
 | `404.html` | Página de "não encontrado", com o gato assustado. O Cloudflare a serve por `not_found_handling` no `wrangler.jsonc`; o GitHub Pages, por estar na raiz |
+| `/About.html`, `/Case-Content-Ops.html`, `/Case-Chatbot-Discovery.html`, `/Case-Event-Ecosystem.html` | Endereços da v1. Só redirecionam para a página nova; não apagar, porque há links antigos por aí |
 | `/my-shelf/` | Reservado; o link já está no menu, com `hidden` |
 
 - **Idiomas:** inglês na raiz e português em `/pt/`, com os mesmos caminhos quando existir (`/pt/case-1/`). Cada idioma é uma página própria, com `lang` próprio. O switch é um link para a página equivalente no outro idioma, não um botão.

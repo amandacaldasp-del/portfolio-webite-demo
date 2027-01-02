@@ -4,8 +4,10 @@
    As medidas em px são coordenadas do desenho, não do layout. As cores vêm de --art-* nos tokens.
    Exceção de motion (acima de 500 ms) registrada em design-system.html. */
 
-/* o palco acompanha a largura da janela do card: tan(atan2()) transforma a razão em número */
-.art { position: relative; width: 424px; height: 352px; font: 400 16px/normal var(--font-text); text-align: left; transform-origin: 0 0; transform: scale(tan(atan2(100cqw, 424px))); }
+/* o palco acompanha a largura da janela do card: tan(atan2()) transforma a razão em número.
+   A largura passa por uma propriedade registrada porque o Safari erra a conta com cqw direto no atan2(). */
+@property --art-w { syntax: '<length>'; inherits: false; initial-value: 424px; }
+.art { position: relative; width: 424px; height: 352px; font: 400 16px/normal var(--font-text); text-align: left; transform-origin: 0 0; --art-w: 100cqw; transform: scale(tan(atan2(var(--art-w), 424px))); }
 
 .fx{position:absolute;inset:0;font-family:var(--font-text);--T:var(--dur-art)}
 .fx *{animation-duration:var(--T);animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.45,0,.2,1)}

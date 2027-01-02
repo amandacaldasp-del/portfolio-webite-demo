@@ -4,6 +4,19 @@ Uma entrada por dia de trabalho, da mais recente para a mais antiga. Prints e re
 
 ---
 
+## Diário de bordo — 01/01/2027 (sexta) · Go-live antecipado e cards no Safari
+
+- **O que mudou:** a v2 ficou pronta para o domínio oficial cinco dias antes do plano, num PR para a `main`. A Amanda decidiu lançar com o essencial; my shelf e português entram depois.
+- **Cards vazios no Safari:** as ilustrações do selected work sumiam no Safari do computador. A conta que ajusta o desenho à largura do card dava um resultado errado nele, e o desenho ficava com 4 px. A conta foi corrigida sem mudar nada no Chrome.
+- **Quem achou:** a Amanda, abrindo o ambiente de teste no Safari.
+- **Endereços antigos:** as quatro páginas internas da v1 agora levam às páginas novas. O link da home não muda.
+- **Documentos internos:** o `_config.yml` impede que o GitHub Pages publique `CLAUDE.md`, `DEVLOG.md` e `docs/` no domínio.
+- **Favicon com nome novo:** quem já visitou a v1 veria o ícone antigo guardado no navegador.
+- **Conferido:** todas as páginas no motor do Safari (WebKit do macOS) e no Chrome, em 390 e 1440 px. Falta leitor de tela.
+- **Alternativa descartada:** fazer o merge direto da `v2` na `main`. Os links antigos dariam 404, e os documentos internos iriam para o domínio.
+
+---
+
 ## Diário de bordo — 01/01/2027 (sexta) · Imagens do Festival que não apareciam
 
 - **O que mudou:** três imagens do case do Festival (programação completa, painel de filtros novo e filtro antigo de gênero) não apareciam em tela retina. Os arquivos AVIF foram regravados.
